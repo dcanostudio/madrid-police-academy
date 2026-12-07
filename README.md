@@ -1,5 +1,5 @@
 # Opositor Pro – Policía Municipal de Madrid
-DCanoStudio · Royal Police · v5.1 beta. Academia independiente, no oficial.
+DCanoStudio · Royal Police · v5.2 beta. Academia independiente, no oficial.
 ## Uso
 Abrir https://dcanostudio.github.io/madrid-police-academy/ en Safari en iPhone, usar Compartir y Añadir a pantalla de inicio. En Android, abrir en Chrome y utilizar Instalar aplicación o Añadir a pantalla de inicio. Abrir una vez con Internet y comprobar la disponibilidad offline.
 ## Datos
@@ -10,3 +10,5 @@ Constitución consolidada AEBOE, BOE-A-1978-31229, corpus generado desde API ofi
 Consultar CONTROL_CAMBIOS.md. La versión sigue siendo beta: no equivale a preparación exhaustiva ni a homologación oficial. No se ha certificado su ejecución en dispositivos físicos.
 ## Importación legal
 scripts/import_constitution.py descarga el XML oficial y genera constitution.json solo tras comprobar 169 artículos, preámbulo y 15 disposiciones. El flujo de GitHub Actions permite regenerar el corpus. No interpretar automáticamente cambios jurídicos; revisar didáctica y vigencia tras cada importación.
+
+La biblioteca local añade los artículos numerados de ocho normas estatales y autonómicas obtenidos de la API AEBOE. Consulta fecha y enlace de cada norma. El corpus no incluye todas las disposiciones ni toda la normativa del programa. La regeneración requiere revisión jurídica y actualización del catálogo y caché en una nueva versión.
