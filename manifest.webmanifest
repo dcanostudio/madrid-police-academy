@@ -1,1 +1,17 @@
-{"name":"Madrid Police Academy","short_name":"Police Academy","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#092744","theme_color":"#092744","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{
+  "name": "Opositor Pro - Policía Municipal de Madrid",
+  "short_name": "Opositor Pro",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#092744",
+  "theme_color": "#092744",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
