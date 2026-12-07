@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.1 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.2 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -8,7 +8,7 @@ No se considera cerrado un cambio hasta verificar los criterios de aceptación. 
 | CHG-001 | Constitución íntegra offline | Corpus de la API AEBOE incorporado (169 artículos, preámbulo, 15 disposiciones); prueba real offline pendiente. |
 | CHG-002 | Desarrollo didáctico constitucional | 169 notas de estudio incorporadas; revisión jurídica individual, ejemplos y preguntas adicionales pendientes. |
 | CHG-003 | Temario oficial completo | Guía de alcance de 40 temas y fichas parciales; desarrollo exhaustivo y matriz de cobertura pendientes. |
-| CHG-004 | Biblioteca legislativa | Enlaces oficiales y Constitución local; resto de textos, trazabilidad y vigencia pendientes. |
+| CHG-004 | Biblioteca legislativa | Constitución y artículos numerados de 8 normas en biblioteca local; faltan otras normas, disposiciones, ordenanzas y revisión exhaustiva de vigencia. |
 | CHG-005 | Resúmenes y esquemas | Índice constitucional, fichas y notas; cobertura exhaustiva pendiente. |
 | CHG-006 | Banco de preguntas | 311 preguntas originales: 66 iniciales, 169 de localización de artículos y 76 nuevas de fondo; ampliación y auditoría pendientes; ampliación y auditoría de respuestas pendientes. |
 | CHG-007 | Exámenes históricos | Hojas de respuesta para 2025 y 2026; cotejo visual de claves y digitalización de enunciados pendientes. |
@@ -63,3 +63,16 @@ No se considera cerrado un cambio hasta verificar los criterios de aceptación. 
 ### Validación CI 5.1
 - Workflow Browser and accessibility QA, ejecución 47921923366: resultado **success**. Chromium y WebKit superaron las pruebas funcionales programadas; Chromium superó la recarga sin conexión y consulta de la Constitución. Axe-core: 0 hallazgos en las vistas evaluadas (Inicio, Tu música, Planificador, Práctica focalizada). No equivale a conformidad WCAG completa ni a QA en dispositivos físicos.
 - Se ha añadido el importador `scripts/import_legal_library.py` y el workflow de descarga de 8 leyes desde la API oficial AEBOE. Primera ejecución rechazó un identificador de artículo con sufijo latino; corregida la normalización. La importación y la integración del lector quedan pendientes hasta confirmar el resultado y validar el corpus.
+
+## Incremento 5.2 — Biblioteca legislativa local
+- Importación AEBOE, ejecución 47922493269: éxito. 8 normas, 1283 artículos numerados, fecha de consulta 07/12/2026, metadatos de publicación, enlace a fuente y hashes. No incluye toda la normativa del temario ni todos los preámbulos y disposiciones.
+- Código Penal · LO 10/1995: 723 artículos numerados.
+- Procedimiento administrativo · Ley 39/2015: 133 artículos numerados.
+- Régimen local · Ley 7/1985: 159 artículos numerados.
+- Seguridad ciudadana · LO 4/2015: 54 artículos numerados.
+- Fuerzas y Cuerpos de Seguridad · LO 2/1986: 54 artículos numerados.
+- Prevención de riesgos laborales · Ley 31/1995: 55 artículos numerados.
+- Coordinación de Policías Locales de Madrid · Ley 1/2018: 55 artículos numerados.
+- Régimen disciplinario · LO 4/2010: 50 artículos numerados.
+- Lector con búsqueda por número o texto sin distinción de acentos, 30 resultados por página, navegación anterior/siguiente y notas editoriales separadas. 37 verificaciones simuladas con los ocho corpus reales; datos previos conservados.
+- Precarga de archivos en service worker v22. Añadidas pruebas de consulta offline de los 8 corpus y lector. Validación real 5.2 pendiente de resultado CI. Tras regenerar los corpus, actualizar el catálogo, versionado y caché en una nueva release; revisar vigencia y fidelidad jurídica antes de cerrar.
