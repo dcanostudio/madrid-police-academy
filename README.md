@@ -54,3 +54,5 @@ La edición 5.11 añade dos unidades (espectáculos públicos y organización ju
 5.20: Spotify se integra en la barra inferior como sexto acceso fijo. Se retira el acceso lateral y su selector. Las listas y el progreso existentes se conservan.
 
 5.21: referencias constitucionales abren lector local de artículo en diálogo, conservando pregunta, corrección y resultados. Se incluyen 12 listas adicionales de Spotify, comprobadas por búsqueda web. No se altera el banco de preguntas.
+
+5.22: buscador global jurídico, consulta de 169 artículos constitucionales y 16 leyes locales, material didáctico y fuentes externas identificadas. Admite tildes omitidas y número de artículo; informa si algún corpus no está disponible. Conserva la consulta al volver.

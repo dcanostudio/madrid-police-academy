@@ -201,3 +201,6 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## Incremento 5.21 — Consulta constitucional desde correcciones
 - Enlaces de referencias explícitas CE/Constitución y límites de rangos del índice. Diálogo accesible de consulta offline, retorno sin duplicar intentos, registro opcional de artículo repasado. Aplicado a práctica, simulacros finalizados y rendimiento; no revela respuestas durante examen.
 - 12 listas nuevas de Spotify, 16 total. Build 77, caché mpa-campus-46. QA ampliada para conservación de puntuación y acceso offline. Pendiente ejecución.
+
+## 5.22 — Buscador global jurídico
+- El buscador anterior solo ocultaba fichas visibles; ahora consulta manual, fichas, unidades, fuentes y texto de 2.172 artículos numerados disponibles localmente. Carga diferida y protección contra resultados obsoletos. Coincidencias paginadas, sin tildes y con acceso al texto. Fuentes externas identificadas. QA ampliada en Chromium/WebKit y modo offline. Build 78, caché mpa-campus-47; ejecución pendiente.

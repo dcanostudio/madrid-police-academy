@@ -1,9 +1,9 @@
 {
-  "version": "5.21",
-  "build": 77,
+  "version": "5.22",
+  "build": 78,
   "changes": [
-    "Consulta interna de artículos constitucionales desde correcciones y resultados",
-    "Lector offline con retorno a la misma respuesta sin recalcular puntuación",
-    "12 listas adicionales de Spotify (16 total)"
+    "Búsqueda global en manual, fichas, unidades, leyes y artículos offline",
+    "Normalización de tildes, búsqueda por número y retorno a consulta",
+    "Resultados paginados e indicación de textos no disponibles"
   ]
 }

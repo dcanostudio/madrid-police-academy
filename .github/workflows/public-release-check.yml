@@ -38,9 +38,9 @@ jobs:
                   js = get(f'app.js?v={build}&check={stamp}')
                   if not re.search(r'APP_BUILD='+str(build)+r'\b',js):
                       raise ValueError('Public JS build mismatch')
-                  if 'music-side-rail' not in js or 'toggleMusicSide' not in js or '.music-side-tab' not in html:
-                      raise ValueError('Public lateral music controls missing')
-                  print(f'PUBLIC RELEASE VERIFIED: {live["version"]} / build {build}; lateral music markup and styles present.',flush=True)
+                  if 'nav-spotify' not in js or '.nav-spotify' not in html or 'study-results' not in js:
+                      raise ValueError('Public bottom music navigation or global search missing')
+                  print(f'PUBLIC RELEASE VERIFIED: {live["version"]} / build {build}; bottom Spotify navigation and global search present.',flush=True)
                   break
               except (OSError, ValueError, KeyError) as err:
                   print(f'Attempt {attempt+1}: {err}',flush=True)
