@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.3.1 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.3.2 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -100,3 +100,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## Incremento 5.3.1 — Recuperación de imágenes
 - Se conserva la portada policial, la fotografía de pista y todas las funciones de 5.3. Recuperadas las cinco fotos restantes de la selección inicial (tráfico, vehículo, uniformidad, estudio y corredor); añadidas fotos libres de examen y lógica. 9 fotografías locales, 567214 bytes en total. Cuatro tarjetas principales con fotografía visible, galería documental y atribución completa en Perfil. Archivos y licencias en `media/credits.json`.
 - Importación 47925048793: éxito. Verificación simulada de la portada, tarjetas, galería, créditos y conservación de datos correcta. QA 5.3: ejecución 47924462965 correcta. Nueva QA 5.3.1 pendiente de resultado. No se declaran completos los contenidos jurídicos ni se certifica el despliegue en dispositivos físicos.
+
+## Incremento 5.3.2 — Galería informativa
+- Las cuatro fotografías inferiores conservan los originales locales y añaden descripciones didácticas, enlaces a normativa de referencia y a la ficha de licencia de cada foto. Accesos directos a tráfico, funciones policiales, principios de actuación y calculadora de baremos. No se modifican las nueve imágenes, el banco de preguntas ni el progreso. Se evita afirmar detalles históricos no confirmados de las fotografías.
+- Diseño editorial de una columna en móviles y dos en pantallas amplias; pruebas simuladas de los cuatro accesos y persistencia correctas. Añadidas comprobaciones de navegador; resultado pendiente. No se han podido reabrir tres fichas Commons durante esta revisión; se conservan los enlaces originales del catálogo de créditos.
