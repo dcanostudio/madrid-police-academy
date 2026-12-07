@@ -44,4 +44,27 @@ body[data-page="Estudio"] article:not([data-study]) button{font-size:16px}
 @media(min-width:700px){.premium-hero{grid-template-columns:1fr 1fr}.hero-photo{height:auto;min-height:270px}.hero-photo:after{background:linear-gradient(90deg,transparent 65%,#193a65 100%)}.hero-copy{padding:28px}.tilegrid{grid-template-columns:repeat(4,minmax(0,1fr))}.tile{min-height:190px}.tile strong{font-size:19px}body[data-page="Estudio"] main{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:359px){main{padding-inline:12px}.tilegrid{gap:9px}.tile,.tile:nth-child(n){padding:12px;min-height:145px}.tile strong{font-size:15px}.tile span{font-size:12px}.hero-copy{padding:18px}.hero-copy h3{font-size:25px!important}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
-</style><header><img class="emblem" src="emblem.svg" alt="Emblema de Policía Municipal de Madrid, referencia de estudio"><small>DCANOSTUDIO · CAMPUS</small><h1>Opositor Pro</h1><span class="brand-subtitle">Policía Municipal de Madrid</span><small>Academia independiente · Edición 5.3 beta · No oficial</small></header><main id="m"></main><nav id="nav" aria-label="Navegación principal"></nav><script src="app.js?v=54"></script></html>
+
+/* Photo-first module cards: restore all visual resources without changing navigation. */
+.tilegrid{align-items:stretch}
+.tile,.tile:nth-child(n){display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;gap:0;padding:0;min-height:0;background:#193A65;overflow:hidden;text-align:left}
+.tile:before{display:none}
+.tile .tile-image{display:block;width:100%;height:clamp(104px,27vw,178px);flex:none;background-color:#24558b;background-size:cover;background-position:center}
+.tile-photo-0 .tile-image{background-image:url('./media/study.webp');background-position:center 45%}
+.tile-photo-1 .tile-image{background-image:url('./media/exam.webp');background-position:center 45%}
+.tile-photo-2 .tile-image{background-image:url('./media/logic.webp');background-position:center 42%}
+.tile-photo-3 .tile-image{background-image:url('./media/runner.webp');background-position:center 43%}
+.tile .tile-copy{display:grid;grid-template-columns:32px minmax(0,1fr);align-content:start;align-items:center;gap:4px 9px;padding:13px 12px 16px;flex:1}
+.tile .tile-copy svg{width:20px;height:20px;padding:6px;grid-row:1/3;align-self:start;border-radius:10px}
+.tile .tile-copy strong{font-size:clamp(14px,3.8vw,18px);overflow-wrap:anywhere;line-height:1.22}
+.tile .tile-copy>span{grid-column:2;font-size:12px;line-height:1.35;color:#BBCFE9}
+.photo-gallery{margin:24px 0 16px;min-width:0}
+.photo-gallery h3{margin:0 0 12px}
+.photo-strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.photo-strip figure{min-width:0;margin:0;overflow:hidden;border:1px solid #496b91;border-radius:16px;background:#193A65}
+.photo-strip img{display:block;width:100%;height:120px;object-fit:cover}
+.photo-strip figcaption{padding:10px 12px;color:#E3ECF8;font-size:12px;font-weight:650;line-height:1.4}
+.photo-strip figure:first-child img{object-position:center 42%}
+@media(min-width:700px){.tile .tile-image{height:154px}.photo-strip{grid-template-columns:repeat(4,minmax(0,1fr))}.photo-strip img{height:145px}}
+@media(max-width:359px){.tile .tile-copy{grid-template-columns:1fr;padding:10px}.tile .tile-copy svg{grid-row:auto}.tile .tile-copy>span{grid-column:1}.photo-strip img{height:100px}}
+</style><header><img class="emblem" src="emblem.svg" alt="Emblema de Policía Municipal de Madrid, referencia de estudio"><small>DCANOSTUDIO · CAMPUS</small><h1>Opositor Pro</h1><span class="brand-subtitle">Policía Municipal de Madrid</span><small>Academia independiente · Edición 5.3.1 beta · No oficial</small></header><main id="m"></main><nav id="nav" aria-label="Navegación principal"></nav><script src="app.js?v=55"></script></html>
