@@ -1,9 +1,9 @@
 {
-  "version": "5.8.2",
-  "build": 64,
+  "version": "5.9",
+  "build": 65,
   "changes": [
-    "Pestaña musical visible durante todo el desplazamiento de Inicio",
-    "Cambio de lateral sin reconstruir el contenido ni perder la posición",
-    "Adaptación a iPhone y preservación de la preferencia"
+    "Biblioteca offline ampliada con 720 artículos numerados y ocho normas adicionales",
+    "Tres unidades nuevas: tráfico, extranjería y drogodependencias; 20 preguntas",
+    "403 preguntas de temario y 24 unidades; estética intacta"
   ]
 }
