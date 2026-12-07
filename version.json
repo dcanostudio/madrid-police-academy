@@ -1,10 +1,9 @@
 {
-  "version": "5.7",
-  "build": 61,
+  "version": "5.8",
+  "build": 62,
   "changes": [
-    "25 modalidades psicotécnicas en las cinco dimensiones exigidas",
-    "Matrices, puntos, secuencias, reflejos y giros con dibujos SVG originales",
-    "Simulacro mixto de 85 preguntas en 53 minutos, guardado y corrección",
-    "40 rutas documentales y 38 referencias institucionales; 347 preguntas de temario"
+    "Cinco unidades jurídicas: Estatuto, Capitalidad, igualdad, Ley 4/2023 y violencia de género",
+    "36 preguntas jurídicas nuevas (383 en total), vinculadas a los temas oficiales",
+    "Se mantienen diseño, psicotécnicos visuales y progreso"
   ]
 }
