@@ -1,11 +1,9 @@
 {
-  "version": "4.9.1",
-  "build": 50,
+  "version": "5.0",
+  "build": 51,
   "changes": [
-    "Inglés B1 como único idioma de preparación",
-    "32 ejercicios de inglés, sesiones de 10 preguntas",
-    "Exámenes históricos con inglés seleccionado",
-    "235 preguntas de entrenamiento, práctica focalizada y planificador",
-    "Tu música: cuatro listas externas de Spotify"
+    "Cuatro unidades de profundización jurídica con referencia BOE",
+    "32 nuevas preguntas de fondo y práctica por bloque",
+    "Constitución, procedimiento administrativo, Policía Local y seguridad ciudadana"
   ]
 }
