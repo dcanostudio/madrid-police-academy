@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.8 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.8.1 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -131,3 +131,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 
 ### Lote legislativo adicional (preparación 5.8)
 - `scripts/import_additional_laws.py` y `.github/workflows/import-additional-laws.yml` preparados para importar ocho normas numeradas adicionales: Estatuto de Madrid, Capitalidad, igualdad, violencia de género, Ley 4/2023, tráfico, Reglamento General de Circulación y extranjería. Los resultados se almacenan en `leyes-ampliadas/`, sin sustituir el corpus de producción. Exige comprobaciones estructurales y revisión antes de integrar, incluidos anexos y disposiciones aún no contemplados. Estado: importación no confirmada; no contabilizar como legislación offline incorporada.
+
+## Incremento 5.8.1 — Acceso musical ambidiestro
+- La tarjeta musical de Inicio se sustituye por una pestaña vertical al lado de la portada, con símbolo Spotify y sonrisa. La ilustración de bailarines y cuatro listas se conservan en la pantalla musical. Por petición del usuario, lado izquierdo por defecto y botón independiente ⇄ para cambiar a derecha/izquierda. Preferencia `musicSide` guardada localmente, sin modificar datos anteriores.
+- Pestaña integrada en el flujo de Inicio (no flotante sobre contenidos), sin acceso superpuesto en exámenes ni simulacros. Áreas táctiles de al menos 44 px y etiquetas accesibles. Se mantienen los otros elementos de diseño. Diez comprobaciones simuladas superadas; añadidas pruebas de navegador de ambos lados, persistencia y ausencia en Test. QA de 5.8.1 y prueba iPhone pendientes.
