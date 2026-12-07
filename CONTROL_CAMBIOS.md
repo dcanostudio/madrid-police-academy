@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.11 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.12 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -155,3 +155,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 - Dos unidades nuevas para temas 19 y 20, 8 apartados y 15 preguntas originales. 418 preguntas y 26 unidades, con índices anteriores preservados. Fuentes: Ley 17/1997 de Madrid, LO 1/2025 y LECrim. Pendiente cotejo docente y jurídico independiente.
 - 20 situaciones de entrevista, autoevaluación no psicométrica; calendario de 7 días y registro local por fecha. Indicador de temas con unidad asignada, no de cobertura completa.
 - Build 67, caché mpa-campus-36. Validación estática de anclajes y formato; CI y prueba real en iPhone pendientes.
+
+## Incremento 5.12 — Feedback visual
+- Corrección inmediata en psicotécnicos (texto y figuras), test, práctica focalizada e inglés. Verde + texto para solución; rojo + texto para selección errónea. Respuestas bloqueadas por lógica preexistente. En simulacros, selección neutra y corrección tras entrega. Históricos: estados y anuladas diferenciados.
+- Build 68, caché mpa-campus-37. No se altera puntuación, índices, almacenamiento ni número de preguntas. Pruebas automáticas y físicas pendientes.

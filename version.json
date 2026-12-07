@@ -1,9 +1,9 @@
 {
-  "version": "5.11",
-  "build": 67,
+  "version": "5.12",
+  "build": 68,
   "changes": [
-    "Dos unidades de profundización (26 en total) y 15 preguntas jurídicas (418 en total)",
-    "20 situaciones de entrevista con autoevaluación y registro local",
-    "Mapa de cobertura del programa y plan semanal con jornadas registrables"
+    "Corrección visual verde/roja y etiquetas: psicotécnicos, temario, inglés y práctica focalizada",
+    "Simulacros: selección neutra durante el examen, corrección visual al finalizar",
+    "Históricos: clasificación por respuesta correcta, incorrecta, en blanco o anulada"
   ]
 }

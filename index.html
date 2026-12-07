@@ -227,4 +227,20 @@ nav button.active svg{stroke-width:2.2}
 @media(prefers-reduced-motion:no-preference){main>h2,.home-scroll-content>.premium-hero,.home-scroll-content>.tilegrid{animation:royal-enter .38s cubic-bezier(.2,.8,.2,1) both}.home-scroll-content>.tilegrid{animation-delay:.06s}@keyframes royal-enter{from{opacity:0;translate:0 7px}to{opacity:1;translate:0 0}}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 
-</style><header><img class="emblem" src="emblem.svg" alt="Emblema de Policía Municipal de Madrid, referencia de estudio"><small>DCANOSTUDIO · CAMPUS</small><h1>Opositor Pro</h1><span class="brand-subtitle">Policía Municipal de Madrid</span><small>Academia independiente · Edición 5.11 beta · No oficial</small></header><main id="m"></main><nav id="nav" aria-label="Navegación principal"></nav><script src="app.js?v=67"></script></html>
+
+/* Accessible answer states — Royal Police Flow */
+button.option.answer-correct,.answer-review-option.answer-correct,.answer-result.answer-correct{background:#123e2b!important;border:2px solid #65dca1!important;color:#e3ffed!important;box-shadow:none}
+button.option.answer-incorrect,.answer-review-option.answer-incorrect,.answer-result.answer-incorrect{background:#501f2b!important;border:2px solid #ff8e9b!important;color:#fff0f2!important;box-shadow:none}
+button.option[aria-disabled="true"]{cursor:default;transform:none!important;opacity:1}
+button.option.answer-pending{border:2px solid #f0cc85;background:#304b66;box-shadow:0 0 0 1px #f0cc8533}
+.answer-state-label{display:block;font-size:12px;font-weight:800;line-height:1.35;margin-top:8px;color:inherit;text-align:left}
+.psych-visual-option .answer-state-label{grid-column:1/-1}
+.answer-correct .psych-letter{background:#65dca1;color:#102b20}
+.answer-incorrect .psych-letter{background:#ff8e9b;color:#401521}
+.answer-result{display:inline-block;font-size:12px;font-weight:750;border:1px solid #678099;border-radius:8px;padding:3px 8px;line-height:1.35;vertical-align:middle;margin:3px 0}
+.answer-blank{background:#223b55;color:#dce7f3}
+.answer-review-option{padding:12px;margin:6px 0;border:1px solid #526a87;border-radius:13px;background:#203e5b;min-width:0;overflow-wrap:anywhere}
+.answer-review-option>.psych-letter{margin-right:8px}
+.answer-review .psych-visual-option{margin:0}
+
+</style><header><img class="emblem" src="emblem.svg" alt="Emblema de Policía Municipal de Madrid, referencia de estudio"><small>DCANOSTUDIO · CAMPUS</small><h1>Opositor Pro</h1><span class="brand-subtitle">Policía Municipal de Madrid</span><small>Academia independiente · Edición 5.12 beta · No oficial</small></header><main id="m"></main><nav id="nav" aria-label="Navegación principal"></nav><script src="app.js?v=68"></script></html>
