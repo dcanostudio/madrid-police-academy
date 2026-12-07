@@ -219,3 +219,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 
 ## 5.26 — Acceso directo a Audio Academia
 - Tarjeta bajo la portada, antes de los módulos, y retorno a Inicio. Se preserva el acceso desde manual y lecciones. 40 MP3 generados, 4739 s, 28.423.664 bytes. Prueba de navegación añadida; CI y comprobación real con iPhone bloqueado pendientes. Build 82, caché 51.
+
+## 5.27 — Voz neuronal y logros
+- Sustituye síntesis eSpeak por Piper con voz es_ES-davefx-medium, versión de modelo v1.0.0 y datos CC0. Pronunciación de siglas y números jurídicos, normalización de volumen, MP3 64 kbps. Rutas nuevas; sin fallback a la voz anterior. Generación CI y validación auditiva/dispositivo pendientes.
+- 28 insignias basadas en lectura, práctica, aciertos, repetición, días acumulados, psicotécnicos, inglés, simulacros y física. Se conservan las conseguidas en copia local; sin rachas obligatorias ni clasificaciones. Acceso Inicio/Perfil, notificación al alcanzar objetivos. QA pendiente. Build 83, caché 52.

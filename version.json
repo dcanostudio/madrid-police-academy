@@ -1,9 +1,9 @@
 {
-  "version": "5.26",
-  "build": 82,
+  "version": "5.27",
+  "build": 83,
   "changes": [
-    "Acceso directo a Audio Academia debajo de la portada de Inicio",
-    "40 audios generados: 4739 segundos, 28423664 bytes",
-    "Vuelta directa a Inicio desde el nuevo acceso"
+    "Voz neuronal Piper en español de España; nueva generación de 40 MP3",
+    "28 insignias motivacionales basadas en progreso real y días acumulados",
+    "Accesos a logros desde Inicio y Perfil"
   ]
 }
