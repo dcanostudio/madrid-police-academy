@@ -1,10 +1,10 @@
 {
-  "version": "5.2",
-  "build": 53,
+  "version": "5.3",
+  "build": 54,
   "changes": [
-    "Biblioteca local: 8 normas y 1.283 artículos numerados importados desde la API oficial AEBOE",
-    "Búsqueda por número o contenido y lectura de artículos",
-    "311 preguntas, 10 unidades especializadas y 38 apartados",
-    "Caché offline ampliada"
+    "Royal Police Premium: diseño renovado y dos fotografías libres locales",
+    "Simulacro cultural de 95 minutos: 80 temario, 10 inglés, 5 reservas",
+    "Créditos fotográficos y conservación del progreso",
+    "Biblioteca jurídica local y caché de fotografías"
   ]
 }
