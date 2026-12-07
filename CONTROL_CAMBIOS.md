@@ -59,3 +59,7 @@ No se considera cerrado un cambio hasta verificar los criterios de aceptación. 
 - Corrección de cuatro etiquetas constitucionales intercambiadas (74/75 y 100/101), incluidos los enunciados generados de esas preguntas. Las estadísticas antiguas siguen guardadas; pueden contener respuestas a las versiones erróneas.
 - Nuevas referencias oficiales a Ley 1/2018 y LO 4/2010. No se incorpora aún todo el texto de estas leyes offline.
 - 25 comprobaciones simuladas correctas, incluida continuidad de progreso y navegación de seis módulos. Registro del service worker permitido en localhost para pruebas, con límite de espera de 15 segundos en el test; se amplía prueba de navegador para módulo penal e inglés. Resultado de CI y validación física de dispositivos pendientes.
+
+### Validación CI 5.1
+- Workflow Browser and accessibility QA, ejecución 47921923366: resultado **success**. Chromium y WebKit superaron las pruebas funcionales programadas; Chromium superó la recarga sin conexión y consulta de la Constitución. Axe-core: 0 hallazgos en las vistas evaluadas (Inicio, Tu música, Planificador, Práctica focalizada). No equivale a conformidad WCAG completa ni a QA en dispositivos físicos.
+- Se ha añadido el importador `scripts/import_legal_library.py` y el workflow de descarga de 8 leyes desde la API oficial AEBOE. Primera ejecución rechazó un identificador de artículo con sufijo latino; corregida la normalización. La importación y la integración del lector quedan pendientes hasta confirmar el resultado y validar el corpus.
