@@ -7,6 +7,7 @@ import datetime
 import hashlib
 import json
 import re
+import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -27,6 +28,9 @@ LAWS = [
 DATE = re.compile(r"^\d{8}$")
 ARTICLE = re.compile(r"^art[ií]culo\s+(\d+)(?:\s*(bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|undecies|duodecies))?\b", re.I)
 
+def normalized(value):
+    return "".join(ch for ch in unicodedata.normalize("NFKD", value) if not unicodedata.combining(ch)).casefold()
+
 def parse_law(data, lawid, title, minimum, required, as_of):
     root = ET.fromstring(data)
     articles = []
@@ -36,7 +40,12 @@ def parse_law(data, lawid, title, minimum, required, as_of):
             continue
         bid = block.get("id", "")
         heading = block.get("titulo", "")
-        match = ARTICLE.match(heading.strip())
+        match = ARTICLE.match(normalized(heading.strip()))
+        # BOE anchors encode Latin suffixes consistently even if the display
+        # title uses accented forms such as "quáter" or punctuation.
+        anchor_match = re.fullmatch(r"a(\d+)(bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|undecies|duodecies)", normalized(bid))
+        if anchor_match and match and anchor_match.group(1) == match.group(1):
+            match = anchor_match
         if not match:
             continue
         expiration = block.get("fecha_caducidad", "")
