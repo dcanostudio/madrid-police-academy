@@ -235,6 +235,17 @@ const reports = [];
           legalTotal+=snapshot.articles.length;
         }
         assert.equal(legalTotal,1283);
+        const extra=await page.evaluate(async()=>await(await fetch('./leyes-ampliadas/index.json')).json());
+        assert.equal(extra.laws.length,8);
+        let extraTotal=0;
+        for(const law of extra.laws){
+          const snapshot=await page.evaluate(async(slug)=>await(await fetch('./leyes-ampliadas/'+slug+'.json')).json(),law.slug);
+          assert.equal(snapshot.articles.length,law.count);
+          assert.equal(new Set(snapshot.articles.map(a=>a.number)).size,law.count);
+          extraTotal+=snapshot.articles.length;
+        }
+        assert.equal(extraTotal,720);
+        assert.equal(legalTotal+extraTotal,2003);
         assert.ok(await page.evaluate(async()=>{let r=await fetch('./media/police-promotion.webp');return r.ok&&(await r.blob()).size>1000}));
         await page.locator('nav').getByRole('button',{name:'Estudio',exact:true}).click();
         await page.getByRole('button',{name:'Biblioteca de fuentes oficiales',exact:true}).click();
@@ -244,6 +255,15 @@ const reports = [];
         await page.getByRole('button',{name:/Artículo 379/}).click();
         assert.match(await page.locator('main').innerText(),/Artículo 379/);
         await audit('Lector jurídico offline');
+        await page.locator('nav').getByRole('button',{name:'Estudio',exact:true}).click();
+        await page.getByRole('button',{name:'Biblioteca de fuentes oficiales',exact:true}).click();
+        await page.getByRole('button',{name:/Normativa sin conexión/}).click();
+        await page.getByRole('button',{name:/Extranjería · LO 4\/2000/}).click();
+        await page.locator('#law-query').fill('2 bis');
+        await page.getByRole('button',{name:/Artículo 2 bis/}).click();
+        assert.match(await page.locator('main').innerText(),/Artículo 2 bis/);
+        assert.match(await page.getByRole('link',{name:'Ver artículo en BOE'}).getAttribute('href'),/#a2\.bis$/);
+        await audit('Extranjería offline');
         await context.setOffline(false);
       }
       console.log(name+': functional checks passed');
