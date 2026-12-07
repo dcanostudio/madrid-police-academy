@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.5.1 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.7 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -118,3 +118,8 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 
 ## Incremento 5.5.1 — Régimen disciplinario local
 - Unidad sobre arts. 53–55 de Ley 1/2018, cuatro apartados y ocho preguntas originales. Diferencia régimen sustantivo, procedimiento aplicable a funcionarios locales, competencia de alcaldía y encomienda de instrucción. Cotejada con el corpus local y BOE. 335 preguntas únicas y 13 unidades. Integración simulada, continuidad del perfil físico y progreso correctos. Pendiente resultado CI y validación física.
+
+## Incremento 5.7 — Psicotécnicos visuales y ruta documental
+- Se mantiene congelada la identidad visual. QA 5.5.1 confirmada (47928934627, success). La entrega documental iniciada en 5.6 se integra en 5.7: 40 rutas de estudio, 38 referencias institucionales, 3 unidades municipales (taxi, limpieza, ruido), 347 preguntas de temario y 16 unidades. Referencias y contenido aún requieren revisión exhaustiva.
+- Referencia psicotécnica: cuadernillo oficial publicado el 10/11/2026, https://www.madrid.es/UnidadWeb/Contenidos/Oposiciones/2025/PoliciaCuerpoMunicipalTL_2025/Ficheros/561pl_AnexoI.pdf . Texto y descripciones gráficas extraídos; no se pudieron abrir las capturas del PDF. No se copian preguntas ni ilustraciones oficiales. 25 modalidades en cinco dimensiones, incluidas 6 modalidades con opciones SVG, recuento de cadenas, vocabulario y problemas multietapa. Práctica aleatoria equilibrada por dimensión y selección manual.
+- Simulacro original 85 preguntas, 53 minutos, 80 ordinarias y 5 reservas; 16 ordinarias por dimensión como decisión de entrenamiento (no distribución oficial garantizada). +3/-1/0, sin corte oficial ni diagnóstico, corrección razonada, guardado y recuperación. Reservas excluidas. 5000 casos estructurales generados correctos; pruebas simuladas de puntuación y navegación correctas. Falta revisión de ambigüedad, variedad y equivalencia psicométrica; QA de navegador 5.7 pendiente. No se declara producción definitiva.
