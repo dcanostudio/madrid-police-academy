@@ -30,4 +30,6 @@ jobs:
           git add audio/neural-v1/
           git diff --cached --quiet && exit 0
           git commit -m "Generate 40 neural Spanish Audio Academia tracks"
+          git fetch origin main
+          git rebase origin/main
           git push origin HEAD:main

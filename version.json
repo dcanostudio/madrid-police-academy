@@ -1,9 +1,9 @@
 {
-  "version": "5.27",
-  "build": 83,
+  "version": "5.28",
+  "build": 84,
   "changes": [
-    "Voz neuronal Piper en español de España; nueva generación de 40 MP3",
-    "28 insignias motivacionales basadas en progreso real y días acumulados",
-    "Accesos a logros desde Inicio y Perfil"
+    "Reproductor con botón Reproducir/Pausar independiente",
+    "Validación del MP3 y verificación de copia local",
+    "Estado de publicación, reintento y acceso alternativo al audio"
   ]
 }

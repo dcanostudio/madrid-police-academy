@@ -189,6 +189,34 @@ const reports = [];
       await page.getByRole('button',{name:'🎧 Audio Academia · escuchar temario',exact:true}).click();
       assert.equal(await page.locator('main button.option').count(),40);
       assert.equal(await page.evaluate(()=>academyAudioPath(39)),'./audio/neural-v1/tema-40.mp3');
+      await page.route('**/audio/neural-v1/tema-01.mp3',async route=>{
+        const response=await route.fetch({url:new URL('audio/tema-01.mp3',url).href});
+        await route.fulfill({response});
+      });
+      await page.locator('main button.option').first().click();
+      await page.waitForFunction(()=>!!academyAudioBlob&&!academyLoading);
+      assert.ok(await page.getByRole('button',{name:'▶ Reproducir',exact:true}).isEnabled());
+      await page.getByRole('button',{name:'Guardar offline',exact:true}).click();
+      await page.getByText('Lección guardada y verificada.',{exact:false}).waitFor();
+      assert.ok(await page.evaluate(async()=>!!await (await caches.open('opositor-audio-neural-v1')).match(academyAudioPath(0))));
+      await page.getByRole('button',{name:'Cerrar reproductor',exact:true}).click();
+      await page.unroute('**/audio/neural-v1/tema-01.mp3');
+      await page.route('**/audio/neural-v1/tema-01.mp3',route=>route.abort());
+      await page.locator('main button.option').first().click();
+      await page.waitForFunction(()=>!!academyAudioBlob&&!academyLoading);
+      assert.match(await page.locator('#academy-audio-status').innerText(),/Audio guardado/);
+      await page.getByRole('button',{name:'Cerrar reproductor',exact:true}).click();
+      await page.unroute('**/audio/neural-v1/tema-01.mp3');
+      await page.route('**/audio/neural-v1/tema-02.mp3',route=>route.fulfill({status:404,headers:{'Access-Control-Allow-Origin':'*'},body:'not found'}));
+      await page.locator('main button.option').nth(1).click();
+      await page.getByText('La nueva narración todavía no está publicada',{exact:false}).waitFor();
+      assert.ok(await page.getByRole('button',{name:'▶ Reproducir',exact:true}).isDisabled());
+      assert.ok(await page.getByRole('button',{name:'Guardar offline',exact:true}).isDisabled());
+      assert.ok(await page.getByRole('button',{name:'Reintentar',exact:true}).isVisible());
+      await page.getByRole('button',{name:'Cerrar reproductor',exact:true}).click();
+      await page.unroute('**/audio/neural-v1/tema-02.mp3');
+      await page.evaluate(async()=>{await caches.delete('opositor-audio-neural-v1')});
+
       await page.getByRole('button',{name:'Volver al manual',exact:true}).click();
       for(const i of [0,7,15,19,31,39]){
         await page.locator('main button.option').nth(i).click();

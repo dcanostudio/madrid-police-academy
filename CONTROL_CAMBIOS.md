@@ -223,3 +223,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## 5.27 — Voz neuronal y logros
 - Sustituye síntesis eSpeak por Piper con voz es_ES-davefx-medium, versión de modelo v1.0.0 y datos CC0. Pronunciación de siglas y números jurídicos, normalización de volumen, MP3 64 kbps. Rutas nuevas; sin fallback a la voz anterior. Generación CI y validación auditiva/dispositivo pendientes.
 - 28 insignias basadas en lectura, práctica, aciertos, repetición, días acumulados, psicotécnicos, inglés, simulacros y física. Se conservan las conseguidas en copia local; sin rachas obligatorias ni clasificaciones. Acceso Inicio/Perfil, notificación al alcanzar objetivos. QA pendiente. Build 83, caché 52.
+
+## 5.28 — Reproducción y descarga offline
+- La 5.27 se publicó antes de terminar el render neuronal. Control propio de reproducción y pausa, no depende de la presentación nativa de Safari. Carga completa validada, control deshabilitado y reintento si falta el archivo; no se confunde 404 con cuota de almacenamiento. Copia offline del blob comprobada por tamaño, recuperación sin red. Ruta alternativa al repositorio público si Pages aún no contiene MP3. Caché mantiene la voz neuronal, nunca eSpeak en producción.
+- QA con MP3 de fixture previo, reapertura desde caché con red bloqueada y 404 simulado. No es verificación de calidad de voz ni reproducción bloqueada en iPhone. Workflow de render permite rebase para cambios de interfaz concurrentes. Build 84; pruebas pendientes.

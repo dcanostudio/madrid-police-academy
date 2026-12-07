@@ -66,3 +66,5 @@ La edición 5.11 añade dos unidades (espectáculos públicos y organización ju
 5.26: acceso directo a Audio Academia desde Inicio. Los 40 MP3 fueron generados correctamente (4739 s, 28,4 MB). Validación de pantalla bloqueada en iPhone pendiente.
 
 5.27: narración Piper es_ES-davefx-medium (dataset CC0, https://huggingface.co/rhasspy/piper-voices/blob/v1.0.0/es/es_ES/davefx/medium/MODEL_CARD). Nuevo directorio de audio y caché para evitar voz anterior. Generación y escucha real pendientes. 28 insignias de objetivos acumulativos locales, sin penalizar descansos; validación pendiente.
+
+5.28: reproductor con control explícito, validación de firma MP3, descarga local desde el mismo blob y verificación de copia. Si Pages no publica el archivo, se prueba el repositorio público directamente. Sin sustitución por la voz antigua. Pruebas nuevas con fixture MP3 y falta de archivo; generación neuronal pendiente.
