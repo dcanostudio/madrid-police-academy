@@ -143,4 +143,22 @@ body[data-page="Estudio"] article:not([data-study]) button{font-size:16px}
 .psych-correction svg{width:100%;height:auto}
 #psych-clock{display:inline-block;background:#0C2347;border:1px solid #EAC36D;color:#EAC36D;padding:7px 14px;border-radius:10px;font-size:24px;font-variant-numeric:tabular-nums}
 @media(min-width:700px){.psych-option-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.psych-attention-grid{grid-template-columns:repeat(8,minmax(0,1fr))}}
-</style><header><img class="emblem" src="emblem.svg" alt="Emblema de Policía Municipal de Madrid, referencia de estudio"><small>DCANOSTUDIO · CAMPUS</small><h1>Opositor Pro</h1><span class="brand-subtitle">Policía Municipal de Madrid</span><small>Academia independiente · Edición 5.8 beta · No oficial</small></header><main id="m"></main><nav id="nav" aria-label="Navegación principal"></nav><script src="app.js?v=62"></script></html>
+
+/* Music tab: side preference, no overlay on study content or exam screens. */
+.home-hero-dock{display:grid;grid-template-columns:48px minmax(0,1fr);align-items:start;gap:8px;min-width:0}
+.home-hero-dock.music-side-right{grid-template-columns:minmax(0,1fr) 48px}
+.home-hero-dock .premium-hero{margin:0;min-width:0}
+.music-side-rail{display:flex;flex-direction:column;gap:8px;min-width:0;padding:0;align-items:stretch}
+.music-side-tab,.music-side-switch{width:48px;min-width:44px;min-height:44px;margin:0;padding:7px 4px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;border:1px solid #8B75C1;color:#F5F8FF;background:#352B4B;box-shadow:0 6px 12px #030c1b33}
+.music-side-tab{min-height:170px;background:linear-gradient(180deg,#211C38,#594078);border-radius:16px 8px 8px 16px}
+.music-side-right .music-side-tab{border-radius:8px 16px 16px 8px}
+.music-tab-label{writing-mode:vertical-rl;font-size:15px;line-height:1.2;font-weight:800;letter-spacing:.3px;white-space:nowrap;transform:rotate(180deg)}
+.music-side-right .music-tab-label{transform:none}
+.music-tab-symbol{display:flex;align-items:center;justify-content:center;background:#121212;border-radius:50%;width:30px;height:30px;flex:none}
+.music-tab-symbol .spotify-icon{width:22px;height:22px;fill:#1ED760;stroke:none}
+.music-tab-smile{font-size:21px;color:#F6D36D;line-height:1}
+.music-side-switch{border-radius:12px;min-height:48px;color:#E9C4FF;font-size:24px;line-height:1}
+.music-side-tab:focus-visible,.music-side-switch:focus-visible{outline:2px solid #EAC36D;outline-offset:2px}
+@media(min-width:700px){.home-hero-dock{gap:12px;grid-template-columns:52px minmax(0,1fr)}.home-hero-dock.music-side-right{grid-template-columns:minmax(0,1fr) 52px}.music-side-tab,.music-side-switch{width:52px}}
+@media(max-width:359px){.home-hero-dock{gap:6px;grid-template-columns:44px minmax(0,1fr)}.home-hero-dock.music-side-right{grid-template-columns:minmax(0,1fr) 44px}.music-side-tab,.music-side-switch{width:44px}.home-hero-dock .hero-copy{padding:14px}.home-hero-dock .hero-copy h3{font-size:23px!important}}
+</style><header><img class="emblem" src="emblem.svg" alt="Emblema de Policía Municipal de Madrid, referencia de estudio"><small>DCANOSTUDIO · CAMPUS</small><h1>Opositor Pro</h1><span class="brand-subtitle">Policía Municipal de Madrid</span><small>Academia independiente · Edición 5.8.1 beta · No oficial</small></header><main id="m"></main><nav id="nav" aria-label="Navegación principal"></nav><script src="app.js?v=63"></script></html>
