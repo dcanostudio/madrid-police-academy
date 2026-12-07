@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.0 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.1 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -10,7 +10,7 @@ No se considera cerrado un cambio hasta verificar los criterios de aceptación. 
 | CHG-003 | Temario oficial completo | Guía de alcance de 40 temas y fichas parciales; desarrollo exhaustivo y matriz de cobertura pendientes. |
 | CHG-004 | Biblioteca legislativa | Enlaces oficiales y Constitución local; resto de textos, trazabilidad y vigencia pendientes. |
 | CHG-005 | Resúmenes y esquemas | Índice constitucional, fichas y notas; cobertura exhaustiva pendiente. |
-| CHG-006 | Banco de preguntas | 267 preguntas originales: 66 anteriores, 169 de localización de artículos y 32 nuevas de fondo; ampliación y auditoría pendientes; ampliación y auditoría de respuestas pendientes. |
+| CHG-006 | Banco de preguntas | 311 preguntas originales: 66 iniciales, 169 de localización de artículos y 76 nuevas de fondo; ampliación y auditoría pendientes; ampliación y auditoría de respuestas pendientes. |
 | CHG-007 | Exámenes históricos | Hojas de respuesta para 2025 y 2026; cotejo visual de claves y digitalización de enunciados pendientes. |
 | CHG-008 | Simulacros oficiales | Simulacro genérico y calculadora cultural; formato completo de examen y validación pendientes. |
 | CHG-009 | Psicotécnicos | 15 modalidades; 3000 casos de estructura generados sin error en prueba anterior; ampliar variedad y validar soluciones y UX. |
@@ -52,3 +52,10 @@ No se considera cerrado un cambio hasta verificar los criterios de aceptación. 
 - Cuatro unidades y 15 apartados: garantías constitucionales (5), procedimiento administrativo (4), Policía Local (3), seguridad ciudadana (3), con referencias BOE. No supone completar el temario oficial.
 - 32 preguntas de fondo originales añadidas sin renumerar las anteriores: 12+8+6+6. Sesiones independientes por bloque con corrección inmediata y registro de resultados. Total 267 preguntas.
 - 15 comprobaciones simuladas superadas en las cuatro rutas de práctica, incluida persistencia anterior. No equivalen a revisión docente independiente ni a pruebas reales en dispositivos.
+
+## Incremento 5.1 — Derecho penal y régimen local
+- 6 unidades nuevas y 23 apartados: garantías, delito y tentativa; eximentes, penas y extinción; personas, libertad y patrimonio; salud pública, seguridad vial y Administración; municipio y ordenanzas; prevención de riesgos. 10 unidades de profundización en total, 38 apartados.
+- 44 nuevas preguntas de fondo con referencias a Código Penal, Ley 7/1985 y Ley 31/1995. Total 311; no se renumeran las anteriores.
+- Corrección de cuatro etiquetas constitucionales intercambiadas (74/75 y 100/101), incluidos los enunciados generados de esas preguntas. Las estadísticas antiguas siguen guardadas; pueden contener respuestas a las versiones erróneas.
+- Nuevas referencias oficiales a Ley 1/2018 y LO 4/2010. No se incorpora aún todo el texto de estas leyes offline.
+- 25 comprobaciones simuladas correctas, incluida continuidad de progreso y navegación de seis módulos. Registro del service worker permitido en localhost para pruebas, con límite de espera de 15 segundos en el test; se amplía prueba de navegador para módulo penal e inglés. Resultado de CI y validación física de dispositivos pendientes.
