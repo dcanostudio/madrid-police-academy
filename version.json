@@ -1,10 +1,9 @@
 {
-  "version": "5.3.1",
-  "build": 55,
+  "version": "5.3.2",
+  "build": 56,
   "changes": [
-    "Nueve fotografías locales: recuperación de la selección anterior",
-    "Tarjetas con imagen para Temario, Exámenes, Psicotécnicos y Pruebas físicas",
-    "Galería documental policial y créditos completos",
-    "Conservación del progreso y simulacro cultural"
+    "Galería inferior con contexto profesional y enlaces de estudio",
+    "Cuatro fichas informativas, referencias legales y originales fotográficos",
+    "Nueve fotografías y progreso conservados"
   ]
 }
