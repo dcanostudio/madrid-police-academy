@@ -1,5 +1,5 @@
 # Opositor Pro – Policía Municipal de Madrid
-DCanoStudio · Royal Police · v5.8 beta. Academia independiente, no oficial.
+DCanoStudio · Royal Police · v5.8.1 beta. Academia independiente, no oficial.
 ## Uso
 Abrir https://dcanostudio.github.io/madrid-police-academy/ en Safari en iPhone, usar Compartir y Añadir a pantalla de inicio. En Android, abrir en Chrome y utilizar Instalar aplicación o Añadir a pantalla de inicio. Abrir una vez con Internet y comprobar la disponibilidad offline.
 ## Datos
@@ -24,3 +24,5 @@ El entrenador físico guarda el baremo y objetivos por disciplina, compara marca
 El programa de 40 temas incorpora rutas documentales parciales. Psicotécnicos: 25 modalidades originales, cinco dimensiones y simulacro de 85 ejercicios en 53 minutos; no es una prueba homologada. Consulta las fuentes oficiales y el control de cambios.
 
 La edición 5.8 amplía Estatuto de Madrid, Capitalidad, igualdad, Ley 4/2023 y violencia de género; 383 preguntas y 21 unidades. Utilizar como beta de preparación complementaria, no como temario íntegro.
+
+El acceso a Tu música se sitúa a la izquierda por defecto y permite cambiar de lado mediante ⇄; la preferencia se guarda en el dispositivo.
