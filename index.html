@@ -126,4 +126,21 @@ body[data-page="Estudio"] article:not([data-study]) button{font-size:16px}
 .physical-trend{display:block;width:100%;max-width:520px;background:#102A50;border-radius:12px}
 .physical-legend{font-size:12px;color:#BBCFE9}
 @media(min-width:700px){#phy-discipline-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#phy-discipline-list article{margin:0}}
-</style><header><img class="emblem" src="emblem.svg" alt="Emblema de Policía Municipal de Madrid, referencia de estudio"><small>DCANOSTUDIO · CAMPUS</small><h1>Opositor Pro</h1><span class="brand-subtitle">Policía Municipal de Madrid</span><small>Academia independiente · Edición 5.5.1 beta · No oficial</small></header><main id="m"></main><nav id="nav" aria-label="Navegación principal"></nav><script src="app.js?v=59"></script></html>
+
+/* Psychotechnical illustrations: white test-sheet surface, legible monochrome geometry. */
+.psych-visual-grid{display:grid;grid-template-columns:repeat(var(--psych-cols,3),minmax(0,1fr));gap:7px;max-width:510px;margin:14px auto;padding:10px;border-radius:15px;background:#E6EDF6}
+.psych-visual-grid[style*=":1"]{max-width:190px}
+.psych-cell{aspect-ratio:1;min-width:0;display:grid;place-items:center}
+.psych-cell svg,.psych-visual-option svg{display:block;width:100%;height:auto;max-height:150px}
+.psych-missing{display:grid;place-items:center;width:100%;height:100%;border:2px dashed #6C829D;border-radius:8px;color:#14243A;font-size:30px;font-weight:800;background:#F8FAFC}
+.psych-option-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+.psych-visual-option{display:grid!important;grid-template-columns:26px minmax(0,1fr);align-items:center;gap:8px;min-width:0;padding:9px!important}
+.psych-letter{display:inline-grid;place-items:center;flex:none;width:24px;height:24px;margin-right:8px;border-radius:6px;background:#0C2347;color:#EAC36D;font-weight:800;font-size:13px}
+.psych-visual-option .psych-letter{margin:0}
+.psych-attention-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding:12px;background:#F4F7FA;color:#14243A;border-radius:12px;font:700 clamp(12px,3.8vw,18px)/1.4 monospace;text-align:center;margin:14px 0}
+.psych-attention-grid span{padding:8px 0;border:1px solid #CBD5E1;border-radius:5px;background:white}
+.psych-correction{width:125px;margin:12px 0}
+.psych-correction svg{width:100%;height:auto}
+#psych-clock{display:inline-block;background:#0C2347;border:1px solid #EAC36D;color:#EAC36D;padding:7px 14px;border-radius:10px;font-size:24px;font-variant-numeric:tabular-nums}
+@media(min-width:700px){.psych-option-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.psych-attention-grid{grid-template-columns:repeat(8,minmax(0,1fr))}}
+</style><header><img class="emblem" src="emblem.svg" alt="Emblema de Policía Municipal de Madrid, referencia de estudio"><small>DCANOSTUDIO · CAMPUS</small><h1>Opositor Pro</h1><span class="brand-subtitle">Policía Municipal de Madrid</span><small>Academia independiente · Edición 5.7 beta · No oficial</small></header><main id="m"></main><nav id="nav" aria-label="Navegación principal"></nav><script src="app.js?v=61"></script></html>
