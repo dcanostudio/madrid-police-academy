@@ -1,0 +1,40 @@
+name: Browser and accessibility QA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - app.js
+      - index.html
+      - sw.js
+      - constitution.json
+      - tests/browser-smoke.cjs
+      - .github/workflows/browser-qa.yml
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install pinned test tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/qa" --no-save --ignore-scripts playwright@1.61.1 axe-core@4.12.1
+          "$RUNNER_TEMP/qa/node_modules/.bin/playwright" install --with-deps chromium webkit
+      - name: Check script and start local server
+        run: |
+          node --check app.js
+          node --check sw.js
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/opositor-qa.log 2>&1 &
+      - name: Browser and WCAG checks
+        env:
+          NODE_PATH: ${{ runner.temp }}/qa/node_modules
+        run: node tests/browser-smoke.cjs
+      - name: Store accessibility report
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: accessibility-report
+          path: accessibility-report.json
+          if-no-files-found: ignore
