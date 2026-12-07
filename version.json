@@ -1,9 +1,9 @@
 {
-  "version": "5.8",
-  "build": 62,
+  "version": "5.8.1",
+  "build": 63,
   "changes": [
-    "Cinco unidades jurídicas: Estatuto, Capitalidad, igualdad, Ley 4/2023 y violencia de género",
-    "36 preguntas jurídicas nuevas (383 en total), vinculadas a los temas oficiales",
-    "Se mantienen diseño, psicotécnicos visuales y progreso"
+    "Tu música: pestaña lateral con Spotify y sonrisa",
+    "Izquierda por defecto, botón para mover a la derecha y preferencia guardada",
+    "Sin cambios en las fotografías, módulos docentes ni historial"
   ]
 }
