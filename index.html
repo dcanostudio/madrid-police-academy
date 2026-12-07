@@ -161,4 +161,15 @@ body[data-page="Estudio"] article:not([data-study]) button{font-size:16px}
 .music-side-tab:focus-visible,.music-side-switch:focus-visible{outline:2px solid #EAC36D;outline-offset:2px}
 @media(min-width:700px){.home-hero-dock{gap:12px;grid-template-columns:52px minmax(0,1fr)}.home-hero-dock.music-side-right{grid-template-columns:minmax(0,1fr) 52px}.music-side-tab,.music-side-switch{width:52px}}
 @media(max-width:359px){.home-hero-dock{gap:6px;grid-template-columns:44px minmax(0,1fr)}.home-hero-dock.music-side-right{grid-template-columns:minmax(0,1fr) 44px}.music-side-tab,.music-side-switch{width:44px}.home-hero-dock .hero-copy{padding:14px}.home-hero-dock .hero-copy h3{font-size:23px!important}}
-</style><header><img class="emblem" src="emblem.svg" alt="Emblema de Policía Municipal de Madrid, referencia de estudio"><small>DCANOSTUDIO · CAMPUS</small><h1>Opositor Pro</h1><span class="brand-subtitle">Policía Municipal de Madrid</span><small>Academia independiente · Edición 5.8.1 beta · No oficial</small></header><main id="m"></main><nav id="nav" aria-label="Navegación principal"></nav><script src="app.js?v=63"></script></html>
+
+/* Keep the chosen music rail beside the complete home content, including long scrolls.
+   Sticky, not a floating overlay: the side column reserves its own touch area. */
+.home-scroll-content{min-width:0}
+.home-hero-dock{align-items:start}
+.home-hero-dock .music-side-rail{position:-webkit-sticky;position:sticky;align-self:start;top:calc(env(safe-area-inset-top,0px) + clamp(12px,22vh,160px));z-index:2}
+.home-hero-dock .music-side-rail button{touch-action:manipulation}
+.home-scroll-content .tilegrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:700px){.home-scroll-content .tilegrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:359px){.home-scroll-content .tilegrid{grid-template-columns:1fr}}
+@media(max-height:430px){.home-hero-dock .music-side-rail{top:calc(env(safe-area-inset-top,0px) + 8px);gap:4px}.music-side-tab{min-height:120px;gap:4px;padding-block:5px}.music-tab-label{font-size:12px}.music-tab-symbol{width:24px;height:24px}.music-tab-symbol .spotify-icon{width:18px;height:18px}.music-tab-smile{font-size:15px}.music-side-switch{min-height:44px}}
+</style><header><img class="emblem" src="emblem.svg" alt="Emblema de Policía Municipal de Madrid, referencia de estudio"><small>DCANOSTUDIO · CAMPUS</small><h1>Opositor Pro</h1><span class="brand-subtitle">Policía Municipal de Madrid</span><small>Academia independiente · Edición 5.8.2 beta · No oficial</small></header><main id="m"></main><nav id="nav" aria-label="Navegación principal"></nav><script src="app.js?v=64"></script></html>
