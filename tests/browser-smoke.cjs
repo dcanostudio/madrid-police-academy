@@ -23,8 +23,13 @@ const reports = [];
         reports.push({browser:name,view,violations:result.violations.map(v=>({id:v.id,impact:v.impact,description:v.description,nodes:v.nodes.map(n=>n.target)}))});
       };
       assert.equal(await page.locator('.premium-hero').count(),1);
+      assert.equal(await page.locator('.tile .tile-image').count(),4);
+      assert.equal(await page.locator('.photo-strip img').count(),4);
+      const backgrounds=await page.locator('.tile-image').evaluateAll(els=>els.map(el=>getComputedStyle(el).backgroundImage));
+      assert.ok(backgrounds.every(x=>x.includes('.webp')));
+      assert.ok(await page.locator('.photo-strip img').evaluateAll(els=>els.every(el=>!!el.alt)));
       const images = await page.evaluate(async () => {
-        return await Promise.all(['police-promotion.webp','athletics.webp'].map(async name => { const r=await fetch('./media/'+name); return {ok:r.ok,size:(await r.blob()).size}; }));
+        return await Promise.all(["police-promotion.webp","athletics.webp","police-traffic.webp","police-vehicle.webp","police-uniform.webp","exam.webp","logic.webp","study.webp","runner.webp"].map(async name => { const r=await fetch('./media/'+name); return {ok:r.ok,size:(await r.blob()).size}; }));
       });
       assert.ok(images.every(x=>x.ok&&x.size>1000&&x.size<400000));
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1));
