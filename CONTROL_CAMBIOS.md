@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.8.1 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.8.2 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -135,3 +135,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## Incremento 5.8.1 — Acceso musical ambidiestro
 - La tarjeta musical de Inicio se sustituye por una pestaña vertical al lado de la portada, con símbolo Spotify y sonrisa. La ilustración de bailarines y cuatro listas se conservan en la pantalla musical. Por petición del usuario, lado izquierdo por defecto y botón independiente ⇄ para cambiar a derecha/izquierda. Preferencia `musicSide` guardada localmente, sin modificar datos anteriores.
 - Pestaña integrada en el flujo de Inicio (no flotante sobre contenidos), sin acceso superpuesto en exámenes ni simulacros. Áreas táctiles de al menos 44 px y etiquetas accesibles. Se mantienen los otros elementos de diseño. Diez comprobaciones simuladas superadas; añadidas pruebas de navegador de ambos lados, persistencia y ausencia en Test. QA de 5.8.1 y prueba iPhone pendientes.
+
+## Incremento 5.8.2 — Pestaña musical durante el desplazamiento
+- La columna lateral abarca toda la portada (incluida la galería y resultados). Pestaña sticky con margen de zona segura, por encima de navegación inferior, sin superponer contenidos. Cambio de lado mediante movimiento del nodo existente, conservación de scroll y preferencia local. Ajuste de tarjetas en pantallas estrechas para no ocultar texto. Sin acceso en exámenes; identidad y contenidos conservados.
+- 10 comprobaciones simuladas de estructura y datos correctas. Añadidas pruebas en Chromium y WebKit de desplazamiento hasta final, cambio de lado a mitad de página, ausencia de solapamiento, interacción y anchura de 320 px. Resultado de esta QA y despliegue pendientes. No se ha probado en iPhone físico.
