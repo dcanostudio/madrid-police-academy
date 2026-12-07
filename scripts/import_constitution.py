@@ -68,7 +68,7 @@ def parse(data, as_of):
             articles[n] = record
         else:
             title_norm = title.casefold()
-            if bid == "pr" or "preámbulo" in title_norm:
+            if bid == "pr" or "preámbulo" in title_norm or ("deseando establecer la justicia" in " ".join(paragraphs).casefold() and "soberanía" in " ".join(paragraphs).casefold()):
                 preamble.append(record)
             elif "adicional" in title_norm and kind != "titulo":
                 additional.append(record)
@@ -83,6 +83,7 @@ def parse(data, as_of):
         raise ValueError(f"Missing/unexpected articles: {sorted(set(range(1,170)) - set(articles))}")
     # Dispositions may be returned as grouped blocks; fail rather than assume coverage.
     if not preamble or len(additional) != 4 or len(transitional) != 9 or len(derogatory) != 1 or len(final) != 1:
+        print("Non-article blocks:", [(b["id"], b["title"], b["kind"], b["paragraphs"][0][:85]) for b in blocks if not re.fullmatch(r"a\d+", b["id"])])
         raise ValueError(f"Unexpected preamble/disposition structure: {len(preamble)}, {len(additional)}, {len(transitional)}, {len(derogatory)}, {len(final)}")
     if articles[69]["publication"] < "20260520" and as_of >= "20260520":
         raise ValueError("Article 69 does not include 2026 reform")
