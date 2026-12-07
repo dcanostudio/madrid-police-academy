@@ -1,9 +1,10 @@
 {
-  "version": "5.0",
-  "build": 51,
+  "version": "5.1",
+  "build": 52,
   "changes": [
-    "Cuatro unidades de profundización jurídica con referencia BOE",
-    "32 nuevas preguntas de fondo y práctica por bloque",
-    "Constitución, procedimiento administrativo, Policía Local y seguridad ciudadana"
+    "Seis unidades jurídicas nuevas: Código Penal, régimen local y prevención",
+    "44 preguntas nuevas de contenido jurídico (311 en total)",
+    "Corrección de etiquetas constitucionales 74, 75, 100 y 101",
+    "Pruebas offline en servidor local y más fuentes oficiales"
   ]
 }
