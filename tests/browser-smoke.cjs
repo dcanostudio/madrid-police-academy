@@ -1,0 +1,71 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const { chromium, webkit } = require('playwright');
+const axe = require('axe-core');
+const url = process.env.TEST_URL || 'http://127.0.0.1:8765/';
+const reports = [];
+(async () => {
+  for (const [name, engine] of [['chromium', chromium], ['webkit', webkit]]) {
+    const browser = await engine.launch({headless:true});
+    try {
+      const context = await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2});
+      const page = await context.newPage();
+      const errors = [];
+      page.on('pageerror', err => errors.push(err.message));
+      await page.goto(url);
+      await page.getByText('Tu jornada de estudio', {exact:true}).waitFor();
+      await page.evaluate(() => {let s=JSON.parse(localStorage.getItem('mpa-campus')||'{}');s.read=[1];s.scores=['QA anterior'];localStorage.setItem('mpa-campus',JSON.stringify(s));});
+      await page.reload();
+      await page.getByText('Tu jornada de estudio', {exact:true}).waitFor();
+      const audit = async view => {
+        await page.evaluate(axe.source);
+        const result = await page.evaluate(async () => window.axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}}));
+        reports.push({browser:name,view,violations:result.violations.map(v=>({id:v.id,impact:v.impact,description:v.description,nodes:v.nodes.map(n=>n.target)}))});
+      };
+      await audit('Inicio');
+      await page.getByRole('button',{name:/Tu música/}).click();
+      assert.equal(await page.locator('a[href^="https://open.spotify.com/playlist/"]').count(),4);
+      await audit('Tu música');
+      await page.getByRole('button',{name:'Volver a Inicio',exact:true}).click();
+      await page.locator('nav').getByRole('button',{name:'Perfil',exact:true}).click();
+      await page.getByRole('button',{name:/Configurar tiempo/}).click();
+      await page.locator('#study-minutes').fill('60');
+      await page.getByRole('button',{name:/Guardar y generar plan/}).click();
+      assert.match(await page.locator('#study-schedule').innerText(),/21 min de repaso/);
+      assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('mpa-campus')).studySettings.minutes),60);
+      await audit('Planificador');
+      await page.locator('nav').getByRole('button',{name:'Test',exact:true}).click();
+      await page.getByRole('button',{name:/Repasar Constitución y errores/}).click();
+      await page.getByRole('button',{name:/Repaso constitucional/}).click();
+      await page.locator('main button.option').first().click();
+      await page.getByRole('button',{name:'Continuar',exact:true}).click();
+      assert.match(await page.locator('main').innerText(),/2 \/ 20/);
+      await audit('Práctica focalizada');
+      const persisted=await page.evaluate(()=>JSON.parse(localStorage.getItem('mpa-campus')));
+      assert.equal(persisted.read[0],1);
+      assert.equal(persisted.scores[0],'QA anterior');
+      assert.equal(await page.evaluate(()=>typeof window.fetch),'function');
+      const corpus=await page.evaluate(async()=>await (await fetch('./constitution.json')).json());
+      assert.equal(Object.keys(corpus.articles).length,169);
+      assert.equal(corpus.additional.length,4);
+      assert.equal(corpus.transitional.length,9);
+      assert.deepEqual(errors,[]);
+      if(name==='chromium'){
+        await page.evaluate(async()=>{await navigator.serviceWorker.ready;});
+        await page.reload();
+        await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
+        await context.setOffline(true);
+        await page.reload();
+        await page.getByText('Tu jornada de estudio',{exact:true}).waitFor();
+        const offline=await page.evaluate(async()=>await(await fetch('./constitution.json')).json());
+        assert.equal(Object.keys(offline.articles).length,169);
+        await context.setOffline(false);
+      }
+      console.log(name+': functional checks passed');
+    } finally {await browser.close();}
+  }
+  fs.writeFileSync('accessibility-report.json',JSON.stringify(reports,null,2));
+  const count=reports.reduce((n,r)=>n+r.violations.length,0);
+  console.log('Accessibility findings (view/rule pairs): '+count);
+  if(count){console.error('Accessibility findings require review.');process.exitCode=1;}
+})().catch(err=>{console.error(err);fs.writeFileSync('accessibility-report.json',JSON.stringify(reports,null,2));process.exitCode=1;});
