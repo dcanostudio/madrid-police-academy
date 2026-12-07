@@ -1,11 +1,10 @@
 {
-  "version": "4.6",
-  "build": 46,
+  "version": "4.7",
+  "build": 47,
   "changes": [
-    "Centro de actualizaciones y aviso de nueva versión",
-    "Plan diario adaptado a repasos pendientes",
-    "Práctica de inglés y francés complementaria",
-    "Entrevista por competencias",
-    "Preguntas adicionales de estructura constitucional"
+    "Recuperación de simulacros interrumpidos",
+    "Guía de cobertura de 40 temas (parcial)",
+    "Biblioteca de fuentes jurídicas oficiales",
+    "Mejoras de caché offline"
   ]
 }
