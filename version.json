@@ -1,9 +1,9 @@
 {
-  "version": "5.13",
-  "build": 69,
+  "version": "5.14",
+  "build": 70,
   "changes": [
-    "Tres unidades de tráfico: señalización, inmovilización/retirada y accidentes (18 preguntas; total 436)",
-    "Repaso adaptativo con intervalos de 1, 3, 7, 14 y 30 días",
-    "Actividad diaria de respuestas y aciertos; conservación de resultados previos"
+    "40 temas con unidad asignada, cobertura didáctica parcial",
+    "6 unidades municipales y autonómicas, 37 nuevas preguntas (473 en total)",
+    "Fuentes actualizadas de movilidad, zonas verdes y venta ambulante"
   ]
 }
