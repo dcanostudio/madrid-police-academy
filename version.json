@@ -1,9 +1,10 @@
 {
-  "version": "5.5.1",
-  "build": 59,
+  "version": "5.7",
+  "build": 61,
   "changes": [
-    "Entrenador físico personalizado y baremos contrastados",
-    "Régimen disciplinario de Policía Local: 8 preguntas nuevas",
-    "335 preguntas de entrenamiento y 13 unidades de profundización"
+    "25 modalidades psicotécnicas en las cinco dimensiones exigidas",
+    "Matrices, puntos, secuencias, reflejos y giros con dibujos SVG originales",
+    "Simulacro mixto de 85 preguntas en 53 minutos, guardado y corrección",
+    "40 rutas documentales y 38 referencias institucionales; 347 preguntas de temario"
   ]
 }
