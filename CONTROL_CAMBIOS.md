@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v4.9.1 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.0 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -10,7 +10,7 @@ No se considera cerrado un cambio hasta verificar los criterios de aceptación. 
 | CHG-003 | Temario oficial completo | Guía de alcance de 40 temas y fichas parciales; desarrollo exhaustivo y matriz de cobertura pendientes. |
 | CHG-004 | Biblioteca legislativa | Enlaces oficiales y Constitución local; resto de textos, trazabilidad y vigencia pendientes. |
 | CHG-005 | Resúmenes y esquemas | Índice constitucional, fichas y notas; cobertura exhaustiva pendiente. |
-| CHG-006 | Banco de preguntas | 235 preguntas originales: 66 anteriores y 169 de localización de artículos; no equivalen a 235 cuestiones jurídicas de fondo; ampliación y auditoría de respuestas pendientes. |
+| CHG-006 | Banco de preguntas | 267 preguntas originales: 66 anteriores, 169 de localización de artículos y 32 nuevas de fondo; ampliación y auditoría pendientes; ampliación y auditoría de respuestas pendientes. |
 | CHG-007 | Exámenes históricos | Hojas de respuesta para 2025 y 2026; cotejo visual de claves y digitalización de enunciados pendientes. |
 | CHG-008 | Simulacros oficiales | Simulacro genérico y calculadora cultural; formato completo de examen y validación pendientes. |
 | CHG-009 | Psicotécnicos | 15 modalidades; 3000 casos de estructura generados sin error en prueba anterior; ampliar variedad y validar soluciones y UX. |
@@ -47,3 +47,8 @@ No se considera cerrado un cambio hasta verificar los criterios de aceptación. 
 - Francés retirado de los módulos de preparación y selección de hojas históricas. Las fuentes oficiales conservan sus condiciones originales; no se altera el contenido de documentos oficiales.
 - 32 ejercicios de inglés (16 anteriores y 16 nuevos), sesiones aleatorias de 10. Se preservan los datos históricos del dispositivo, incluidos posibles resultados o borradores previos de francés, sin exponerlos en la navegación.
 - Ocho comprobaciones de integración simulada superadas. Pendientes: auditoría B1, pruebas reales en navegador/dispositivos y confirmación de publicación.
+
+## Incremento 5.0 — Profundización jurídica
+- Cuatro unidades y 15 apartados: garantías constitucionales (5), procedimiento administrativo (4), Policía Local (3), seguridad ciudadana (3), con referencias BOE. No supone completar el temario oficial.
+- 32 preguntas de fondo originales añadidas sin renumerar las anteriores: 12+8+6+6. Sesiones independientes por bloque con corrección inmediata y registro de resultados. Total 267 preguntas.
+- 15 comprobaciones simuladas superadas en las cuatro rutas de práctica, incluida persistencia anterior. No equivalen a revisión docente independiente ni a pruebas reales en dispositivos.
