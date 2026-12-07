@@ -1,9 +1,9 @@
 {
-  "version": "5.20",
-  "build": 76,
+  "version": "5.21",
+  "build": 77,
   "changes": [
-    "Spotify integrado como sexto acceso fijo de la barra inferior",
-    "Eliminada la pestaña lateral; pantalla principal a ancho completo",
-    "Acceso desde cualquier sección con las mismas listas existentes"
+    "Consulta interna de artículos constitucionales desde correcciones y resultados",
+    "Lector offline con retorno a la misma respuesta sin recalcular puntuación",
+    "12 listas adicionales de Spotify (16 total)"
   ]
 }

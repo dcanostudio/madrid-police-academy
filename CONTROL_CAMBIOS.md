@@ -197,3 +197,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## Incremento 5.20 — Spotify en navegación inferior
 - Acceso fijo Spotify a la derecha de Perfil, disponible en las secciones principales. Retirada del carril lateral y del selector. La portada recupera ancho completo. Navegación a Música mediante el mismo control de salida y guardado de simulacros que las otras secciones.
 - QA actualizada para seis botones y área táctil de 44px a 320/390px con scroll, listas existentes y vuelta a Inicio. Build 76, caché mpa-campus-45. Sin cambios del banco de 532 preguntas. CI pendiente.
+
+## Incremento 5.21 — Consulta constitucional desde correcciones
+- Enlaces de referencias explícitas CE/Constitución y límites de rangos del índice. Diálogo accesible de consulta offline, retorno sin duplicar intentos, registro opcional de artículo repasado. Aplicado a práctica, simulacros finalizados y rendimiento; no revela respuestas durante examen.
+- 12 listas nuevas de Spotify, 16 total. Build 77, caché mpa-campus-46. QA ampliada para conservación de puntuación y acceso offline. Pendiente ejecución.
