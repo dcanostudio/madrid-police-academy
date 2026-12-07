@@ -1,5 +1,5 @@
 # Opositor Pro – Policía Municipal de Madrid
-DCanoStudio · Royal Police · v5.14 beta. Academia independiente, no oficial.
+DCanoStudio · Royal Police · v5.15 beta. Academia independiente, no oficial.
 ## Uso
 Abrir https://dcanostudio.github.io/madrid-police-academy/ en Safari en iPhone, usar Compartir y Añadir a pantalla de inicio. En Android, abrir en Chrome y utilizar Instalar aplicación o Añadir a pantalla de inicio. Abrir una vez con Internet y comprobar la disponibilidad offline.
 ## Datos
@@ -40,3 +40,5 @@ La edición 5.11 añade dos unidades (espectáculos públicos y organización ju
 5.13: tres unidades nuevas, 436 preguntas y 29 unidades; repaso adaptativo y registro diario. Fuentes: RGC arts. 56–59, 129 y 133; RDL 6/2015 arts. 104–105. No equivale a cobertura integral.
 
 5.14: 40/40 temas tienen unidad enlazada (no desarrollo íntegro), 35 unidades y 473 preguntas. Se han añadido unidades de Reglamento del Cuerpo, Reglamento Marco (2), zonas verdes, movilidad y venta ambulante. El texto íntegro del Reglamento del Cuerpo y revisión de posibles reformas del Decreto 210/2021 requieren cotejo adicional.
+
+5.15: 505 preguntas, 38 unidades, 88 ejercicios EN y práctica por tema. Nuevas unidades con referencias a Ley 39/2015, Ley 7/1985 y LO 4/2015. Se conservan índices previos. Los recuentos por tema pueden compartir preguntas; no equivalen a desarrollo íntegro.

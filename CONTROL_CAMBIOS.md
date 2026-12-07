@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.14 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.15 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -171,3 +171,8 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 - Seis unidades y 37 preguntas (473 total), 35 unidades. 40 temas enlazan material propio o compartido. No equivale al 100% de desarrollo didáctico.
 - Fuentes: INAP Decreto 210/2021, sede municipal ordenanzas de zonas verdes, movilidad (actualización 03/06/2026), venta ambulante (31/12/2022), reglamento del Cuerpo (índice/anotaciones). Pendiente comprobación íntegra del reglamento del Cuerpo y vigencia de cada artículo del Marco.
 - Build 70, caché mpa-campus-39; índices históricos preservados; QA ampliada para cobertura 40/40.
+
+## Incremento 5.15 — Práctica específica y refuerzo B1
+- CI 5.13 y 5.14 correctas, publicación y navegador/accesibilidad.
+- 32 preguntas jurídicas y 3 unidades nuevas (505 y 38 total); 32 ejercicios originales EN B1 (88 total). Fuentes BOE: Ley 39/2015, Ley 7/1985 y LO 4/2015. Comprobación estática de duplicados exactos y formato, pendiente revisión docente independiente.
+- Selector de práctica de los 40 temas; métricas de preguntas practicadas, sin confundir con dominio del tema. Build 71, caché mpa-campus-40. CI nueva pendiente.

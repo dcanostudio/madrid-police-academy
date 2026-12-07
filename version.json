@@ -1,9 +1,9 @@
 {
-  "version": "5.14",
-  "build": 70,
+  "version": "5.15",
+  "build": 71,
   "changes": [
-    "40 temas con unidad asignada, cobertura didáctica parcial",
-    "6 unidades municipales y autonómicas, 37 nuevas preguntas (473 en total)",
-    "Fuentes actualizadas de movilidad, zonas verdes y venta ambulante"
+    "32 nuevas preguntas jurídicas (505 total) y tres unidades (38 total)",
+    "32 ejercicios nuevos de inglés B1 (88 total)",
+    "Práctica por tema con recuento de preguntas disponibles y practicadas"
   ]
 }
