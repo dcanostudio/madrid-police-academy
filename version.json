@@ -1,9 +1,9 @@
 {
-  "version": "5.5",
-  "build": 58,
+  "version": "5.5.1",
+  "build": 59,
   "changes": [
-    "Entrenador físico: baremo personal guardado en Perfil",
-    "Objetivos por prueba, distancia a cada nota y gráficas de marcas",
-    "Tablas de hombres y mujeres cotejadas con Anexo II oficial"
+    "Entrenador físico personalizado y baremos contrastados",
+    "Régimen disciplinario de Policía Local: 8 preguntas nuevas",
+    "335 preguntas de entrenamiento y 13 unidades de profundización"
   ]
 }
