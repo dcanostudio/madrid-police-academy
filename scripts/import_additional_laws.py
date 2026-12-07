@@ -5,6 +5,7 @@ Numbered articles only. Manual verification of annexes and dispositions required
 import datetime
 import hashlib
 import json
+import re
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -41,6 +42,25 @@ def circulation_main_text(data):
     print(f"RGC: explicit annex boundary; {len(omit)} blocks excluded",flush=True)
     return ET.tostring(root,encoding="utf-8")
 
+
+def normalize_dotted_article_anchors(data):
+    """Keep actual BOE anchor IDs while disambiguating headings such as 2.bis."""
+    root = ET.fromstring(data)
+    for block in root.iter():
+        if tag(block) != "bloque":
+            continue
+        anchor=block.get("id","")
+        match=re.fullmatch(r"a(\d+)[._-](bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|undecies|duodecies)",normalized(anchor))
+        if not match:
+            continue
+        heading=block.get("titulo","")
+        head=re.match(r"^articulo\s+(\d+)\b",normalized(heading.strip()))
+        if not head or head.group(1)!=match.group(1):
+            raise ValueError(f"Unexpected heading for {anchor}: {heading}")
+        block.set("titulo","Artículo "+match.group(1)+" "+match.group(2))
+        print(f"Disambiguated article heading for anchor {anchor}",flush=True)
+    return ET.tostring(root,encoding="utf-8")
+
 def main():
     as_of = datetime.date.today().strftime("%Y%m%d")
     results = []
@@ -51,7 +71,10 @@ def main():
             data = response.read(16_000_001)
         if len(data)>16_000_000:
             raise ValueError(f"{lawid}: response too large")
-        corpus = parse_law(circulation_main_text(data) if slug=='circulacion' else data, lawid, title, minimum, required, as_of)
+        payload=circulation_main_text(data) if slug=='circulacion' else data
+        if slug=='extranjeria':
+            payload=normalize_dotted_article_anchors(payload)
+        corpus = parse_law(payload, lawid, title, minimum, required, as_of)
         corpus['sha256']=hashlib.sha256(data).hexdigest()
         if slug=='circulacion':
             corpus['scopeNote']='Cuerpo principal del reglamento; anexos y disposiciones no incluidos.'
