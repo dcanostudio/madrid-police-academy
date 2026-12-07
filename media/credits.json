@@ -22,5 +22,89 @@
     "bytes": 90318,
     "width": 607,
     "height": 850
+  },
+  {
+    "file": "police-traffic.webp",
+    "title": "Power outages in Madrid - 2025-04-28 11.jpg",
+    "author": "Javier Perez Montes",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Power_outages_in_Madrid_-_2025-04-28_11.jpg",
+    "modifications": "Redimensionado, conversión WebP y eliminación de EXIF; recorte visual CSS.",
+    "sha256": "39a0762437ee7994e6c5cc64a0fbc316c2289f9206e3239928d426ecebf78dbe",
+    "bytes": 75950,
+    "width": 557,
+    "height": 650
+  },
+  {
+    "file": "police-vehicle.webp",
+    "title": "Toyota Land Cruiser - Policia Municipal - Calle de Marcelo Usera - Madrid 01.jpg",
+    "author": "Javier Perez Montes",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_-_Policia_Municipal_-_Calle_de_Marcelo_Usera_-_Madrid_01.jpg",
+    "modifications": "Redimensionado, conversión WebP y eliminación de EXIF; recorte visual CSS.",
+    "sha256": "f6de72a80b07f0f2a7f19a66746f3501bd575182bf5c4bcf84d029b45a947448",
+    "bytes": 127806,
+    "width": 850,
+    "height": 567
+  },
+  {
+    "file": "police-uniform.webp",
+    "title": "Nuevos uniformes para Policía Municipal (02).jpg",
+    "author": "Diario de Madrid",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nuevos_uniformes_para_Polic%C3%ADa_Municipal_%2802%29.jpg",
+    "modifications": "Redimensionado, conversión WebP y eliminación de EXIF; recorte visual CSS.",
+    "sha256": "f4690cb49acbd2cd1a07768f2ce71892f1970e8c7ed955cbde554e0fb64c7e4a",
+    "bytes": 50388,
+    "width": 850,
+    "height": 566
+  },
+  {
+    "file": "exam.webp",
+    "title": "Examen tipo test.jpg",
+    "author": "Spinning Pulsar",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Examen_tipo_test.jpg",
+    "modifications": "Redimensionado, conversión WebP y eliminación de EXIF; recorte visual CSS.",
+    "sha256": "4ee30565a9578a770dd0dbfd160c9fbc8b5e3b380758c94d5eb6e1c3cca71622",
+    "bytes": 27314,
+    "width": 850,
+    "height": 638
+  },
+  {
+    "file": "logic.webp",
+    "title": "Rubik's cubing.jpg",
+    "author": "Radhika41",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Rubik%27s_cubing.jpg",
+    "modifications": "Redimensionado, conversión WebP y eliminación de EXIF; recorte visual CSS.",
+    "sha256": "9d24c6ebea4f26decc7b8618e8baa82dcb3e0e1b266d15f3dc5e32458cd566fa",
+    "bytes": 18244,
+    "width": 487,
+    "height": 650
+  },
+  {
+    "file": "study.webp",
+    "title": "Stacks of Books Beside a Man Typing on Laptop",
+    "author": "Tima Miroshnichenko",
+    "license": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/stacks-of-books-beside-a-man-typing-on-laptop-9572709/",
+    "modifications": "Redimensionado, conversión WebP y eliminación de EXIF; recorte visual CSS.",
+    "sha256": "3a6c846ecb2e8b754ea16a1a6f1517f21fa3541169b6c2ee6ee31140c46f2bd3",
+    "bytes": 58642,
+    "width": 850,
+    "height": 567
+  },
+  {
+    "file": "runner.webp",
+    "title": "Runner at Start at Stadium",
+    "author": "Andrius Šimkus",
+    "license": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/runner-at-start-at-stadium-8820689/",
+    "modifications": "Redimensionado, conversión WebP y eliminación de EXIF; recorte visual CSS.",
+    "sha256": "04b567c0adc2c3fed28bdc9906aefb4742145b9737049dea7bd0831f62c12287",
+    "bytes": 35094,
+    "width": 433,
+    "height": 650
   }
 ]
