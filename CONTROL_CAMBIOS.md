@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.9 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.10 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -144,3 +144,8 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 - 5.8.2 superó QA Chromium/WebKit (47934363092), 0 hallazgos axe en las pantallas analizadas. No equivale a validación física en iPhone.
 - Importación adicional 47934853988 correcta: 8 nuevos corpus, 720 artículos numerados, 16 normas en catálogo local (2003 artículos numerados), más 169 de Constitución: 2172 en total. RGC: cuerpo principal, excluye anexos. Otros textos: articulado numerado, no incluye todas las disposiciones ni anexos; algunos artículos pueden estar derogados o no vigentes. No sustituye una revisión jurídica integral. Se preservan identificadores BOE con punto en Extranjería, p. ej. a2.bis. Consulta oficial 07/12/2026.
 - 3 unidades de profundización y 20 preguntas adicionales: tráfico, extranjería y drogodependencias. Total 403 preguntas y 24 unidades. Cotejo de preceptos con fuentes BOE. No supone completar los temas 28, 30, 35 o 36. 38 comprobaciones simuladas superadas de integración, búsquedas, prácticas y persistencia. Ampliadas pruebas offline a 16 normas y consulta del artículo 2 bis. QA 5.9 y publicación pendientes.
+
+## Incremento 5.10 — Royal Police Flow e inglés
+- Renovación CSS sobre la estructura existente: emblema y fotografías conservados, navegación flotante con áreas seguras, contraste y foco visible, transiciones de interacción y adaptación de tarjetas en pantallas estrechas. Se respeta la preferencia del sistema de movimiento reducido. La pestaña de música continúa en su columna sticky original.
+- 24 ejercicios originales de inglés añadidos al final del banco, con tres opciones y explicación de cada respuesta. Total declarado: 56; sin renumeración de ejercicios ni preguntas jurídicas. Nivel B1 orientativo, no homologado.
+- Build 66, caché mpa-campus-35. Conservación de la clave localStorage y rutas. Comprobación estática de anclajes y formato de nuevas preguntas; CI, inspección visual real, pruebas de iPhone y auditoría docente pendientes. No se considera completado el proyecto.

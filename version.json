@@ -1,9 +1,9 @@
 {
-  "version": "5.9",
-  "build": 65,
+  "version": "5.10",
+  "build": 66,
   "changes": [
-    "Biblioteca offline ampliada con 720 artículos numerados y ocho normas adicionales",
-    "Tres unidades nuevas: tráfico, extranjería y drogodependencias; 20 preguntas",
-    "403 preguntas de temario y 24 unidades; estética intacta"
+    "Royal Police Flow: nueva capa visual, navegación flotante y adaptación a pantallas estrechas",
+    "Inglés: 24 preguntas nuevas con explicación (56 en total)",
+    "Estructura, fotografías, datos locales y banco jurídico existentes conservados"
   ]
 }
