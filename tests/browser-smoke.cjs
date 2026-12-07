@@ -69,6 +69,23 @@ const reports = [];
         await page.getByText('Tu jornada de estudio',{exact:true}).waitFor();
         const offline=await page.evaluate(async()=>await(await fetch('./constitution.json')).json());
         assert.equal(Object.keys(offline.articles).length,169);
+        const catalog=await page.evaluate(async()=>await(await fetch('./leyes/index.json')).json());
+        assert.equal(catalog.laws.length,8);
+        let legalTotal=0;
+        for(const law of catalog.laws){
+          const snapshot=await page.evaluate(async(slug)=>await(await fetch('./leyes/'+slug+'.json')).json(),law.slug);
+          assert.equal(snapshot.articles.length,law.count);
+          legalTotal+=snapshot.articles.length;
+        }
+        assert.equal(legalTotal,1283);
+        await page.locator('nav').getByRole('button',{name:'Estudio',exact:true}).click();
+        await page.getByRole('button',{name:'Biblioteca de fuentes oficiales',exact:true}).click();
+        await page.getByRole('button',{name:/Normativa sin conexión/}).click();
+        await page.getByRole('button',{name:/Código Penal · LO 10\/1995/}).click();
+        await page.locator('#law-query').fill('379');
+        await page.getByRole('button',{name:/Artículo 379/}).click();
+        assert.match(await page.locator('main').innerText(),/Artículo 379/);
+        await audit('Lector jurídico offline');
         await context.setOffline(false);
       }
       console.log(name+': functional checks passed');
