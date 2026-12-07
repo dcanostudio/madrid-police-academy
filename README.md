@@ -1,5 +1,5 @@
 # Opositor Pro – Policía Municipal de Madrid
-DCanoStudio · Royal Police · v5.4 beta. Academia independiente, no oficial.
+DCanoStudio · Royal Police · v5.5 beta. Academia independiente, no oficial.
 ## Uso
 Abrir https://dcanostudio.github.io/madrid-police-academy/ en Safari en iPhone, usar Compartir y Añadir a pantalla de inicio. En Android, abrir en Chrome y utilizar Instalar aplicación o Añadir a pantalla de inicio. Abrir una vez con Internet y comprobar la disponibilidad offline.
 ## Datos
@@ -18,3 +18,5 @@ Royal Police Premium incluye nueve fotografías documentales e ilustrativas lice
 La galería inferior añade información didáctica, accesos a módulos y enlaces a fuentes y créditos originales.
 
 Tu música utiliza una ilustración vectorial original y el símbolo identificativo de Spotify (Simple Icons, marca de su titular) exclusivamente para enlaces a las listas externas. La academia es independiente.
+
+El entrenador físico guarda el baremo y objetivos por disciplina, compara marcas con el Anexo II y muestra gráficas por categoría sin recalificar historiales anteriores.
