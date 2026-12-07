@@ -1,10 +1,10 @@
 {
-  "version": "5.3",
-  "build": 54,
+  "version": "5.3.1",
+  "build": 55,
   "changes": [
-    "Royal Police Premium: diseño renovado y dos fotografías libres locales",
-    "Simulacro cultural de 95 minutos: 80 temario, 10 inglés, 5 reservas",
-    "Créditos fotográficos y conservación del progreso",
-    "Biblioteca jurídica local y caché de fotografías"
+    "Nueve fotografías locales: recuperación de la selección anterior",
+    "Tarjetas con imagen para Temario, Exámenes, Psicotécnicos y Pruebas físicas",
+    "Galería documental policial y créditos completos",
+    "Conservación del progreso y simulacro cultural"
   ]
 }
