@@ -76,3 +76,17 @@ No se considera cerrado un cambio hasta verificar los criterios de aceptación. 
 - Régimen disciplinario · LO 4/2010: 50 artículos numerados.
 - Lector con búsqueda por número o texto sin distinción de acentos, 30 resultados por página, navegación anterior/siguiente y notas editoriales separadas. 37 verificaciones simuladas con los ocho corpus reales; datos previos conservados.
 - Precarga de archivos en service worker v22. Añadidas pruebas de consulta offline de los 8 corpus y lector. Validación real 5.2 pendiente de resultado CI. Tras regenerar los corpus, actualizar el catálogo, versionado y caché en una nueva release; revisar vigencia y fidelidad jurídica antes de cerrar.
+
+## CHG-022 — Rediseño visual Royal Police (solicitado por el usuario)
+Estado: selección de recursos y diseño conceptual; integración al finalizar los módulos principales. No se modifican las pantallas de producción en esta fase.
+- Mantener la marca, el emblema, la paleta azul marino/ocre, el carácter de academia independiente y todos los flujos funcionales.
+- Portada con fotografía documental, tarjetas de módulo con fotografía e iconos, nuevos botones principales y secundarios, mejor jerarquía tipográfica y adaptación a móvil/ordenador. Mantener contraste, áreas táctiles y navegación accesible.
+- Recursos candidatos identificados el 07/12/2026:
+  - [Nueva promoción de policías municipales (02)](https://commons.wikimedia.org/wiki/File:Nueva_promoci%C3%B3n_de_polic%C3%ADas_municipales_(02).jpg), Diario de Madrid, CC BY 4.0.
+  - [Power outages in Madrid - 2025-04-28 11](https://commons.wikimedia.org/wiki/File:Power_outages_in_Madrid_-_2025-04-28_11.jpg), Javier Perez Montes, CC BY-SA 4.0.
+  - [Toyota Land Cruiser - Policia Municipal - Calle de Marcelo Usera - Madrid 01](https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_-_Policia_Municipal_-_Calle_de_Marcelo_Usera_-_Madrid_01.jpg), Javier Perez Montes, CC BY-SA 4.0.
+  - [Nuevos uniformes para Policía Municipal (02)](https://commons.wikimedia.org/wiki/File:Nuevos_uniformes_para_Polic%C3%ADa_Municipal_(02).jpg), CC BY 4.0; confirmar crédito exacto en ficha antes de publicar.
+  - [Runner at Start at Stadium](https://www.pexels.com/photo/runner-at-start-at-stadium-8820689/), licencia Pexels; confirmar crédito y restricciones.
+  - [Stacks of Books Beside a Man Typing on Laptop](https://www.pexels.com/photo/stacks-of-books-beside-a-man-typing-on-laptop-9572709/), Tima Miroshnichenko, licencia Pexels.
+- Licencias: https://creativecommons.org/licenses/by/4.0/ ; https://creativecommons.org/licenses/by-sa/4.0/ ; https://www.pexels.com/license/ . Conservar atribuciones, enlaces, indicar modificaciones y distribuir las adaptaciones de imágenes CC BY-SA con licencia compatible. Revisar derechos de imagen, marcas y ausencia de apariencia de patrocinio oficial; evitar sugerir que las personas fotografiadas avalan la academia.
+- Criterios de aceptación: revisar visualmente originales y créditos, almacenar imágenes optimizadas localmente cuando se permita, no cargar rastreadores externos, alternativa sin imagen, texto alternativo cuando corresponda, pruebas de contraste y navegación, rendimiento y caché offline, preservación de progreso y regresión funcional. Las imágenes aún no están descargadas ni incorporadas.
