@@ -1,0 +1,26 @@
+[
+  {
+    "file": "police-promotion.webp",
+    "title": "Nueva promoción de policías municipales (02).jpg",
+    "author": "Diario de Madrid",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nueva_promoci%C3%B3n_de_polic%C3%ADas_municipales_(02).jpg",
+    "modifications": "Redimensionado, conversión WebP y eliminación de EXIF; recorte visual CSS.",
+    "sha256": "bc5bac9afb3df68ce21f361756fc712f4b25c842435df241cc82e0d87bc6eb96",
+    "bytes": 83458,
+    "width": 1200,
+    "height": 685
+  },
+  {
+    "file": "athletics.webp",
+    "title": "Athletics track.jpg",
+    "author": "Elaron",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Athletics_track.jpg",
+    "modifications": "Redimensionado, conversión WebP y eliminación de EXIF; recorte visual CSS.",
+    "sha256": "af5fd55c4230d645d32cc7e800447a09732916c4e84896dfe00205de8be588ed",
+    "bytes": 90318,
+    "width": 607,
+    "height": 850
+  }
+]
