@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v4.9 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v4.9.1 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -15,7 +15,7 @@ No se considera cerrado un cambio hasta verificar los criterios de aceptación. 
 | CHG-008 | Simulacros oficiales | Simulacro genérico y calculadora cultural; formato completo de examen y validación pendientes. |
 | CHG-009 | Psicotécnicos | 15 modalidades; 3000 casos de estructura generados sin error en prueba anterior; ampliar variedad y validar soluciones y UX. |
 | CHG-010 | Preparador físico | Calculadora de cinco disciplinas; 130 pruebas aritméticas previas; cotejo oficial definitivo y pruebas reales pendientes. |
-| CHG-011 | Idiomas | 32 ejercicios originales de comprensión y gramática, 16 por idioma, sesiones de 10 preguntas; cobertura y validación B1 pendientes. |
+| CHG-011 | Idiomas | 32 ejercicios exclusivamente de inglés: comprensión, vocabulario y gramática; sesiones de 10 preguntas; cobertura y validación B1 pendientes. |
 | CHG-012 | Entrevista | Cinco situaciones y notas personales; desarrollo docente pendiente. |
 | CHG-013 | Tutor adaptativo | Prácticas de hasta 20 preguntas con prioridad por errores; algoritmo adaptativo integral pendiente. |
 | CHG-014 | Planificador | Planificador por minutos diarios y fecha objetivo; calendario longitudinal pendiente. |
@@ -42,3 +42,8 @@ No se considera cerrado un cambio hasta verificar los criterios de aceptación. 
 - 235 preguntas únicas por enunciado comprobadas mediante ejecución simulada; 169 nuevas corresponden a recuperación de la ubicación de artículos y no sustituyen preguntas de contenido.
 - 32 ejercicios de idiomas; corrección inmediata y protección frente a doble respuesta. Simulacro genérico limitado a 40 preguntas, sin alterar borradores anteriores.
 - Planificador por tiempo y fecha, práctica de errores y acceso musical incorporados. Validaciones simuladas correctas; falta validación de dispositivos.
+
+## Incremento 4.9.1 — Especialización en inglés
+- Francés retirado de los módulos de preparación y selección de hojas históricas. Las fuentes oficiales conservan sus condiciones originales; no se altera el contenido de documentos oficiales.
+- 32 ejercicios de inglés (16 anteriores y 16 nuevos), sesiones aleatorias de 10. Se preservan los datos históricos del dispositivo, incluidos posibles resultados o borradores previos de francés, sin exponerlos en la navegación.
+- Ocho comprobaciones de integración simulada superadas. Pendientes: auditoría B1, pruebas reales en navegador/dispositivos y confirmación de publicación.
