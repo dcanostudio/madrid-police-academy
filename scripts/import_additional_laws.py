@@ -6,8 +6,9 @@ import datetime
 import hashlib
 import json
 import urllib.request
+import xml.etree.ElementTree as ET
 from pathlib import Path
-from import_legal_library import parse_law, WORD_NUMBERS
+from import_legal_library import parse_law, WORD_NUMBERS, normalized, tag
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "leyes-ampliadas"
@@ -19,6 +20,27 @@ for ten, prefix in [(50, "cincuenta"), (60, "sesenta"), (70, "setenta"), (80, "o
         WORD_NUMBERS[prefix+" y "+unit] = str(ten+n)
 WORD_NUMBERS["cien"] = "100"
 
+
+def circulation_main_text(data):
+    """The RGC annex II restarts article numbering at 1.
+    Keep the main regulation only; annexes are explicitly out of scope.
+    """
+    root = ET.fromstring(data)
+    blocks = [b for b in root.iter() if tag(b) == "bloque"]
+    end = next((i for i,b in enumerate(blocks) if normalized(b.get("titulo","")).strip().startswith("anexo i") or b.get("id","") == "ani"), None)
+    if end is None:
+        raise ValueError("RGC: annex boundary not found")
+    if not any(b.get("id")=="a173" for b in blocks[:end]):
+        raise ValueError("RGC: main article 173 missing before annex")
+    omit=set(blocks[end:])
+    parents={child:parent for parent in root.iter() for child in parent}
+    for b in omit:
+        parent=parents.get(b)
+        if parent is not None:
+            parent.remove(b)
+    print(f"RGC: explicit annex boundary; {len(omit)} blocks excluded",flush=True)
+    return ET.tostring(root,encoding="utf-8")
+
 def main():
     as_of = datetime.date.today().strftime("%Y%m%d")
     results = []
@@ -29,7 +51,10 @@ def main():
             data = response.read(16_000_001)
         if len(data)>16_000_000:
             raise ValueError(f"{lawid}: response too large")
-        corpus = parse_law(data, lawid, title, minimum, required, as_of)
+        corpus = parse_law(circulation_main_text(data) if slug=='circulacion' else data, lawid, title, minimum, required, as_of)
+        corpus['sha256']=hashlib.sha256(data).hexdigest()
+        if slug=='circulacion':
+            corpus['scopeNote']='Cuerpo principal del reglamento; anexos y disposiciones no incluidos.'
         encoded = json.dumps(corpus, ensure_ascii=False, separators=(",",":"))+"\n"
         results.append((slug,corpus,encoded))
         print(f"{slug}: {len(corpus['articles'])} numbered articles",flush=True)
