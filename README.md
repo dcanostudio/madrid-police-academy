@@ -48,3 +48,5 @@ La edición 5.11 añade dos unidades (espectáculos públicos y organización ju
 5.17: manual didáctico original de 40 temas, 120 conceptos explicados, 40 casos resueltos, 40 errores frecuentes, recuperación activa y registro local. Se integra con fuentes y banco de preguntas. Síntesis inicial, no desarrollo artículo por artículo ni validación docente completa.
 
 5.18: 80 tarjetas de recuperación activa, dos por tema, integradas en el manual. No se contabilizan como preguntas del banco de test ni como cobertura legal exhaustiva.
+
+5.19: 532 preguntas, 41 unidades, nuevo contenido de LO 2/1986, Ley 17/2015 y Ley 31/1995. El manual incorpora preguntas practicadas y aciertos consecutivos, no estimación de dominio.

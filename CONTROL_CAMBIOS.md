@@ -189,3 +189,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## Incremento 5.18 — Recuperación activa por materia
 - 80 tarjetas originales con respuesta revelable, dos por cada tema. Nuevas pruebas de interacción para tarjetas. No se altera el banco de preguntas ni el almacenamiento previo.
 - Build 74, caché mpa-campus-43. Verificación 5.16 superada, QA de 5.17/5.18 pendiente de resultado en el momento del commit.
+
+## Incremento 5.19 — Competencias y garantías
+- 27 preguntas originales, 3 unidades, referencias BOE a LO 2/1986 arts. 51–54; Ley 17/2015 arts. 7–7 quáter; Ley 31/1995 arts. 36–39. Comprobados formato y duplicados exactos de las nuevas preguntas; revisión docente pendiente.
+- Manual: recuento de práctica vinculada y aciertos consecutivos; se preservan identificadores y datos previos. Build 75, caché mpa-campus-44. QA ampliada, pendiente de ejecución.
