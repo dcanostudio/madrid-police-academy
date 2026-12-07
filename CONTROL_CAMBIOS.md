@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.10 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.11 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -149,3 +149,9 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 - Renovación CSS sobre la estructura existente: emblema y fotografías conservados, navegación flotante con áreas seguras, contraste y foco visible, transiciones de interacción y adaptación de tarjetas en pantallas estrechas. Se respeta la preferencia del sistema de movimiento reducido. La pestaña de música continúa en su columna sticky original.
 - 24 ejercicios originales de inglés añadidos al final del banco, con tres opciones y explicación de cada respuesta. Total declarado: 56; sin renumeración de ejercicios ni preguntas jurídicas. Nivel B1 orientativo, no homologado.
 - Build 66, caché mpa-campus-35. Conservación de la clave localStorage y rutas. Comprobación estática de anclajes y formato de nuevas preguntas; CI, inspección visual real, pruebas de iPhone y auditoría docente pendientes. No se considera completado el proyecto.
+
+## Incremento 5.11 — Cobertura y planificación
+- CI 5.10: navegador/accesibilidad y publicación correctos (47936241206 y 47936241307).
+- Dos unidades nuevas para temas 19 y 20, 8 apartados y 15 preguntas originales. 418 preguntas y 26 unidades, con índices anteriores preservados. Fuentes: Ley 17/1997 de Madrid, LO 1/2025 y LECrim. Pendiente cotejo docente y jurídico independiente.
+- 20 situaciones de entrevista, autoevaluación no psicométrica; calendario de 7 días y registro local por fecha. Indicador de temas con unidad asignada, no de cobertura completa.
+- Build 67, caché mpa-campus-36. Validación estática de anclajes y formato; CI y prueba real en iPhone pendientes.

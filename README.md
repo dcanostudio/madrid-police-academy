@@ -1,5 +1,5 @@
 # Opositor Pro – Policía Municipal de Madrid
-DCanoStudio · Royal Police · v5.10 beta. Academia independiente, no oficial.
+DCanoStudio · Royal Police · v5.11 beta. Academia independiente, no oficial.
 ## Uso
 Abrir https://dcanostudio.github.io/madrid-police-academy/ en Safari en iPhone, usar Compartir y Añadir a pantalla de inicio. En Android, abrir en Chrome y utilizar Instalar aplicación o Añadir a pantalla de inicio. Abrir una vez con Internet y comprobar la disponibilidad offline.
 ## Datos
@@ -32,3 +32,5 @@ La pestaña musical acompaña el desplazamiento vertical de Inicio, conserva el 
 La edición 5.9 amplía la biblioteca local a 16 normas con 2003 artículos numerados, más la Constitución (169); excluye ciertos anexos y disposiciones. Incorpora 403 preguntas y 24 unidades de profundización. No constituye temario íntegro.
 
 La edición 5.10 introduce Royal Police Flow (azul marino/ocre, navegación flotante, foco visible, animaciones breves respetando la preferencia del sistema) y amplía inglés a 56 ejercicios originales. No modifica la clave localStorage ni el orden del banco existente. Validación en navegador y dispositivo físico pendiente.
+
+La edición 5.11 añade dos unidades (espectáculos públicos y organización judicial/proceso penal), 15 preguntas originales (418 en total), mapa de cobertura por tema, 20 situaciones de entrevista y un plan semanal con registro local. Fuentes: Ley 17/1997, LO 1/2025, LECrim 118 y 520. No equivale a cobertura integral ni revisión docente.

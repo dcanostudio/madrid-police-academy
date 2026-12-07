@@ -1,9 +1,9 @@
 {
-  "version": "5.10",
-  "build": 66,
+  "version": "5.11",
+  "build": 67,
   "changes": [
-    "Royal Police Flow: nueva capa visual, navegación flotante y adaptación a pantallas estrechas",
-    "Inglés: 24 preguntas nuevas con explicación (56 en total)",
-    "Estructura, fotografías, datos locales y banco jurídico existentes conservados"
+    "Dos unidades de profundización (26 en total) y 15 preguntas jurídicas (418 en total)",
+    "20 situaciones de entrevista con autoevaluación y registro local",
+    "Mapa de cobertura del programa y plan semanal con jornadas registrables"
   ]
 }
