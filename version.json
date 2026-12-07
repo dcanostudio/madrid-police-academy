@@ -1,12 +1,11 @@
 {
-  "version": "4.9",
-  "build": 49,
+  "version": "4.9.1",
+  "build": 50,
   "changes": [
-    "235 preguntas originales de entrenamiento: 169 nuevas de localización constitucional",
-    "Prácticas breves y refuerzo de errores",
-    "Planificador configurable por tiempo y fecha",
-    "Tu música: cuatro listas externas de Spotify",
-    "32 ejercicios de idiomas y sesiones de 10 preguntas",
-    "Simulacro genérico de 40 preguntas"
+    "Inglés B1 como único idioma de preparación",
+    "32 ejercicios de inglés, sesiones de 10 preguntas",
+    "Exámenes históricos con inglés seleccionado",
+    "235 preguntas de entrenamiento, práctica focalizada y planificador",
+    "Tu música: cuatro listas externas de Spotify"
   ]
 }
