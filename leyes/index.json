@@ -1,0 +1,78 @@
+{
+  "asOf": "20261207",
+  "scope": "numbered-articles",
+  "laws": [
+    {
+      "slug": "codigo-penal",
+      "law": "BOE-A-1995-25444",
+      "title": "Código Penal · LO 10/1995",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+      "count": 723,
+      "asOf": "20261207",
+      "sha256": "59159c5f9e882099ec170e1d47ac75623a96fda2d16ec2258f3bee0cca3d7c28"
+    },
+    {
+      "slug": "procedimiento",
+      "law": "BOE-A-2015-10565",
+      "title": "Procedimiento administrativo · Ley 39/2015",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "count": 133,
+      "asOf": "20261207",
+      "sha256": "691a6db9b134ea0e8768c59fec7afe22001644f23725d1e46440287e1a06ef25"
+    },
+    {
+      "slug": "regimen-local",
+      "law": "BOE-A-1985-5392",
+      "title": "Régimen local · Ley 7/1985",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392",
+      "count": 159,
+      "asOf": "20261207",
+      "sha256": "989a3c24c4a5db30db5002fd349c7b1f61937a048c3e868e34e4c711561b6e93"
+    },
+    {
+      "slug": "seguridad-ciudadana",
+      "law": "BOE-A-2015-3442",
+      "title": "Seguridad ciudadana · LO 4/2015",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442",
+      "count": 54,
+      "asOf": "20261207",
+      "sha256": "a030aa96e0d27930248b1860d0dbc40a728482793169cbe69e4c4cc20dd7f7f2"
+    },
+    {
+      "slug": "fuerzas-seguridad",
+      "law": "BOE-A-1986-6859",
+      "title": "Fuerzas y Cuerpos de Seguridad · LO 2/1986",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859",
+      "count": 54,
+      "asOf": "20261207",
+      "sha256": "6cf8c29060fb15c3c033749a7fa7c7c30a8f515e760f659bf3af7d4456c1856a"
+    },
+    {
+      "slug": "riesgos-laborales",
+      "law": "BOE-A-1995-24292",
+      "title": "Prevención de riesgos laborales · Ley 31/1995",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292",
+      "count": 55,
+      "asOf": "20261207",
+      "sha256": "1bb8363bb3473d00bbd4de3a7dbd494c4a459d05a40b75f62c36649c4f6ef506"
+    },
+    {
+      "slug": "coordinacion-madrid",
+      "law": "BOE-A-2018-7516",
+      "title": "Coordinación de Policías Locales de Madrid · Ley 1/2018",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-7516",
+      "count": 55,
+      "asOf": "20261207",
+      "sha256": "6291fd8b0024a322a8a748f3ee3eb0465419cdebb0115db7901d50404878a1dd"
+    },
+    {
+      "slug": "disciplina",
+      "law": "BOE-A-2010-8115",
+      "title": "Régimen disciplinario · LO 4/2010",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-8115",
+      "count": 50,
+      "asOf": "20261207",
+      "sha256": "5db780ace8124ee3fc7c474d9ed9f2ee4bc7cfd0d5799e03fad2dd601e6a7077"
+    }
+  ]
+}
