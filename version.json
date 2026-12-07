@@ -1,9 +1,9 @@
 {
-  "version": "5.16",
-  "build": 72,
+  "version": "5.17",
+  "build": 73,
   "changes": [
-    "Validación de copias de seguridad y borradores antes de restaurar",
-    "Protección de figuras SVG y contenido visual de psicotécnicos",
-    "Conservación de datos existentes al fallar la restauración"
+    "Manual de síntesis de los 40 temas: 120 conceptos, 40 casos resueltos, 40 errores frecuentes",
+    "Registro de lecciones estudiadas, fuentes y acceso a preguntas por tema",
+    "Material de síntesis; no certificación de revisión jurídica exhaustiva"
   ]
 }

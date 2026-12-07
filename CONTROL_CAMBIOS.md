@@ -180,3 +180,8 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## Incremento 5.16 — Integridad y seguridad de datos
 - Se restringe el HTML/SVG de figuras psicotécnicas a etiquetas y atributos generados por la app. Se rechazan scripts, atributos de eventos, contenido externo y claves de prototipo.
 - Validación de copias y borradores, límites de tamaño y escritura previa a sustituir estado. Nuevos tests de 500 ejercicios generados, copias válidas/incorrectas y muestras de contenido no permitido. No se modifica el banco ni índices. Build 72, caché mpa-campus-41. Pendiente ejecución de CI y revisión independiente.
+
+## Incremento 5.17 — Manual didáctico
+- 40 lecciones de síntesis, 120 conceptos, 40 casos resueltos y 40 errores frecuentes; referencias de estudio y navegación a unidades y práctica. Registro de lectura conservado en las copias. No se altera el banco de 505 preguntas.
+- Se contrastaron referencias de movilidad (consolidación 03/06/2026), taxi (13/10/2025), reglamento municipal (17/05/2013), salubridad y reforma judicial LO 1/2025. Pendiente cotejo artículo por artículo y revisión de acuerdos y reglamentos vigentes.
+- Build 73, caché mpa-campus-42. QA de 6 lecciones representativas en Chromium y WebKit añadida; ejecución pendiente.

@@ -44,3 +44,5 @@ La edición 5.11 añade dos unidades (espectáculos públicos y organización ju
 5.15: 505 preguntas, 38 unidades, 88 ejercicios EN y práctica por tema. Nuevas unidades con referencias a Ley 39/2015, Ley 7/1985 y LO 4/2015. Se conservan índices previos. Los recuentos por tema pueden compartir preguntas; no equivalen a desarrollo íntegro.
 
 5.16: importación de copias con validación de datos, rechazo de claves de prototipo y protección del contenido SVG/HTML de psicotécnicos. Se preserva el estado previo si la importación no es válida o no se puede escribir. No sustituye una auditoría de seguridad independiente.
+
+5.17: manual didáctico original de 40 temas, 120 conceptos explicados, 40 casos resueltos, 40 errores frecuentes, recuperación activa y registro local. Se integra con fuentes y banco de preguntas. Síntesis inicial, no desarrollo artículo por artículo ni validación docente completa.

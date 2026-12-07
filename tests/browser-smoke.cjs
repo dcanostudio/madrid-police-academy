@@ -152,6 +152,18 @@ const reports = [];
       await page.locator('nav').getByRole('button',{name:'Estudio',exact:true}).click();
       await page.getByRole('button',{name:'Guía de cobertura · 40 temas',exact:true}).click();
       assert.equal(await page.locator('main details > summary').count(),40);
+      await page.getByRole('button',{name:'Abrir manual didáctico · 40 temas',exact:true}).click();
+      assert.equal(await page.locator('main button.option').count(),40);
+      for(const i of [0,7,15,19,31,39]){
+        await page.locator('main button.option').nth(i).click();
+        assert.equal(await page.locator('main .didactic-concept').count(),3);
+        await page.getByText('Ver solución razonada',{exact:true}).click();
+        assert.ok(await page.locator('main .didactic-warning').isVisible());
+        await page.getByRole('button',{name:'Marcar lección como estudiada',exact:true}).click();
+        await page.getByRole('button',{name:'Volver al manual',exact:true}).click();
+      }
+      assert.equal(await page.evaluate(()=>s.didacticRead.length),6);
+      await page.getByRole('button',{name:'Volver al programa',exact:true}).click();
       for(const row of await page.locator('main details').all()){assert.ok(await row.locator('a[href^="https://"]').count()>0);assert.match(await row.textContent(),/Ruta de estudio/);}
       await page.locator('main details').nth(12).locator('summary').click();
       await page.getByRole('button',{name:'Ordenanza de taxi · documentación del conductor',exact:true}).click();
