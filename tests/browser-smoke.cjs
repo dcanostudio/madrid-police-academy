@@ -157,6 +157,9 @@ const reports = [];
       for(const i of [0,7,15,19,31,39]){
         await page.locator('main button.option').nth(i).click();
         assert.equal(await page.locator('main .didactic-concept').count(),3);
+        assert.equal(await page.locator('main .didactic-card').count(),2);
+        await page.locator('main .didactic-card summary').first().click();
+        assert.ok(await page.locator('main .didactic-card p').first().isVisible());
         await page.getByText('Ver solución razonada',{exact:true}).click();
         assert.ok(await page.locator('main .didactic-warning').isVisible());
         await page.getByRole('button',{name:'Marcar lección como estudiada',exact:true}).click();

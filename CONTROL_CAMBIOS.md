@@ -185,3 +185,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 - 40 lecciones de síntesis, 120 conceptos, 40 casos resueltos y 40 errores frecuentes; referencias de estudio y navegación a unidades y práctica. Registro de lectura conservado en las copias. No se altera el banco de 505 preguntas.
 - Se contrastaron referencias de movilidad (consolidación 03/06/2026), taxi (13/10/2025), reglamento municipal (17/05/2013), salubridad y reforma judicial LO 1/2025. Pendiente cotejo artículo por artículo y revisión de acuerdos y reglamentos vigentes.
 - Build 73, caché mpa-campus-42. QA de 6 lecciones representativas en Chromium y WebKit añadida; ejecución pendiente.
+
+## Incremento 5.18 — Recuperación activa por materia
+- 80 tarjetas originales con respuesta revelable, dos por cada tema. Nuevas pruebas de interacción para tarjetas. No se altera el banco de preguntas ni el almacenamiento previo.
+- Build 74, caché mpa-campus-43. Verificación 5.16 superada, QA de 5.17/5.18 pendiente de resultado en el momento del commit.

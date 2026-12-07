@@ -46,3 +46,5 @@ La edición 5.11 añade dos unidades (espectáculos públicos y organización ju
 5.16: importación de copias con validación de datos, rechazo de claves de prototipo y protección del contenido SVG/HTML de psicotécnicos. Se preserva el estado previo si la importación no es válida o no se puede escribir. No sustituye una auditoría de seguridad independiente.
 
 5.17: manual didáctico original de 40 temas, 120 conceptos explicados, 40 casos resueltos, 40 errores frecuentes, recuperación activa y registro local. Se integra con fuentes y banco de preguntas. Síntesis inicial, no desarrollo artículo por artículo ni validación docente completa.
+
+5.18: 80 tarjetas de recuperación activa, dos por tema, integradas en el manual. No se contabilizan como preguntas del banco de test ni como cobertura legal exhaustiva.

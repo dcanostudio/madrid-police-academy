@@ -1,9 +1,9 @@
 {
-  "version": "5.17",
-  "build": 73,
+  "version": "5.18",
+  "build": 74,
   "changes": [
-    "Manual de síntesis de los 40 temas: 120 conceptos, 40 casos resueltos, 40 errores frecuentes",
-    "Registro de lecciones estudiadas, fuentes y acceso a preguntas por tema",
-    "Material de síntesis; no certificación de revisión jurídica exhaustiva"
+    "80 tarjetas de recuperación activa: dos por cada tema",
+    "Manual de 40 lecciones, 120 conceptos, 40 casos y 40 errores frecuentes",
+    "Pruebas de navegación y apertura de tarjetas ampliadas"
   ]
 }
