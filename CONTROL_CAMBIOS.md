@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.3 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.3.1 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -96,3 +96,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 - CHG-022: portada fotográfica y tarjeta física con dos fotografías locales WebP (173776 bytes total), créditos y licencias CC BY 4.0 / CC BY 2.0, ver media/credits.json. Nuevo tratamiento de tarjetas, botones, navegación, tipografía y responsive. Sin enlaces de imágenes a terceros al cargar la app. Sin aval oficial.
 - CHG-008: simulacro de práctica cultural con 80 preguntas de temario, 10 inglés, 3+2 reservas y tiempo de 95 minutos. Las reservas no puntúan; sin anulaciones ni corte oficial. Preguntas originales y selección aleatoria, no examen oficial. Reanudación y cálculo por partes, preservación de borradores antiguos. 11 comprobaciones simuladas superadas. QA de 5.3 pendiente.
 - Restan desarrollo integral del temario, ordenanzas, ampliación de preguntas, revisión jurídica independiente, dispositivos físicos y aceptación final. No se declara cerrado el 100%.
+
+## Incremento 5.3.1 — Recuperación de imágenes
+- Se conserva la portada policial, la fotografía de pista y todas las funciones de 5.3. Recuperadas las cinco fotos restantes de la selección inicial (tráfico, vehículo, uniformidad, estudio y corredor); añadidas fotos libres de examen y lógica. 9 fotografías locales, 567214 bytes en total. Cuatro tarjetas principales con fotografía visible, galería documental y atribución completa en Perfil. Archivos y licencias en `media/credits.json`.
+- Importación 47925048793: éxito. Verificación simulada de la portada, tarjetas, galería, créditos y conservación de datos correcta. QA 5.3: ejecución 47924462965 correcta. Nueva QA 5.3.1 pendiente de resultado. No se declaran completos los contenidos jurídicos ni se certifica el despliegue en dispositivos físicos.
