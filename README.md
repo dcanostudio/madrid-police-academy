@@ -1,2 +1,12 @@
-# Madrid Police Academy
-Academia independiente DCanoStudio. Aplicación web para preparar oposiciones. Material en desarrollo, no oficial.
+# Opositor Pro – Policía Municipal de Madrid
+DCanoStudio · Royal Police · v4.8 beta. Academia independiente, no oficial.
+## Uso
+Abrir https://dcanostudio.github.io/madrid-police-academy/ en Safari en iPhone, usar Compartir y Añadir a pantalla de inicio. En Android, abrir en Chrome y utilizar Instalar aplicación o Añadir a pantalla de inicio. Abrir una vez con Internet y comprobar la disponibilidad offline.
+## Datos
+El progreso, reflexiones, marcas y respuestas se guardan en localStorage (clave mpa-campus); no hay cuenta, anuncios ni envío de esos registros al servidor. El alojamiento y los sitios oficiales enlazados pueden tratar datos técnicos de acceso conforme a sus políticas. Borrar datos del sitio o perder el dispositivo puede eliminar el progreso. No introducir datos identificativos o médicos innecesarios.
+## Fuentes
+Constitución consolidada AEBOE, BOE-A-1978-31229, corpus generado desde API oficial; la consolidación es informativa. Bases específicas BOAM 9829 de 28/02/2025 y rectificación BOAM 9836 de 11/03/2025. Los ejercicios originales y estimaciones de nota no son calificaciones oficiales.
+## Validación
+Consultar CONTROL_CAMBIOS.md. La versión sigue siendo beta: no equivale a preparación exhaustiva ni a homologación oficial. No se ha certificado su ejecución en dispositivos físicos.
+## Importación legal
+scripts/import_constitution.py descarga el XML oficial y genera constitution.json solo tras comprobar 169 artículos, preámbulo y 15 disposiciones. El flujo de GitHub Actions permite regenerar el corpus. No interpretar automáticamente cambios jurídicos; revisar didáctica y vigencia tras cada importación.
