@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.8.2 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.9 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -139,3 +139,8 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## Incremento 5.8.2 — Pestaña musical durante el desplazamiento
 - La columna lateral abarca toda la portada (incluida la galería y resultados). Pestaña sticky con margen de zona segura, por encima de navegación inferior, sin superponer contenidos. Cambio de lado mediante movimiento del nodo existente, conservación de scroll y preferencia local. Ajuste de tarjetas en pantallas estrechas para no ocultar texto. Sin acceso en exámenes; identidad y contenidos conservados.
 - 10 comprobaciones simuladas de estructura y datos correctas. Añadidas pruebas en Chromium y WebKit de desplazamiento hasta final, cambio de lado a mitad de página, ausencia de solapamiento, interacción y anchura de 320 px. Resultado de esta QA y despliegue pendientes. No se ha probado en iPhone físico.
+
+## Incremento 5.9 — Biblioteca jurídica ampliada
+- 5.8.2 superó QA Chromium/WebKit (47934363092), 0 hallazgos axe en las pantallas analizadas. No equivale a validación física en iPhone.
+- Importación adicional 47934853988 correcta: 8 nuevos corpus, 720 artículos numerados, 16 normas en catálogo local (2003 artículos numerados), más 169 de Constitución: 2172 en total. RGC: cuerpo principal, excluye anexos. Otros textos: articulado numerado, no incluye todas las disposiciones ni anexos; algunos artículos pueden estar derogados o no vigentes. No sustituye una revisión jurídica integral. Se preservan identificadores BOE con punto en Extranjería, p. ej. a2.bis. Consulta oficial 07/12/2026.
+- 3 unidades de profundización y 20 preguntas adicionales: tráfico, extranjería y drogodependencias. Total 403 preguntas y 24 unidades. Cotejo de preceptos con fuentes BOE. No supone completar los temas 28, 30, 35 o 36. 38 comprobaciones simuladas superadas de integración, búsquedas, prácticas y persistencia. Ampliadas pruebas offline a 16 normas y consulta del artículo 2 bis. QA 5.9 y publicación pendientes.
