@@ -1,0 +1,362 @@
+[
+  {
+    "topic": 1,
+    "title": "Constitución: estructura, principios y reforma",
+    "file": "tema-01.mp3",
+    "seconds": 110,
+    "bytes": 881900,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 2,
+    "title": "Constitución: derechos, garantías y suspensión",
+    "file": "tema-02.mp3",
+    "seconds": 114,
+    "bytes": 911084,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 3,
+    "title": "Constitución: Corona, Cortes, Gobierno y territorio",
+    "file": "tema-03.mp3",
+    "seconds": 120,
+    "bytes": 956972,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 4,
+    "title": "Derecho administrativo y potestad reglamentaria",
+    "file": "tema-04.mp3",
+    "seconds": 114,
+    "bytes": 909932,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 5,
+    "title": "Comunidad de Madrid y Estatuto",
+    "file": "tema-05.mp3",
+    "seconds": 90,
+    "bytes": 717356,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 6,
+    "title": "Administración local y municipio",
+    "file": "tema-06.mp3",
+    "seconds": 104,
+    "bytes": 835244,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 7,
+    "title": "Organización del Ayuntamiento y distritos",
+    "file": "tema-07.mp3",
+    "seconds": 106,
+    "bytes": 852524,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 8,
+    "title": "Reglamento del Cuerpo: funcionamiento y saludo",
+    "file": "tema-08.mp3",
+    "seconds": 104,
+    "bytes": 831596,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 9,
+    "title": "Régimen disciplinario LO 4/2010",
+    "file": "tema-09.mp3",
+    "seconds": 106,
+    "bytes": 850412,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 10,
+    "title": "Ley 1/2018: coordinación y actuación",
+    "file": "tema-10.mp3",
+    "seconds": 98,
+    "bytes": 782444,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 11,
+    "title": "Reglamento Marco: organización y promoción",
+    "file": "tema-11.mp3",
+    "seconds": 94,
+    "bytes": 753260,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 12,
+    "title": "Reglamento Marco: formación, disciplina y medios",
+    "file": "tema-12.mp3",
+    "seconds": 102,
+    "bytes": 820076,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 13,
+    "title": "Ordenanza del Taxi",
+    "file": "tema-13.mp3",
+    "seconds": 94,
+    "bytes": 755756,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 14,
+    "title": "Medio ambiente urbano y zonas verdes",
+    "file": "tema-14.mp3",
+    "seconds": 93,
+    "bytes": 742316,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 15,
+    "title": "Limpieza, residuos y salubridad",
+    "file": "tema-15.mp3",
+    "seconds": 93,
+    "bytes": 743660,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 16,
+    "title": "Movilidad sostenible",
+    "file": "tema-16.mp3",
+    "seconds": 105,
+    "bytes": 840428,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 17,
+    "title": "Contaminación acústica y térmica",
+    "file": "tema-17.mp3",
+    "seconds": 88,
+    "bytes": 705068,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 18,
+    "title": "Venta ambulante",
+    "file": "tema-18.mp3",
+    "seconds": 92,
+    "bytes": 733292,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 19,
+    "title": "Espectáculos y actividades recreativas",
+    "file": "tema-19.mp3",
+    "seconds": 105,
+    "bytes": 841196,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 20,
+    "title": "Tribunales y procedimientos penales",
+    "file": "tema-20.mp3",
+    "seconds": 104,
+    "bytes": 836012,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 21,
+    "title": "Código Penal: garantías, infracción y responsables",
+    "file": "tema-21.mp3",
+    "seconds": 90,
+    "bytes": 724652,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 22,
+    "title": "Código Penal: penas, medidas y extinción",
+    "file": "tema-22.mp3",
+    "seconds": 83,
+    "bytes": 662444,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 23,
+    "title": "Código Penal: homicidio, lesiones, libertad, integridad y trata",
+    "file": "tema-23.mp3",
+    "seconds": 100,
+    "bytes": 800300,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 24,
+    "title": "Código Penal: libertad sexual y patrimonio",
+    "file": "tema-24.mp3",
+    "seconds": 97,
+    "bytes": 779948,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 25,
+    "title": "Código Penal: salud pública",
+    "file": "tema-25.mp3",
+    "seconds": 101,
+    "bytes": 809324,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 26,
+    "title": "Código Penal: seguridad vial",
+    "file": "tema-26.mp3",
+    "seconds": 115,
+    "bytes": 922412,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 27,
+    "title": "Código Penal: Administración pública y derechos fundamentales",
+    "file": "tema-27.mp3",
+    "seconds": 99,
+    "bytes": 796268,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 28,
+    "title": "Circulación, competencias y requisitos",
+    "file": "tema-28.mp3",
+    "seconds": 101,
+    "bytes": 812588,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 29,
+    "title": "Señalización y control del tráfico",
+    "file": "tema-29.mp3",
+    "seconds": 97,
+    "bytes": 778604,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 30,
+    "title": "Infracciones, sanciones y retirada de vehículos",
+    "file": "tema-30.mp3",
+    "seconds": 96,
+    "bytes": 771692,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 31,
+    "title": "Accidentes de tráfico",
+    "file": "tema-31.mp3",
+    "seconds": 100,
+    "bytes": 798764,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 32,
+    "title": "Alcohol y drogas en tráfico",
+    "file": "tema-32.mp3",
+    "seconds": 112,
+    "bytes": 893612,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 33,
+    "title": "Modelo policial y protección civil",
+    "file": "tema-33.mp3",
+    "seconds": 97,
+    "bytes": 780524,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 34,
+    "title": "Seguridad ciudadana LO 4/2015",
+    "file": "tema-34.mp3",
+    "seconds": 93,
+    "bytes": 746924,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 35,
+    "title": "Extranjería LO 4/2000",
+    "file": "tema-35.mp3",
+    "seconds": 106,
+    "bytes": 846188,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 36,
+    "title": "Drogodependencias Ley 5/2002",
+    "file": "tema-36.mp3",
+    "seconds": 89,
+    "bytes": 715436,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 37,
+    "title": "Violencia de género y orden de protección",
+    "file": "tema-37.mp3",
+    "seconds": 101,
+    "bytes": 810092,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 38,
+    "title": "Igualdad LO 3/2007 y plan municipal",
+    "file": "tema-38.mp3",
+    "seconds": 102,
+    "bytes": 816812,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 39,
+    "title": "Derechos trans y LGTBI Ley 4/2023",
+    "file": "tema-39.mp3",
+    "seconds": 99,
+    "bytes": 795116,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  },
+  {
+    "topic": 40,
+    "title": "Prevención de riesgos laborales",
+    "file": "tema-40.mp3",
+    "seconds": 105,
+    "bytes": 838700,
+    "voice": "es_ES-davefx-medium",
+    "engine": "Piper"
+  }
+]
