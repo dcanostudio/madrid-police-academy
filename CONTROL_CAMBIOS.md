@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.12 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.13 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -161,3 +161,8 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 - Build 68, caché mpa-campus-37. No se altera puntuación, índices, almacenamiento ni número de preguntas. Pruebas automáticas y físicas pendientes.
 
 - Pruebas de regresión añadidas: estados correcto/incorrecto en figuras, bloqueo de doble registro, limpieza al avanzar, inglés, selección neutra durante simulacro y corrección de 85 respuestas. Las opciones con nombre ARIA incorporan también el resultado accesible.
+
+## Incremento 5.13 — Tráfico y repaso adaptativo
+- 3 unidades, 18 preguntas (436 total), 29 unidades. Fuentes BOE: RGC (art. 133 redacción RD 465/2025), art. 129, RDL 6/2015 arts. 104–105. Los índices previos se conservan.
+- Repetición espaciada y recuperación del error tras dos aciertos consecutivos; el registro diario comienza en esta edición. Pruebas automáticas adicionales del banco, intervalos y estadísticas. Pendiente CI y validación docente/física.
+- Build 69, caché mpa-campus-38.
