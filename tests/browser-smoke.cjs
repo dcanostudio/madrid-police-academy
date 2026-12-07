@@ -75,47 +75,25 @@ const reports = [];
       assert.equal(await page.locator('#phy-group').inputValue(),'H');
       assert.equal(await page.locator('#phy-goal-0').inputValue(),'9');
       await page.locator('nav').getByRole('button',{name:'Inicio',exact:true}).click();
-      assert.equal(await page.locator('.home-hero-dock.music-side-left').count(),1);
-      const leftTab=await page.locator('.music-side-tab').boundingBox();
-      const leftHero=await page.locator('.premium-hero').boundingBox();
-      assert.ok(leftTab.x+leftTab.width<=leftHero.x);
-      const checkRail=async()=>{
+      assert.equal(await page.locator('nav button').count(),6);
+      assert.equal(await page.locator('.music-side-rail').count(),0);
+      const checkSpotify=async()=>{
         const result=await page.evaluate(()=>{
-          const rail=document.querySelector('.music-side-rail'), nav=document.querySelector('nav'), content=document.querySelector('.home-scroll-content');
-          const r=rail.getBoundingClientRect(), n=nav.getBoundingClientRect(), c=content.getBoundingClientRect();
-          const side=document.querySelector('.home-hero-dock').classList.contains('music-side-right')?'right':'left';
-          const b=rail.querySelector('.music-side-tab').getBoundingClientRect(), hit=document.elementFromPoint(b.x+b.width/2,b.y+b.height/2);
-          return {y:window.scrollY,top:r.top,bottom:r.bottom,navTop:n.top,clear:side==='left'?r.right<=c.left+1:r.left>=c.right-1,touch:!!hit&&rail.contains(hit),overflow:document.documentElement.scrollWidth>window.innerWidth+1};
+          const nav=document.querySelector('nav'), b=nav.querySelector('.nav-spotify'),r=b.getBoundingClientRect(),n=nav.getBoundingClientRect();
+          const hit=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);
+          return {width:r.width,height:r.height,inside:r.left>=n.left&&r.right<=n.right&&r.top>=n.top&&r.bottom<=n.bottom&&n.bottom<=window.innerHeight+1,touch:!!hit&&b.contains(hit),overflow:document.documentElement.scrollWidth>window.innerWidth+1};
         });
-        assert.ok(result.top>=0&&result.bottom<=result.navTop+1&&result.clear&&result.touch&&!result.overflow,JSON.stringify(result));
-        return result;
+        assert.ok(result.width>=44&&result.height>=44&&result.inside&&result.touch&&!result.overflow,JSON.stringify(result));
       };
-      for(const y of [500,1100,100000]){await page.evaluate(y=>window.scrollTo(0,y),y);await checkRail();}
-      await page.evaluate(()=>window.scrollTo(0,800));
-      const beforeToggle=await checkRail();
-
-      await page.getByRole('button',{name:'Mover pestaña de música a la derecha',exact:true}).click();
-      assert.equal(await page.locator('.home-hero-dock.music-side-right').count(),1);
-      const afterToggle=await checkRail();
-      assert.ok(Math.abs(afterToggle.y-beforeToggle.y)<=2,'Switch preserves scroll position');
-      for(const y of [500,1100,100000]){await page.evaluate(y=>window.scrollTo(0,y),y);await checkRail();}
-      await page.evaluate(()=>window.scrollTo(0,0));
-      const rightTab=await page.locator('.music-side-tab').boundingBox();
-      const rightHero=await page.locator('.premium-hero').boundingBox();
-      assert.ok(rightHero.x+rightHero.width<=rightTab.x+1);
-      await page.reload();
-      assert.equal(await page.locator('.home-hero-dock.music-side-right').count(),1);
-      await page.setViewportSize({width:320,height:568});
-      await page.evaluate(()=>window.scrollTo(0,850));
-      await checkRail();
+      for(const size of [{width:390,height:844},{width:320,height:568}]){
+        await page.setViewportSize(size);
+        for(const y of [0,500,1100,100000]){await page.evaluate(y=>window.scrollTo(0,y),y);await checkSpotify();}
+      }
       await page.setViewportSize({width:390,height:844});
-      await page.evaluate(()=>window.scrollTo(0,0));
-      await page.getByRole('button',{name:'Mover pestaña de música a la izquierda',exact:true}).click();
-      assert.equal(await page.locator('.home-hero-dock.music-side-left').count(),1);
       await page.locator('nav').getByRole('button',{name:'Test',exact:true}).click();
-      assert.equal(await page.locator('.music-side-tab').count(),0);
-      await page.locator('nav').getByRole('button',{name:'Inicio',exact:true}).click();
-      await page.getByRole('button',{name:/Tu música/}).click();
+      await checkSpotify();
+      await page.locator('nav').getByRole('button',{name:'Tu música · Spotify',exact:true}).click();
+      assert.equal(await page.locator('nav .nav-spotify.active').count(),1);
       assert.equal(await page.locator('a[href^="https://open.spotify.com/playlist/"]').count(),4);
       assert.equal(await page.locator('.indie-hero .dance-art').count(),1);
       assert.equal(await page.locator('.indie-list .spotify-icon').count(),4);

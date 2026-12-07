@@ -1,9 +1,9 @@
 {
-  "version": "5.19",
-  "build": 75,
+  "version": "5.20",
+  "build": 76,
   "changes": [
-    "Tres unidades nuevas: competencias policiales, protección civil, prevención de riesgos",
-    "27 preguntas originales (532 en total); 41 unidades",
-    "Indicador de práctica y aciertos consecutivos en el manual"
+    "Spotify integrado como sexto acceso fijo de la barra inferior",
+    "Eliminada la pestaña lateral; pantalla principal a ancho completo",
+    "Acceso desde cualquier sección con las mismas listas existentes"
   ]
 }

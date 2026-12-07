@@ -50,3 +50,5 @@ La edición 5.11 añade dos unidades (espectáculos públicos y organización ju
 5.18: 80 tarjetas de recuperación activa, dos por tema, integradas en el manual. No se contabilizan como preguntas del banco de test ni como cobertura legal exhaustiva.
 
 5.19: 532 preguntas, 41 unidades, nuevo contenido de LO 2/1986, Ley 17/2015 y Ley 31/1995. El manual incorpora preguntas practicadas y aciertos consecutivos, no estimación de dominio.
+
+5.20: Spotify se integra en la barra inferior como sexto acceso fijo. Se retira el acceso lateral y su selector. Las listas y el progreso existentes se conservan.

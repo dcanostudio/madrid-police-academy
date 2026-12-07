@@ -193,3 +193,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## Incremento 5.19 — Competencias y garantías
 - 27 preguntas originales, 3 unidades, referencias BOE a LO 2/1986 arts. 51–54; Ley 17/2015 arts. 7–7 quáter; Ley 31/1995 arts. 36–39. Comprobados formato y duplicados exactos de las nuevas preguntas; revisión docente pendiente.
 - Manual: recuento de práctica vinculada y aciertos consecutivos; se preservan identificadores y datos previos. Build 75, caché mpa-campus-44. QA ampliada, pendiente de ejecución.
+
+## Incremento 5.20 — Spotify en navegación inferior
+- Acceso fijo Spotify a la derecha de Perfil, disponible en las secciones principales. Retirada del carril lateral y del selector. La portada recupera ancho completo. Navegación a Música mediante el mismo control de salida y guardado de simulacros que las otras secciones.
+- QA actualizada para seis botones y área táctil de 44px a 320/390px con scroll, listas existentes y vuelta a Inicio. Build 76, caché mpa-campus-45. Sin cambios del banco de 532 preguntas. CI pendiente.
