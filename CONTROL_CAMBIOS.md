@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.3.2 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.4 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -104,3 +104,9 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## Incremento 5.3.2 — Galería informativa
 - Las cuatro fotografías inferiores conservan los originales locales y añaden descripciones didácticas, enlaces a normativa de referencia y a la ficha de licencia de cada foto. Accesos directos a tráfico, funciones policiales, principios de actuación y calculadora de baremos. No se modifican las nueve imágenes, el banco de preguntas ni el progreso. Se evita afirmar detalles históricos no confirmados de las fotografías.
 - Diseño editorial de una columna en móviles y dos en pantallas amplias; pruebas simuladas de los cuatro accesos y persistencia correctas. Añadidas comprobaciones de navegador; resultado pendiente. No se han podido reabrir tres fichas Commons durante esta revisión; se conservan los enlaces originales del catálogo de créditos.
+
+## Incremento 5.4 — Identidad musical y Ley 1/2018
+- Acceso Tu música rediseñado en violeta/coral, ilustración vectorial original integrada en el código (tres personas bailando), símbolo de Spotify procedente del catálogo Simple Icons (https://github.com/simple-icons/simple-icons/blob/develop/icons/spotify.svg), usado únicamente para identificar el servicio externo y separado de la marca DCanoStudio. Referencia de marca: https://developer.spotify.com/documentation/design . Sin reproducción automática, vinculación de cuentas, patrocinio ni nuevas peticiones externas al cargar la pantalla.
+- Se conservan las cuatro listas existentes y nueve fotografías locales. Disponibilidad de listas y revisión visual en dispositivos pendientes. 
+- Dos unidades de Ley 1/2018 de Coordinación de Policías Locales de Madrid (arts. 1–8, 10, 14–18); ocho apartados y 16 preguntas jurídicas nuevas. 327 preguntas en total y 12 unidades de profundización. Fuente https://www.boe.es/buscar/act.php?id=BOE-A-2018-7516 y corpus local. Se mantienen los identificadores anteriores.
+- Once comprobaciones simuladas superadas. QA de navegador 5.4 y confirmación de publicación pendientes. Sigue pendiente el desarrollo exhaustivo de temario, normativa municipal, banco ampliado y revisión jurídica y de dispositivos; no se declara 100%.
