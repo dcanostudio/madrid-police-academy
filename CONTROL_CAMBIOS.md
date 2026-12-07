@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.4 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.5 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -110,3 +110,8 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 - Se conservan las cuatro listas existentes y nueve fotografías locales. Disponibilidad de listas y revisión visual en dispositivos pendientes. 
 - Dos unidades de Ley 1/2018 de Coordinación de Policías Locales de Madrid (arts. 1–8, 10, 14–18); ocho apartados y 16 preguntas jurídicas nuevas. 327 preguntas en total y 12 unidades de profundización. Fuente https://www.boe.es/buscar/act.php?id=BOE-A-2018-7516 y corpus local. Se mantienen los identificadores anteriores.
 - Once comprobaciones simuladas superadas. QA de navegador 5.4 y confirmación de publicación pendientes. Sigue pendiente el desarrollo exhaustivo de temario, normativa municipal, banco ampliado y revisión jurídica y de dispositivos; no se declara 100%.
+
+## Incremento 5.5 — Entrenador físico personalizado
+- Cotejadas las 60 marcas con el texto extraído del BOAM 9829 (28/02/2025), Anexo II, páginas 58–62, y base 5.2.c; rectificación BOAM 9836 (11/03/2025) no altera los baremos físicos. La herramienta de capturas PDF no pudo abrir estas páginas, por lo que queda pendiente el cotejo visual independiente. Se conserva el enlace oficial. No se afirma que la referencia sea válida para convocatorias futuras.
+- Perfil con selección explícita de baremo H/M, objetivos individuales de 5 a 10 por prueba y grupo (8 por defecto, editable), distancia a cada nota, peso de balón, precisión oficial de las marcas y registro conjunto. Historial separado por baremo, mejor/última marca, gráfica de hasta 20 registros y objetivo. Sin recalificar los resultados anteriores.
+- 200 comprobaciones simuladas superadas (tablas, interpolaciones, límites, objetivos y persistencia). Auditoría 5.4 superada (47927010166); ampliada QA real de 5.5 para ambos baremos, objetivos, gráficos y perfil. Resultado de 5.5 pendiente. Se mantiene la app independiente y local, sin datos de salud transmitidos.
