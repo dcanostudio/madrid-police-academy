@@ -1,12 +1,12 @@
 {
-  "version": "4.8",
-  "build": 48,
+  "version": "4.9",
+  "build": 49,
   "changes": [
-    "Constitución completa importada de la API BOE: 169 artículos y 15 disposiciones",
-    "Guía de alcance de los 40 temas",
-    "Baremos de las cinco pruebas físicas y estimación de nota cultural",
-    "15 modalidades psicotécnicas",
-    "Hojas de respuestas de los exámenes 2025 y 2026",
-    "Centro de rendimiento y corrección de errores"
+    "235 preguntas originales de entrenamiento: 169 nuevas de localización constitucional",
+    "Prácticas breves y refuerzo de errores",
+    "Planificador configurable por tiempo y fecha",
+    "Tu música: cuatro listas externas de Spotify",
+    "32 ejercicios de idiomas y sesiones de 10 preguntas",
+    "Simulacro genérico de 40 preguntas"
   ]
 }
