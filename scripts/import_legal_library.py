@@ -31,6 +31,8 @@ ARTICLE = re.compile(r"^art[ií]culo\s+(\d+)(?:\s*(bis|ter|quater|quinquies|sexi
 def normalized(value):
     return "".join(ch for ch in unicodedata.normalize("NFKD", value) if not unicodedata.combining(ch)).casefold()
 
+WORD_NUMBERS = {word: str(i+1) for i, word in enumerate(["primero","segundo","tercero","cuarto","quinto","sexto","septimo","octavo","noveno","diez","once","doce","trece","catorce","quince","dieciseis","diecisiete","dieciocho","diecinueve","veinte","veintiuno","veintidos","veintitres","veinticuatro","veinticinco","veintiseis","veintisiete","veintiocho","veintinueve","treinta","treinta y uno","treinta y dos","treinta y tres","treinta y cuatro","treinta y cinco","treinta y seis","treinta y siete","treinta y ocho","treinta y nueve","cuarenta","cuarenta y uno","cuarenta y dos","cuarenta y tres","cuarenta y cuatro","cuarenta y cinco","cuarenta y seis","cuarenta y siete","cuarenta y ocho","cuarenta y nueve","cincuenta","cincuenta y uno","cincuenta y dos","cincuenta y tres","cincuenta y cuatro"])}
+
 def parse_law(data, lawid, title, minimum, required, as_of):
     root = ET.fromstring(data)
     articles = []
@@ -46,8 +48,13 @@ def parse_law(data, lawid, title, minimum, required, as_of):
         anchor_match = re.fullmatch(r"a(\d+)(bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|undecies|duodecies)", normalized(bid))
         if anchor_match and match and anchor_match.group(1) == match.group(1):
             match = anchor_match
-        if not match:
-            continue
+        if match:
+            number = match.group(1) + (" " + match.group(2).lower() if match.group(2) else "")
+        else:
+            word = normalized(heading.strip()).removeprefix("articulo ").strip(" .")
+            number = WORD_NUMBERS.get(word)
+            if not number or not normalized(heading.strip()).startswith("articulo "):
+                continue
         expiration = block.get("fecha_caducidad", "")
         if expiration and expiration <= as_of:
             continue
@@ -72,7 +79,6 @@ def parse_law(data, lawid, title, minimum, required, as_of):
                 paragraphs.append(txt)
         if not paragraphs:
             continue
-        number = match.group(1) + (" " + match.group(2).lower() if match.group(2) else "")
         if number in seen:
             raise ValueError(f"{lawid}: duplicate article {number}, anchor {bid}")
         seen.add(number)
