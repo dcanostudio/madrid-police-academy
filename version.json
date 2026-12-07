@@ -1,10 +1,10 @@
 {
-  "version": "5.1",
-  "build": 52,
+  "version": "5.2",
+  "build": 53,
   "changes": [
-    "Seis unidades jurídicas nuevas: Código Penal, régimen local y prevención",
-    "44 preguntas nuevas de contenido jurídico (311 en total)",
-    "Corrección de etiquetas constitucionales 74, 75, 100 y 101",
-    "Pruebas offline en servidor local y más fuentes oficiales"
+    "Biblioteca local: 8 normas y 1.283 artículos numerados importados desde la API oficial AEBOE",
+    "Búsqueda por número o contenido y lectura de artículos",
+    "311 preguntas, 10 unidades especializadas y 38 apartados",
+    "Caché offline ampliada"
   ]
 }
