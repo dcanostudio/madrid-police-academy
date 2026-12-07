@@ -1,0 +1,282 @@
+[
+  {
+    "topic": 1,
+    "title": "Constitución: estructura, principios y reforma",
+    "file": "tema-01.mp3",
+    "seconds": 130,
+    "bytes": 781868
+  },
+  {
+    "topic": 2,
+    "title": "Constitución: derechos, garantías y suspensión",
+    "file": "tema-02.mp3",
+    "seconds": 135,
+    "bytes": 808796
+  },
+  {
+    "topic": 3,
+    "title": "Constitución: Corona, Cortes, Gobierno y territorio",
+    "file": "tema-03.mp3",
+    "seconds": 136,
+    "bytes": 818156
+  },
+  {
+    "topic": 4,
+    "title": "Derecho administrativo y potestad reglamentaria",
+    "file": "tema-04.mp3",
+    "seconds": 130,
+    "bytes": 781292
+  },
+  {
+    "topic": 5,
+    "title": "Comunidad de Madrid y Estatuto",
+    "file": "tema-05.mp3",
+    "seconds": 105,
+    "bytes": 629228
+  },
+  {
+    "topic": 6,
+    "title": "Administración local y municipio",
+    "file": "tema-06.mp3",
+    "seconds": 116,
+    "bytes": 697916
+  },
+  {
+    "topic": 7,
+    "title": "Organización del Ayuntamiento y distritos",
+    "file": "tema-07.mp3",
+    "seconds": 127,
+    "bytes": 761708
+  },
+  {
+    "topic": 8,
+    "title": "Reglamento del Cuerpo: funcionamiento y saludo",
+    "file": "tema-08.mp3",
+    "seconds": 123,
+    "bytes": 738092
+  },
+  {
+    "topic": 9,
+    "title": "Régimen disciplinario LO 4/2010",
+    "file": "tema-09.mp3",
+    "seconds": 127,
+    "bytes": 760556
+  },
+  {
+    "topic": 10,
+    "title": "Ley 1/2018: coordinación y actuación",
+    "file": "tema-10.mp3",
+    "seconds": 118,
+    "bytes": 706700
+  },
+  {
+    "topic": 11,
+    "title": "Reglamento Marco: organización y promoción",
+    "file": "tema-11.mp3",
+    "seconds": 115,
+    "bytes": 689420
+  },
+  {
+    "topic": 12,
+    "title": "Reglamento Marco: formación, disciplina y medios",
+    "file": "tema-12.mp3",
+    "seconds": 120,
+    "bytes": 717644
+  },
+  {
+    "topic": 13,
+    "title": "Ordenanza del Taxi",
+    "file": "tema-13.mp3",
+    "seconds": 116,
+    "bytes": 693884
+  },
+  {
+    "topic": 14,
+    "title": "Medio ambiente urbano y zonas verdes",
+    "file": "tema-14.mp3",
+    "seconds": 110,
+    "bytes": 659036
+  },
+  {
+    "topic": 15,
+    "title": "Limpieza, residuos y salubridad",
+    "file": "tema-15.mp3",
+    "seconds": 112,
+    "bytes": 672860
+  },
+  {
+    "topic": 16,
+    "title": "Movilidad sostenible",
+    "file": "tema-16.mp3",
+    "seconds": 123,
+    "bytes": 737804
+  },
+  {
+    "topic": 17,
+    "title": "Contaminación acústica y térmica",
+    "file": "tema-17.mp3",
+    "seconds": 105,
+    "bytes": 631676
+  },
+  {
+    "topic": 18,
+    "title": "Venta ambulante",
+    "file": "tema-18.mp3",
+    "seconds": 109,
+    "bytes": 654716
+  },
+  {
+    "topic": 19,
+    "title": "Espectáculos y actividades recreativas",
+    "file": "tema-19.mp3",
+    "seconds": 124,
+    "bytes": 743276
+  },
+  {
+    "topic": 20,
+    "title": "Tribunales y procedimientos penales",
+    "file": "tema-20.mp3",
+    "seconds": 123,
+    "bytes": 737372
+  },
+  {
+    "topic": 21,
+    "title": "Código Penal: garantías, infracción y responsables",
+    "file": "tema-21.mp3",
+    "seconds": 110,
+    "bytes": 657740
+  },
+  {
+    "topic": 22,
+    "title": "Código Penal: penas, medidas y extinción",
+    "file": "tema-22.mp3",
+    "seconds": 100,
+    "bytes": 602012
+  },
+  {
+    "topic": 23,
+    "title": "Código Penal: homicidio, lesiones, libertad, integridad y trata",
+    "file": "tema-23.mp3",
+    "seconds": 118,
+    "bytes": 710012
+  },
+  {
+    "topic": 24,
+    "title": "Código Penal: libertad sexual y patrimonio",
+    "file": "tema-24.mp3",
+    "seconds": 115,
+    "bytes": 689852
+  },
+  {
+    "topic": 25,
+    "title": "Código Penal: salud pública",
+    "file": "tema-25.mp3",
+    "seconds": 121,
+    "bytes": 724268
+  },
+  {
+    "topic": 26,
+    "title": "Código Penal: seguridad vial",
+    "file": "tema-26.mp3",
+    "seconds": 133,
+    "bytes": 796412
+  },
+  {
+    "topic": 27,
+    "title": "Código Penal: Administración pública y derechos fundamentales",
+    "file": "tema-27.mp3",
+    "seconds": 117,
+    "bytes": 700940
+  },
+  {
+    "topic": 28,
+    "title": "Circulación, competencias y requisitos",
+    "file": "tema-28.mp3",
+    "seconds": 118,
+    "bytes": 709004
+  },
+  {
+    "topic": 29,
+    "title": "Señalización y control del tráfico",
+    "file": "tema-29.mp3",
+    "seconds": 112,
+    "bytes": 672860
+  },
+  {
+    "topic": 30,
+    "title": "Infracciones, sanciones y retirada de vehículos",
+    "file": "tema-30.mp3",
+    "seconds": 114,
+    "bytes": 686108
+  },
+  {
+    "topic": 31,
+    "title": "Accidentes de tráfico",
+    "file": "tema-31.mp3",
+    "seconds": 117,
+    "bytes": 700508
+  },
+  {
+    "topic": 32,
+    "title": "Alcohol y drogas en tráfico",
+    "file": "tema-32.mp3",
+    "seconds": 125,
+    "bytes": 748748
+  },
+  {
+    "topic": 33,
+    "title": "Modelo policial y protección civil",
+    "file": "tema-33.mp3",
+    "seconds": 119,
+    "bytes": 712604
+  },
+  {
+    "topic": 34,
+    "title": "Seguridad ciudadana LO 4/2015",
+    "file": "tema-34.mp3",
+    "seconds": 113,
+    "bytes": 676748
+  },
+  {
+    "topic": 35,
+    "title": "Extranjería LO 4/2000",
+    "file": "tema-35.mp3",
+    "seconds": 121,
+    "bytes": 723692
+  },
+  {
+    "topic": 36,
+    "title": "Drogodependencias Ley 5/2002",
+    "file": "tema-36.mp3",
+    "seconds": 106,
+    "bytes": 637292
+  },
+  {
+    "topic": 37,
+    "title": "Violencia de género y orden de protección",
+    "file": "tema-37.mp3",
+    "seconds": 121,
+    "bytes": 724988
+  },
+  {
+    "topic": 38,
+    "title": "Igualdad LO 3/2007 y plan municipal",
+    "file": "tema-38.mp3",
+    "seconds": 120,
+    "bytes": 718220
+  },
+  {
+    "topic": 39,
+    "title": "Derechos trans y LGTBI Ley 4/2023",
+    "file": "tema-39.mp3",
+    "seconds": 114,
+    "bytes": 681932
+  },
+  {
+    "topic": 40,
+    "title": "Prevención de riesgos laborales",
+    "file": "tema-40.mp3",
+    "seconds": 121,
+    "bytes": 727724
+  }
+]
