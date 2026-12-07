@@ -1,9 +1,9 @@
 {
-  "version": "5.15",
-  "build": 71,
+  "version": "5.16",
+  "build": 72,
   "changes": [
-    "32 nuevas preguntas jurídicas (505 total) y tres unidades (38 total)",
-    "32 ejercicios nuevos de inglés B1 (88 total)",
-    "Práctica por tema con recuento de preguntas disponibles y practicadas"
+    "Validación de copias de seguridad y borradores antes de restaurar",
+    "Protección de figuras SVG y contenido visual de psicotécnicos",
+    "Conservación de datos existentes al fallar la restauración"
   ]
 }
