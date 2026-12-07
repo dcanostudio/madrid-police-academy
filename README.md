@@ -58,3 +58,5 @@ La edición 5.11 añade dos unidades (espectáculos públicos y organización ju
 5.22: buscador global jurídico, consulta de 169 artículos constitucionales y 16 leyes locales, material didáctico y fuentes externas identificadas. Admite tildes omitidas y número de artículo; informa si algún corpus no está disponible. Conserva la consulta al volver.
 
 5.23: dictado es-ES mediante reconocimiento del navegador, alternativa teclado y edición manual; no se graba audio desde la app ni se guardan automáticamente los textos. El proveedor de reconocimiento puede procesar audio en línea. Buscar y Enter; referencias a artículos de 16 normas locales verificadas al abrir el lector. Referencias ambiguas quedan como texto o fuente externa.
+
+5.24: preferencias de lectura locales (papel cálido por defecto, blanco y oscuro; 16–24 px) en fichas, manual, unidades y artículos jurídicos, incluidos diálogos de corrección. Buscador proporcional. Perfil > Estadísticas: ocho gráficos, 7 días de actividad, pruebas y cobertura por tema. No estima probabilidad de aprobar.

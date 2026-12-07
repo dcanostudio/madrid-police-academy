@@ -140,10 +140,26 @@ const reports = [];
       assert.ok(await page.locator('main button.option').count()===3);
       await page.locator('nav').getByRole('button',{name:'Estudio',exact:true}).click();
       const sq=page.locator('#study-query');
+      for(const size of [{width:320,height:568},{width:390,height:844}]){
+        await page.setViewportSize(size);
+        const sizes=await page.evaluate(()=>({field:document.querySelector('#study-query').getBoundingClientRect().width,button:document.querySelector('.study-search-controls button').getBoundingClientRect().width}));
+        assert.ok(sizes.field>=size.width*.55&&sizes.button>=44&&sizes.button<=96,JSON.stringify(sizes));
+      }
       await sq.fill('articulo 17 constitucion');
       await page.getByRole('button',{name:'Buscar',exact:true}).click();
       await page.getByRole('button',{name:/Artículo 17 · Constitución Española/}).click();
       await page.locator('#ce-law-text section').waitFor();
+      assert.equal(await page.locator('.reading-paper').getAttribute('data-reading-theme'),'paper');
+      assert.equal(await page.locator('.reading-paper').evaluate(e=>getComputedStyle(e).fontSize),'18px');
+      await page.locator('.reading-theme-select').selectOption('dark');
+      await page.locator('.reading-size-select').selectOption('24');
+      assert.equal(await page.locator('.reading-paper').evaluate(e=>getComputedStyle(e).fontSize),'24px');
+      await audit('Lector modo oscuro');
+      await page.locator('.reading-theme-select').selectOption('white');
+      await audit('Lector modo blanco');
+      await page.locator('.reading-theme-select').selectOption('paper');
+      await page.locator('.reading-size-select').selectOption('18');
+      await audit('Lector modo papel');
       await page.getByRole('button',{name:'← Volver a la búsqueda',exact:true}).click();
       assert.equal(await sq.inputValue(),'articulo 17 constitucion');
       await sq.fill('codigo penal 379');
@@ -181,6 +197,16 @@ const reports = [];
         await page.getByRole('button',{name:'Volver al manual',exact:true}).click();
       }
       assert.equal(await page.evaluate(()=>s.didacticRead.length),6);
+      await page.locator('nav').getByRole('button',{name:'Perfil',exact:true}).click();
+      await page.getByRole('button',{name:'Abrir estadísticas · evolución y repasos',exact:true}).click();
+      assert.equal(await page.locator('.stats-pie').count(),8);
+      assert.equal(await page.evaluate(()=>statsSnapshot().learned),6);
+      assert.ok(await page.evaluate(()=>{const d=statsSnapshot();return d.tried+d.unseen===questions.length&&d.due+d.future===d.tried}));
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1));
+      await audit('Estadísticas');
+      await page.locator('nav').getByRole('button',{name:'Estudio',exact:true}).click();
+      await page.getByRole('button',{name:'Guía de cobertura · 40 temas',exact:true}).click();
+      await page.getByRole('button',{name:'Abrir manual didáctico · 40 temas',exact:true}).click();
       await page.getByRole('button',{name:'Volver al programa',exact:true}).click();
       for(const row of await page.locator('main details').all()){assert.ok(await row.locator('a[href^="https://"]').count()>0);assert.match(await row.textContent(),/Ruta de estudio/);}
       await page.locator('main details').nth(12).locator('summary').click();

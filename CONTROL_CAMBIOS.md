@@ -208,3 +208,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## 5.23 — Recuperación activa por voz y consulta jurídica
 - Dictado opcional, inicio/parada, texto editable, permisos y alternativa teclado; simulación automatizada del reconocimiento, pendiente prueba real iPhone. Se detiene al navegar. No hay evaluación semántica automática.
 - Buscar explícito y Enter; búsqueda exacta por número de tema. Corrección con referencias a 16 normas locales, cotejo del artículo al abrir; retorno sin perder resultado. Build 79, caché mpa-campus-48. QA pendiente.
+
+## 5.24 — Lectura y estadísticas
+- Modo papel cálido, blanco u oscuro, fuente nativa 18 px ajustable, interlineado 1,7, preferencias persistentes y compatibles con copia. Solo superficies de lectura. Buscador corregido con grid y ancho del botón limitado.
+- Panel de estadísticas con datos reales locales: lecciones, Constitución, preguntas, repaso vencido/programado/nuevo, acierto, psicotécnicos, inglés, física, actividad semanal, historial de pruebas y 40 temas. Sin datos simulados ni estimación de aprobación. QA añadida para tamaños, contraste, gráficos y totales. Build 80, caché mpa-campus-49; ejecución pendiente.

@@ -1,9 +1,9 @@
 {
-  "version": "5.23",
-  "build": 79,
+  "version": "5.24",
+  "build": 80,
   "changes": [
-    "Dictado de respuestas de recuperación activa en fichas, manual y Constitución",
-    "Botón Buscar y Enter en biblioteca jurídica",
-    "Lector de correcciones para 16 normas offline, con verificación de artículo al abrir"
+    "Modo de lectura papel, blanco u oscuro con tamaño 16–24 px, ajustes guardados",
+    "Buscador con campo amplio y botón compacto",
+    "Estadísticas con ocho gráficos circulares, actividad, resultados, pruebas físicas y cobertura por tema"
   ]
 }
