@@ -1,9 +1,9 @@
 {
-  "version": "5.22",
-  "build": 78,
+  "version": "5.23",
+  "build": 79,
   "changes": [
-    "Búsqueda global en manual, fichas, unidades, leyes y artículos offline",
-    "Normalización de tildes, búsqueda por número y retorno a consulta",
-    "Resultados paginados e indicación de textos no disponibles"
+    "Dictado de respuestas de recuperación activa en fichas, manual y Constitución",
+    "Botón Buscar y Enter en biblioteca jurídica",
+    "Lector de correcciones para 16 normas offline, con verificación de artículo al abrir"
   ]
 }

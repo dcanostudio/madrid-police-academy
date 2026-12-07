@@ -56,3 +56,5 @@ La edición 5.11 añade dos unidades (espectáculos públicos y organización ju
 5.21: referencias constitucionales abren lector local de artículo en diálogo, conservando pregunta, corrección y resultados. Se incluyen 12 listas adicionales de Spotify, comprobadas por búsqueda web. No se altera el banco de preguntas.
 
 5.22: buscador global jurídico, consulta de 169 artículos constitucionales y 16 leyes locales, material didáctico y fuentes externas identificadas. Admite tildes omitidas y número de artículo; informa si algún corpus no está disponible. Conserva la consulta al volver.
+
+5.23: dictado es-ES mediante reconocimiento del navegador, alternativa teclado y edición manual; no se graba audio desde la app ni se guardan automáticamente los textos. El proveedor de reconocimiento puede procesar audio en línea. Buscar y Enter; referencias a artículos de 16 normas locales verificadas al abrir el lector. Referencias ambiguas quedan como texto o fuente externa.

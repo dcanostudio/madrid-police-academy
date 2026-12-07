@@ -204,3 +204,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 
 ## 5.22 — Buscador global jurídico
 - El buscador anterior solo ocultaba fichas visibles; ahora consulta manual, fichas, unidades, fuentes y texto de 2.172 artículos numerados disponibles localmente. Carga diferida y protección contra resultados obsoletos. Coincidencias paginadas, sin tildes y con acceso al texto. Fuentes externas identificadas. QA ampliada en Chromium/WebKit y modo offline. Build 78, caché mpa-campus-47; ejecución pendiente.
+
+## 5.23 — Recuperación activa por voz y consulta jurídica
+- Dictado opcional, inicio/parada, texto editable, permisos y alternativa teclado; simulación automatizada del reconocimiento, pendiente prueba real iPhone. Se detiene al navegar. No hay evaluación semántica automática.
+- Buscar explícito y Enter; búsqueda exacta por número de tema. Corrección con referencias a 16 normas locales, cotejo del artículo al abrir; retorno sin perder resultado. Build 79, caché mpa-campus-48. QA pendiente.
