@@ -1,9 +1,9 @@
 {
-  "version": "5.25",
-  "build": 81,
+  "version": "5.26",
+  "build": 82,
   "changes": [
-    "Audio Academia: reproductor y descarga por tema; generación de MP3 iniciada por CI",
-    "Controles de reproducción y Media Session",
-    "Corrección de contraste en lector"
+    "Acceso directo a Audio Academia debajo de la portada de Inicio",
+    "40 audios generados: 4739 segundos, 28423664 bytes",
+    "Vuelta directa a Inicio desde el nuevo acceso"
   ]
 }

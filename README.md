@@ -62,3 +62,5 @@ La edición 5.11 añade dos unidades (espectáculos públicos y organización ju
 5.24: preferencias de lectura locales (papel cálido por defecto, blanco y oscuro; 16–24 px) en fichas, manual, unidades y artículos jurídicos, incluidos diálogos de corrección. Buscador proporcional. Perfil > Estadísticas: ocho gráficos, 7 días de actividad, pruebas y cobertura por tema. No estima probabilidad de aprobar.
 
 5.25: Audio Academia, síntesis narrada de los 40 temas en MP3, generador espeak-ng/FFmpeg y reproductor con descarga por tema. La generación/publicación de archivos y prueba de bloqueo real en iPhone no se consideran validadas hasta confirmación. Se corrige el contraste de botones del lector.
+
+5.26: acceso directo a Audio Academia desde Inicio. Los 40 MP3 fueron generados correctamente (4739 s, 28,4 MB). Validación de pantalla bloqueada en iPhone pendiente.

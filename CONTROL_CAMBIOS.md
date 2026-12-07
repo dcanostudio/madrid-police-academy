@@ -216,3 +216,6 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## 5.25 — Audio Academia y contraste
 - Reproductor persistente con velocidad, saltos de 15 segundos, controles multimedia y descarga local opcional. Narración sintética de las lecciones de síntesis, no lectura exhaustiva de las leyes. Generación de 40 MP3 mediante workflow, publicación de medios pendiente; no se promete reproducción bloqueada hasta prueba real.
 - Informe 5.24: funcionalidad Chromium/WebKit correcta; cuatro pares vista/regla de contraste en botones CE, dos modos. Eliminadas transiciones y estados de color conflictivos. Nueva QA pendiente. Banco permanece en 532. Build 81, caché 50.
+
+## 5.26 — Acceso directo a Audio Academia
+- Tarjeta bajo la portada, antes de los módulos, y retorno a Inicio. Se preserva el acceso desde manual y lecciones. 40 MP3 generados, 4739 s, 28.423.664 bytes. Prueba de navegación añadida; CI y comprobación real con iPhone bloqueado pendientes. Build 82, caché 51.
