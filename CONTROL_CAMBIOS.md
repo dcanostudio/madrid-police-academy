@@ -159,3 +159,5 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## Incremento 5.12 — Feedback visual
 - Corrección inmediata en psicotécnicos (texto y figuras), test, práctica focalizada e inglés. Verde + texto para solución; rojo + texto para selección errónea. Respuestas bloqueadas por lógica preexistente. En simulacros, selección neutra y corrección tras entrega. Históricos: estados y anuladas diferenciados.
 - Build 68, caché mpa-campus-37. No se altera puntuación, índices, almacenamiento ni número de preguntas. Pruebas automáticas y físicas pendientes.
+
+- Pruebas de regresión añadidas: estados correcto/incorrecto en figuras, bloqueo de doble registro, limpieza al avanzar, inglés, selección neutra durante simulacro y corrección de 85 respuestas. Las opciones con nombre ARIA incorporan también el resultado accesible.
