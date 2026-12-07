@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.7 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.8 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -10,10 +10,10 @@ No se considera cerrado un cambio hasta verificar los criterios de aceptación. 
 | CHG-003 | Temario oficial completo | Guía de alcance de 40 temas y fichas parciales; desarrollo exhaustivo y matriz de cobertura pendientes. |
 | CHG-004 | Biblioteca legislativa | Constitución y artículos numerados de 8 normas en biblioteca local; faltan otras normas, disposiciones, ordenanzas y revisión exhaustiva de vigencia. |
 | CHG-005 | Resúmenes y esquemas | Índice constitucional, fichas y notas; cobertura exhaustiva pendiente. |
-| CHG-006 | Banco de preguntas | 311 preguntas originales: 66 iniciales, 169 de localización de artículos y 76 nuevas de fondo; ampliación y auditoría pendientes; ampliación y auditoría de respuestas pendientes. |
+| CHG-006 | Banco de preguntas | 383 preguntas originales: 66 iniciales, 169 de localización de artículos, 148 adicionales de contenido. Ampliación hasta 3000 y auditoría de respuestas pendientes. |
 | CHG-007 | Exámenes históricos | Hojas de respuesta para 2025 y 2026; cotejo visual de claves y digitalización de enunciados pendientes. |
 | CHG-008 | Simulacros oficiales | Simulacro genérico y calculadora cultural; formato completo de examen y validación pendientes. |
-| CHG-009 | Psicotécnicos | 15 modalidades; 3000 casos de estructura generados sin error en prueba anterior; ampliar variedad y validar soluciones y UX. |
+| CHG-009 | Psicotécnicos | 25 modalidades en cinco dimensiones, incluidas figuras; simulacro de 85 ejercicios, QA 5.7 superada. Revisión psicométrica y variedad pendientes. |
 | CHG-010 | Preparador físico | Calculadora de cinco disciplinas; 130 pruebas aritméticas previas; cotejo oficial definitivo y pruebas reales pendientes. |
 | CHG-011 | Idiomas | 32 ejercicios exclusivamente de inglés: comprensión, vocabulario y gramática; sesiones de 10 preguntas; cobertura y validación B1 pendientes. |
 | CHG-012 | Entrevista | Cinco situaciones y notas personales; desarrollo docente pendiente. |
@@ -123,3 +123,8 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 - Se mantiene congelada la identidad visual. QA 5.5.1 confirmada (47928934627, success). La entrega documental iniciada en 5.6 se integra en 5.7: 40 rutas de estudio, 38 referencias institucionales, 3 unidades municipales (taxi, limpieza, ruido), 347 preguntas de temario y 16 unidades. Referencias y contenido aún requieren revisión exhaustiva.
 - Referencia psicotécnica: cuadernillo oficial publicado el 10/11/2026, https://www.madrid.es/UnidadWeb/Contenidos/Oposiciones/2025/PoliciaCuerpoMunicipalTL_2025/Ficheros/561pl_AnexoI.pdf . Texto y descripciones gráficas extraídos; no se pudieron abrir las capturas del PDF. No se copian preguntas ni ilustraciones oficiales. 25 modalidades en cinco dimensiones, incluidas 6 modalidades con opciones SVG, recuento de cadenas, vocabulario y problemas multietapa. Práctica aleatoria equilibrada por dimensión y selección manual.
 - Simulacro original 85 preguntas, 53 minutos, 80 ordinarias y 5 reservas; 16 ordinarias por dimensión como decisión de entrenamiento (no distribución oficial garantizada). +3/-1/0, sin corte oficial ni diagnóstico, corrección razonada, guardado y recuperación. Reservas excluidas. 5000 casos estructurales generados correctos; pruebas simuladas de puntuación y navegación correctas. Falta revisión de ambigüedad, variedad y equivalencia psicométrica; QA de navegador 5.7 pendiente. No se declara producción definitiva.
+
+## Incremento 5.8 — Profundización documental
+- QA de 5.7, ejecución 47931012544: success. Nuevos psicotécnicos y rutas documentales cubiertos por pruebas funcionales programadas.
+- Cinco unidades y 20 apartados jurídicos nuevos: Estatuto de Autonomía (arts. 1, 8–9, 18–20), Capitalidad (arts. 1–3, 9–11), LO 3/2007 (arts. 6–10), Ley 4/2023 (art. 3), LO 1/2004 (arts. 2–3, 17–18). Cotejo de preceptos con BOE consolidado, 36 preguntas originales añadidas sin renumerar. Vinculación desde temas 5, 7, 37, 38 y 39. 383 preguntas totales, 21 unidades de profundización. No equivalen a desarrollo exhaustivo de estas cinco materias.
+- 19 comprobaciones simuladas de estructura, navegación, prácticas y persistencia superadas. Ampliada QA de navegador para los cinco accesos desde el temario. Pendientes: resultado CI 5.8, revisión independiente y dispositivos reales. Fase estética congelada por el usuario.
