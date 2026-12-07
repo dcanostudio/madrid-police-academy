@@ -212,3 +212,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## 5.24 — Lectura y estadísticas
 - Modo papel cálido, blanco u oscuro, fuente nativa 18 px ajustable, interlineado 1,7, preferencias persistentes y compatibles con copia. Solo superficies de lectura. Buscador corregido con grid y ancho del botón limitado.
 - Panel de estadísticas con datos reales locales: lecciones, Constitución, preguntas, repaso vencido/programado/nuevo, acierto, psicotécnicos, inglés, física, actividad semanal, historial de pruebas y 40 temas. Sin datos simulados ni estimación de aprobación. QA añadida para tamaños, contraste, gráficos y totales. Build 80, caché mpa-campus-49; ejecución pendiente.
+
+## 5.25 — Audio Academia y contraste
+- Reproductor persistente con velocidad, saltos de 15 segundos, controles multimedia y descarga local opcional. Narración sintética de las lecciones de síntesis, no lectura exhaustiva de las leyes. Generación de 40 MP3 mediante workflow, publicación de medios pendiente; no se promete reproducción bloqueada hasta prueba real.
+- Informe 5.24: funcionalidad Chromium/WebKit correcta; cuatro pares vista/regla de contraste en botones CE, dos modos. Eliminadas transiciones y estados de color conflictivos. Nueva QA pendiente. Banco permanece en 532. Build 81, caché 50.

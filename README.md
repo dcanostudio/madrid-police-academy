@@ -60,3 +60,5 @@ La edición 5.11 añade dos unidades (espectáculos públicos y organización ju
 5.23: dictado es-ES mediante reconocimiento del navegador, alternativa teclado y edición manual; no se graba audio desde la app ni se guardan automáticamente los textos. El proveedor de reconocimiento puede procesar audio en línea. Buscar y Enter; referencias a artículos de 16 normas locales verificadas al abrir el lector. Referencias ambiguas quedan como texto o fuente externa.
 
 5.24: preferencias de lectura locales (papel cálido por defecto, blanco y oscuro; 16–24 px) en fichas, manual, unidades y artículos jurídicos, incluidos diálogos de corrección. Buscador proporcional. Perfil > Estadísticas: ocho gráficos, 7 días de actividad, pruebas y cobertura por tema. No estima probabilidad de aprobar.
+
+5.25: Audio Academia, síntesis narrada de los 40 temas en MP3, generador espeak-ng/FFmpeg y reproductor con descarga por tema. La generación/publicación de archivos y prueba de bloqueo real en iPhone no se consideran validadas hasta confirmación. Se corrige el contraste de botones del lector.

@@ -179,6 +179,10 @@ const reports = [];
       assert.equal(await page.locator('main details > summary').count(),40);
       await page.getByRole('button',{name:'Abrir manual didáctico · 40 temas',exact:true}).click();
       assert.equal(await page.locator('main button.option').count(),40);
+      await page.getByRole('button',{name:'🎧 Audio Academia · escuchar temario',exact:true}).click();
+      assert.equal(await page.locator('main button.option').count(),40);
+      assert.equal(await page.evaluate(()=>academyAudioPath(39)),'./audio/tema-40.mp3');
+      await page.getByRole('button',{name:'Volver al manual',exact:true}).click();
       for(const i of [0,7,15,19,31,39]){
         await page.locator('main button.option').nth(i).click();
         assert.equal(await page.locator('main .didactic-concept').count(),3);
