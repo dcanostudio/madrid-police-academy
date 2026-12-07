@@ -1,10 +1,12 @@
 {
-  "version": "4.7",
-  "build": 47,
+  "version": "4.8",
+  "build": 48,
   "changes": [
-    "Recuperación de simulacros interrumpidos",
-    "Guía de cobertura de 40 temas (parcial)",
-    "Biblioteca de fuentes jurídicas oficiales",
-    "Mejoras de caché offline"
+    "Constitución completa importada de la API BOE: 169 artículos y 15 disposiciones",
+    "Guía de alcance de los 40 temas",
+    "Baremos de las cinco pruebas físicas y estimación de nota cultural",
+    "15 modalidades psicotécnicas",
+    "Hojas de respuestas de los exámenes 2025 y 2026",
+    "Centro de rendimiento y corrección de errores"
   ]
 }
