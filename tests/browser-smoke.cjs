@@ -158,6 +158,16 @@ const reports = [];
       page.once('dialog',d=>d.accept());
       await page.getByRole('button',{name:'Finalizar simulacro',exact:true}).click();
       await page.getByRole('heading',{name:'Resultado del simulacro',exact:true}).waitFor();
+      await page.locator('nav').getByRole('button',{name:'Estudio',exact:true}).click();
+      await page.getByRole('button',{name:'Guía de cobertura · 40 temas',exact:true}).click();
+      for(const [index,title,count] of [[4,'Estatuto de Madrid · instituciones e investidura',9],[6,'Capitalidad de Madrid · Pleno y organización',8],[37,'Igualdad efectiva · discriminación y garantías',7],[38,'Ley 4/2023 · conceptos y protección frente a discriminación',6],[36,'Violencia de género · derechos y asistencia',6]]) {
+        await page.locator('main article > details').nth(index).locator('summary').click();
+        await page.getByRole('button',{name:title,exact:true}).click();
+        await page.getByRole('button',{name:'Practicar '+count+' preguntas',exact:true}).click();
+        assert.match(await page.locator('main').innerText(),new RegExp('1 / '+count));
+        await page.locator('nav').getByRole('button',{name:'Estudio',exact:true}).click();
+        await page.getByRole('button',{name:'Guía de cobertura · 40 temas',exact:true}).click();
+      }
       const persisted=await page.evaluate(()=>JSON.parse(localStorage.getItem('mpa-campus')));
       assert.equal(persisted.read[0],1);
       assert.equal(persisted.scores[0],'QA anterior');
