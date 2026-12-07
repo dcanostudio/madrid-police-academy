@@ -1,5 +1,5 @@
 # Opositor Pro — Control de cambios
-**Referencia:** v5.2 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
+**Referencia:** v5.3 beta · Royal Police · DCanoStudio. Revisión: 2026-12-07.
 **Autorización:** CHG-001 a CHG-020 aprobados por el usuario; CHG-021 autorizado e incorporado por petición posterior de añadir las nuevas modificaciones.
 No se considera cerrado un cambio hasta verificar los criterios de aceptación. No hay certificación de uso en dispositivos físicos ni revisión jurídica independiente.
 
@@ -78,7 +78,7 @@ No se considera cerrado un cambio hasta verificar los criterios de aceptación. 
 - Precarga de archivos en service worker v22. Añadidas pruebas de consulta offline de los 8 corpus y lector. Validación real 5.2 pendiente de resultado CI. Tras regenerar los corpus, actualizar el catálogo, versionado y caché en una nueva release; revisar vigencia y fidelidad jurídica antes de cerrar.
 
 ## CHG-022 — Rediseño visual Royal Police (solicitado por el usuario)
-Estado: selección de recursos y diseño conceptual; integración al finalizar los módulos principales. No se modifican las pantallas de producción en esta fase.
+Estado: implementado en v5.3 por autorización posterior; validación final pendiente.
 - Mantener la marca, el emblema, la paleta azul marino/ocre, el carácter de academia independiente y todos los flujos funcionales.
 - Portada con fotografía documental, tarjetas de módulo con fotografía e iconos, nuevos botones principales y secundarios, mejor jerarquía tipográfica y adaptación a móvil/ordenador. Mantener contraste, áreas táctiles y navegación accesible.
 - Recursos candidatos identificados el 07/12/2026:
@@ -89,4 +89,10 @@ Estado: selección de recursos y diseño conceptual; integración al finalizar l
   - [Runner at Start at Stadium](https://www.pexels.com/photo/runner-at-start-at-stadium-8820689/), licencia Pexels; confirmar crédito y restricciones.
   - [Stacks of Books Beside a Man Typing on Laptop](https://www.pexels.com/photo/stacks-of-books-beside-a-man-typing-on-laptop-9572709/), Tima Miroshnichenko, licencia Pexels.
 - Licencias: https://creativecommons.org/licenses/by/4.0/ ; https://creativecommons.org/licenses/by-sa/4.0/ ; https://www.pexels.com/license/ . Conservar atribuciones, enlaces, indicar modificaciones y distribuir las adaptaciones de imágenes CC BY-SA con licencia compatible. Revisar derechos de imagen, marcas y ausencia de apariencia de patrocinio oficial; evitar sugerir que las personas fotografiadas avalan la academia.
-- Criterios de aceptación: revisar visualmente originales y créditos, almacenar imágenes optimizadas localmente cuando se permita, no cargar rastreadores externos, alternativa sin imagen, texto alternativo cuando corresponda, pruebas de contraste y navegación, rendimiento y caché offline, preservación de progreso y regresión funcional. Las imágenes aún no están descargadas ni incorporadas.
+- Criterios de aceptación: revisar visualmente originales y créditos, almacenar imágenes optimizadas localmente cuando se permita, no cargar rastreadores externos, alternativa sin imagen, texto alternativo cuando corresponda, pruebas de contraste y navegación, rendimiento y caché offline, preservación de progreso y regresión funcional. Dos fotografías seleccionadas e importadas localmente; las demás quedan como candidatas, no incorporadas.
+
+## Incremento 5.3 — Royal Police Premium y simulacro cultural
+- QA de 5.2, ejecución 47922994132: Chromium y WebKit correctos; lectura offline de las ocho normas y Constitución, 0 hallazgos axe-core en vistas analizadas.
+- CHG-022: portada fotográfica y tarjeta física con dos fotografías locales WebP (173776 bytes total), créditos y licencias CC BY 4.0 / CC BY 2.0, ver media/credits.json. Nuevo tratamiento de tarjetas, botones, navegación, tipografía y responsive. Sin enlaces de imágenes a terceros al cargar la app. Sin aval oficial.
+- CHG-008: simulacro de práctica cultural con 80 preguntas de temario, 10 inglés, 3+2 reservas y tiempo de 95 minutos. Las reservas no puntúan; sin anulaciones ni corte oficial. Preguntas originales y selección aleatoria, no examen oficial. Reanudación y cálculo por partes, preservación de borradores antiguos. 11 comprobaciones simuladas superadas. QA de 5.3 pendiente.
+- Restan desarrollo integral del temario, ordenanzas, ampliación de preguntas, revisión jurídica independiente, dispositivos físicos y aceptación final. No se declara cerrado el 100%.
