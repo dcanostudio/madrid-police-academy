@@ -1,9 +1,9 @@
 {
-  "version": "6.8.0",
-  "build": 107,
+  "version": "6.8.1",
+  "build": 108,
   "changes": [
-    "218 preguntas iniciales y constitucionales incorporadas a la práctica por tema; se mantienen 3000 preguntas y 196 unidades",
-    "17 preguntas sobre formato y pruebas de acceso permanecen en el banco sin contarse como temario",
-    "Auditoría integral automatizada; no se modifican respuestas, identificadores ni historial; revisión jurídica individual pendiente"
+    "17 referencias iniciales revisadas frente a BOE y DGT: cinco normativas, once rangos constitucionales y conducta PAS",
+    "Se conservan 3000 preguntas, 196 unidades, respuestas, identificadores, diseño e historial",
+    "Primera revisión documental; pendiente revisión individual del resto del banco y validación de producción"
   ]
 }

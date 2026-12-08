@@ -64,6 +64,9 @@ const url = process.env.TEST_URL || 'http://127.0.0.1:8765/';
     assert.equal(report.literalAnswers.reduce((a,b)=>a+b,0),759);
     assert.equal(Object.values(report.scopes).reduce((a,b)=>a+b,0),report.total);
     assert.ok(report.byTopic.every(x=>x.count>0),'Empty topic');
+    const reviewedIds=[6,7,8,9,15,38,39,40,41,42,43,44,45,46,47,48];
+    assert.ok(reviewedIds.every(id=>!report.noSpecificReference.includes(id)),'Reviewed legal references must identify articles');
+    assert.equal(report.inventory[24].referenceAndExplanation,"DGT, «Qué hacer ante un accidente de tráfico»: proteger el lugar y la propia seguridad, avisar al 112 y socorrer según los conocimientos y las condiciones de seguridad.");
     assert.deepEqual(report.notMappedToTopic,Array.from({length:17},(_,i)=>49+i),'Only recruitment-format IDs are intentionally not mapped');
   } finally {await browser.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});
