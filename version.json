@@ -1,7 +1,7 @@
 {
-  "version": "6.9.5",
-  "build": 116,
+  "version": "6.9.6",
+  "build": 117,
   "changes": [
-    "Reintento de guardado del progreso desde el aviso de almacenamiento"
+    "Correo de soporte visible en Perfil para incidencias y erratas"
   ]
 }

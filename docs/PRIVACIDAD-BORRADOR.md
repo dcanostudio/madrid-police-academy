@@ -1,5 +1,7 @@
 # Borrador de información de privacidad — no publicar como política definitiva
-Pendiente: identidad legal y datos de contacto del responsable, correo de soporte, identificación de proveedores, bases jurídicas y condiciones aplicables, revisión jurídica y fecha de entrada en vigor. No inventar esos datos.
+Pendiente: identidad legal y datos de contacto del responsable, identificación de proveedores, bases jurídicas y condiciones aplicables, revisión jurídica y fecha de entrada en vigor. No inventar esos datos.
+
+Contacto de soporte confirmado: dcanostudio@gmail.com.
 
 ## Alcance técnico conocido
 La academia es una PWA independiente, sin cuenta ni anuncios integrados. Guarda respuestas, estadísticas, planificación, notas, preferencias y listas de música en el navegador (localStorage). Los audios descargados usan Cache Storage. El código de la academia no envía deliberadamente ese progreso a un servidor propio. Exportar una copia genera un archivo local; el usuario debe protegerlo.
