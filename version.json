@@ -1,7 +1,8 @@
 {
-  "version": "6.6.2",
-  "build": 96,
+  "version": "6.6.2.1",
+  "build": 97,
   "changes": [
+    "Spotify: botón de configuración plegable; conserva el formulario y las listas al cerrar y reabrir",
     "2053 preguntas razonadas y 143 unidades; 40 preguntas adicionales desde 6.6.1",
     "Spotify personalizable: añadir, editar, ordenar, eliminar y restaurar listas; configuración incluida en copias de seguridad",
     "Conserva interfaz, barra inferior, audios y progreso; banco adicional cacheado",
