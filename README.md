@@ -1,7 +1,7 @@
 # Opositor Pro — Policía Municipal de Madrid
 DCanoStudio · Royal Police Flow · Academia independiente de preparación, no oficial.
 
-**Edición candidata 6.9.4 / build 115.** La versión efectivamente publicada se consulta en [la aplicación](https://dcanostudio.github.io/madrid-police-academy/) y su `version.json`. La denominación futura Policía Local Madrid se reserva al cierre de la 7.0. No se ha certificado aún como versión final.
+**Edición candidata 6.9.5 / build 116.** La versión efectivamente publicada se consulta en [la aplicación](https://dcanostudio.github.io/madrid-police-academy/) y su `version.json`. La denominación futura Policía Local Madrid se reserva al cierre de la 7.0. No se ha certificado aún como versión final.
 
 ## Instalar y utilizar
 - iPhone: abrir la URL en Safari, Compartir → Añadir a pantalla de inicio.
