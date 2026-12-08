@@ -253,3 +253,6 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 - Se mantiene el código de la barra inferior de seis accesos y sus estilos. Inicio prioriza lección recomendada, repaso, práctica por tema, simulacro y audio; galería, tarjetas redundantes y recursos secundarios quedan plegados.
 - Estudio incorpora acceso directo al manual; fuentes, unidades y fichas quedan agrupadas. Test muestra las prácticas y simulacros, con sesiones generales de 20 preguntas y herramientas históricas plegadas. Perfil prioriza estadísticas, municipios y Buscar actualizaciones; planificación, trámites, logros, copias y registros anteriores se agrupan. Las funciones existentes, datos históricos y audios se conservan; no se amplía el entrenador físico.
 - QA anterior de 832 preguntas superada. Nuevas comprobaciones de accesibilidad y regresión pendientes. No se modifica la numeración ni el banco de preguntas en este incremento.
+
+### 6.4 — incremento de teoría
+54 nuevas preguntas razonadas y referenciadas a los textos del corpus AEBOE fechado 07/12/2026: 26 de LO 4/2015 y 28 de Código Penal. Total 886 preguntas y 91 módulos; nuevos IDs 832–885, sin alterar los anteriores. Se comprobaron enunciados exactos y opciones distintas; pruebas automatizadas y auditoría jurídica independiente pendientes.
