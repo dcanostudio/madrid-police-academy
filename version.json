@@ -1,10 +1,11 @@
 {
-  "version": "6.2.1",
-  "build": 88,
+  "version": "6.4",
+  "build": 90,
   "changes": [
-    "Selección de 11 municipios y opción Otros municipios; configuración local y en copia de seguridad",
-    "Separación provisional de preguntas comunes, Madrid capital y referencia pendiente; prácticas y nuevos simulacros generales con preguntas comunes",
-    "752 preguntas conservadas; 36 nuevas desde 6.1",
-    "Bancos locales de otros municipios pendientes, sin afirmar cobertura completa"
+    "Barra inferior y Spotify sin cambios. Inicio compacto y recomendación diaria visible",
+    "Estudio con acceso directo a los 40 temas; biblioteca y fichas secundarias agrupadas",
+    "Test con sesiones de 20 preguntas; Perfil con progreso, municipios y actualizaciones visibles",
+    "886 preguntas (54 nuevas de Código Penal y seguridad ciudadana); normativa municipal y Profesor Sereno conservados",
+    "Auditoría jurídica y validación de la interfaz pendientes"
   ]
 }

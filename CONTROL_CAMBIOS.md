@@ -237,3 +237,22 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 - Selector de 11 municipios concretos y Otros, todos preseleccionados; nombres adicionales opcionales. Datos de selección persistentes en el perfil y las copias de seguridad; sin tocar los IDs anteriores. Enlaces al BOCM y directorio FMM; portales municipales contrastados cuando disponibles. No se declaran convocatorias activas ni bancos locales completos.
 - Clasificación provisional por fuente y señales textuales: legislación común, Madrid capital y referencia pendiente. Preguntas no clasificadas excluidas de nuevos test generales y del repaso adaptativo. Práctica local explícita de Madrid capital, únicamente si seleccionado. Simulacro cultural mantiene formato de referencia de Madrid, ahora con preguntas comunes; no se presenta como formato de otras convocatorias. Las rutas históricas y el programa de Madrid se mantienen como referencia. El alumno puede conservar borradores y progreso anteriores.
 - Los 752 enunciados y 84 unidades existentes se conservan; incorporación de fuentes específicas, examen y revisión jurídica de cada municipio pendiente. Se añaden pruebas automáticas de configuración, persistencia, exclusión y ámbito; pendiente resultado de CI. No se modifica la preparación física ni los contenidos históricos en este incremento.
+
+## 6.3 (desarrollo) — Accidentes y señalización
+- 24 nuevas preguntas de los arts. 129–140 del Reglamento General de Circulación, contrastadas con el corpus AEBOE incorporado; 776 preguntas y 86 unidades. IDs nuevos 752–775; sin renumerar. Se integran antes de construir el índice de ámbito común/municipal. Comprobación estática de enunciados y opciones; QA y revisión jurídica independiente pendientes.
+
+### 6.3 — Segundo incremento: régimen local y documentación de convocatorias
+- 20 preguntas de Ley 7/1985, arts. 15–26, contrastadas con el corpus AEBOE incorporado; 796 en total y 87 unidades. IDs 776–795, sin renumeración. Aserciones de integridad, clasificación común y duplicados exactos añadidas.
+- 10 anuncios de turno libre verificados en BOE (Alcalá, Getafe, Leganés, Móstoles, Alcorcón, Fuenlabrada, Alcobendas, Las Rozas, Pozuelo y Torrejón). Son referencias históricas, no afirmación de últimas convocatorias o plazo abierto. Las bases completas, ordenanzas y preguntas municipales aún pendientes. No se alteran las rutas de actualización ni los audios. Pendiente QA y revisión jurídica independiente.
+
+### 6.3 — Tercer incremento: procedimiento administrativo y fuentes locales
+- 36 preguntas originales de Ley 39/2015, arts. 4–95, contrastadas con el corpus AEBOE incorporado; 832 preguntas en total, 88 unidades. IDs 796–831, sin renumerar. Se añaden pruebas de clasificación común, integridad y duplicados exactos.
+- 7 enlaces de fuentes municipales para Alcalá (normativa, medio ambiente y empleo público), Getafe (sede y transparencia) y Leganés (reglamentos y ordenanzas referenciados por su ayuntamiento). El anuncio BOE-A-2026-14459 remite al BOCM 150 de 26/06/2026; no se ha incorporado ni cotejado el anexo íntegro. No se declaran completos los bancos municipales. Pendientes QA y revisión jurídica independiente.
+
+## 6.4 — Menús simplificados (desarrollo)
+- Se mantiene el código de la barra inferior de seis accesos y sus estilos. Inicio prioriza lección recomendada, repaso, práctica por tema, simulacro y audio; galería, tarjetas redundantes y recursos secundarios quedan plegados.
+- Estudio incorpora acceso directo al manual; fuentes, unidades y fichas quedan agrupadas. Test muestra las prácticas y simulacros, con sesiones generales de 20 preguntas y herramientas históricas plegadas. Perfil prioriza estadísticas, municipios y Buscar actualizaciones; planificación, trámites, logros, copias y registros anteriores se agrupan. Las funciones existentes, datos históricos y audios se conservan; no se amplía el entrenador físico.
+- QA anterior de 832 preguntas superada. Nuevas comprobaciones de accesibilidad y regresión pendientes. No se modifica la numeración ni el banco de preguntas en este incremento.
+
+### 6.4 — incremento de teoría
+54 nuevas preguntas razonadas y referenciadas a los textos del corpus AEBOE fechado 07/12/2026: 26 de LO 4/2015 y 28 de Código Penal. Total 886 preguntas y 91 módulos; nuevos IDs 832–885, sin alterar los anteriores. Se comprobaron enunciados exactos y opciones distintas; pruebas automatizadas y auditoría jurídica independiente pendientes.
