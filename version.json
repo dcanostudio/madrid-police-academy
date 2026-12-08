@@ -1,9 +1,9 @@
 {
-  "version": "6.8.1",
-  "build": 108,
+  "version": "6.8.2",
+  "build": 109,
   "changes": [
-    "17 referencias iniciales revisadas frente a BOE y DGT: cinco normativas, once rangos constitucionales y conducta PAS",
+    "Revisión documental de las 28 referencias restantes señaladas en el primer informe; las referencias de índices y anexos se mantienen como tales",
     "Se conservan 3000 preguntas, 196 unidades, respuestas, identificadores, diseño e historial",
-    "Primera revisión documental; pendiente revisión individual del resto del banco y validación de producción"
+    "45 referencias iniciales documentadas; continúa pendiente la auditoría individual jurídica y pedagógica del banco completo"
   ]
 }

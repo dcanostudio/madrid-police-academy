@@ -2,7 +2,7 @@ name: Browser and accessibility QA
 on:
   workflow_dispatch:
   push:
-    branches: [main, opositor-pro-v6-english-only, opositor-pro-sereno, opositor-pro-v62-municipal-theory, opositor-pro-v63-theory, opositor-pro-v64-simple, opositor-pro-v641-visual, opositor-pro-v65-theory, opositor-pro-v66-theory, opositor-pro-v661-theory, opositor-pro-v662-theory, opositor-pro-v6621-spotify, opositor-pro-v663-theory, opositor-pro-v664-theory, opositor-pro-v665-theory, opositor-pro-v666-theory, opositor-pro-v667-theory, opositor-pro-v668-theory, opositor-pro-v669-theory, opositor-pro-v670-theory, opositor-pro-v671-quality, opositor-pro-v680-topic-audit, opositor-pro-v681-reference-review]
+    branches: [main, opositor-pro-v6-english-only, opositor-pro-sereno, opositor-pro-v62-municipal-theory, opositor-pro-v63-theory, opositor-pro-v64-simple, opositor-pro-v641-visual, opositor-pro-v65-theory, opositor-pro-v66-theory, opositor-pro-v661-theory, opositor-pro-v662-theory, opositor-pro-v6621-spotify, opositor-pro-v663-theory, opositor-pro-v664-theory, opositor-pro-v665-theory, opositor-pro-v666-theory, opositor-pro-v667-theory, opositor-pro-v668-theory, opositor-pro-v669-theory, opositor-pro-v670-theory, opositor-pro-v671-quality, opositor-pro-v680-topic-audit, opositor-pro-v681-reference-review, opositor-pro-v682-reference-review]
     paths:
       - app.js
       - theory-v661.js
