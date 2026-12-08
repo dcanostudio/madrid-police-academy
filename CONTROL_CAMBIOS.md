@@ -392,3 +392,6 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## 6.9.5 — Reintento de guardado (build 116)
 - Si una escritura falla y la sesión conserva cambios en memoria, el aviso ofrece «Reintentar guardado». El reintento conserva la comprobación de conflictos, de modo que no sobrescribe una copia modificada en otra pestaña.
 - La prueba de cuota verifica que el botón guarda la sesión cuando vuelve a haber espacio.
+
+## 6.9.6 — Contacto de soporte (build 117)
+- Perfil incluye el correo de soporte indicado por el titular para incidencias y erratas.
