@@ -303,3 +303,25 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 - Auditoría estructural de 3000 preguntas: 0 duplicados normalizados, 0 opciones equivalentes, 0 registros inválidos; 2897 de ámbito común, 71 Madrid capital y 32 de referencia. El informe de 6.7.1 marcó 45 referencias para revisión y 235 IDs sin vinculación por tema.
 - Se incorporan los 49 ejercicios iniciales de materia y 169 de identificación de artículos constitucionales a los temas correspondientes, con solapamiento intencionado cuando procede. Los artículos de Economía y Hacienda y Tribunal Constitucional se incluyen como estructura constitucional complementaria. Los 17 ejercicios de formato y pruebas de acceso (49–65) no se contabilizan como temario. No cambia la clasificación municipal ni los simulacros, respuestas, IDs o historial.
 - Pruebas automáticas de mapeo, conservación de 3000 preguntas y 196 unidades, caché y actualización. Pendientes QA del candidato y revisión jurídica/pedagógica individual. La asignación temática es orientativa, no certifica cobertura oficial.
+
+## 6.8.1 — Primera revisión documental de referencias (candidato build 108)
+- Fecha: 08/12/2026. Se revisan 17 IDs previamente señalados por el informe (6, 7, 8, 9, 15, 24 y 38–48). Se mantienen enunciados, opciones, respuesta correcta e ID. El cotejo confirma las respuestas, precisa los preceptos y añade fuente técnica para PAS. El índice constitucional se conserva como referencia estructural; no se atribuye al temario oficial una cobertura completa.
+- Fuentes consultadas:
+  - ID 6: CP arts. 10 y 12: una infracción administrativa de tráfico no constituye por sí sola un delito; deben concurrir los requisitos del tipo penal y, si procede, la imprudencia expresamente castigada. [Fuente](https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a10).
+  - ID 7: Ley 1/2018 art. 1: establece el marco autonómico de coordinación de los cuerpos de policía local de la Comunidad de Madrid. [Fuente](https://www.boe.es/buscar/act.php?id=BOE-A-2018-7516#a1).
+  - ID 8: LO 3/2007 art. 1: su objeto es hacer efectiva la igualdad de trato y oportunidades de mujeres y hombres y combatir la discriminación por sexo. [Fuente](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a1).
+  - ID 9: Ley 31/1995 art. 2: establece los principios generales de prevención de riesgos laborales y protección de la seguridad y salud de los trabajadores. [Fuente](https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a2).
+  - ID 15: Estatuto de Autonomía de Madrid, LO 3/1983 art. 9: la Asamblea ejerce la potestad legislativa de la Comunidad y controla la acción del Gobierno. [Fuente](https://www.boe.es/buscar/act.php?id=BOE-A-1983-6317#a9).
+  - ID 24: DGT, «Qué hacer ante un accidente de tráfico»: proteger el lugar y la propia seguridad, avisar al 112 y socorrer según los conocimientos y las condiciones de seguridad. [Fuente](https://www.dgt.es/muevete-con-seguridad/que-hacer-ante-un-accidente-de-trafico).
+  - ID 38: Índice CE: título Preliminar, Principios constitucionales; arts. 1–9. [Fuente](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&tn=2).
+  - ID 39: Índice CE: título I, Derechos y deberes fundamentales; arts. 10–55. [Fuente](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&tn=2).
+  - ID 40: Índice CE: título II, La Corona; arts. 56–65. [Fuente](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&tn=2).
+  - ID 41: Índice CE: título III, Las Cortes Generales; arts. 66–96. [Fuente](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&tn=2).
+  - ID 42: Índice CE: título IV, Del Gobierno y de la Administración; arts. 97–107. [Fuente](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&tn=2).
+  - ID 43: Índice CE: título V, De las relaciones entre el Gobierno y las Cortes Generales; arts. 108–116. [Fuente](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&tn=2).
+  - ID 44: Índice CE: título VI, Del Poder Judicial; arts. 117–127. [Fuente](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&tn=2).
+  - ID 45: Índice CE: título VII, Economía y Hacienda; arts. 128–136. [Fuente](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&tn=2).
+  - ID 46: Índice CE: título VIII, De la Organización Territorial del Estado; arts. 137–158. [Fuente](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&tn=2).
+  - ID 47: Índice CE: título IX, Del Tribunal Constitucional; arts. 159–165. [Fuente](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&tn=2).
+  - ID 48: Índice CE: título X, De la reforma constitucional; arts. 166–169. [Fuente](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&tn=2).
+- PAS no exige un artículo jurídico: seguirá apareciendo en el filtro automático de ausencia de artículo, pero queda documentada su revisión. El filtro no equivale a un listado de errores. De las 45 referencias iniciales, se han revisado 17; quedan 28 por revisar. No equivale a una auditoría jurídica independiente ni a la validación del resto del banco. Pendientes pruebas del candidato y publicación.
