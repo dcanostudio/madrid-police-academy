@@ -1,10 +1,10 @@
 {
-  "version": "6.6.1",
-  "build": 95,
+  "version": "6.6.2",
+  "build": 96,
   "changes": [
-    "760 nuevas preguntas razonadas desde 6.6; 2013 preguntas y 141 unidades",
-    "Tráfico, Código Penal, procedimiento administrativo, régimen local, seguridad ciudadana, violencia de género y enjuiciamiento criminal",
-    "Conserva datos, interfaz, audios y Spotify; banco adicional disponible sin conexión",
+    "2053 preguntas razonadas y 143 unidades; 40 preguntas adicionales desde 6.6.1",
+    "Spotify personalizable: añadir, editar, ordenar, eliminar y restaurar listas; configuración incluida en copias de seguridad",
+    "Conserva interfaz, barra inferior, audios y progreso; banco adicional cacheado",
     "Auditoría jurídica independiente y bancos municipales pendientes"
   ]
 }
