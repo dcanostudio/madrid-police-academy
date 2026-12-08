@@ -1,0 +1,63 @@
+name: Import verified Professor Sereno audio
+on:
+  workflow_dispatch:
+  push:
+    branches: [opositor-pro-sereno]
+    paths: ['.github/workflows/import-sereno.yml']
+permissions:
+  actions: read
+  contents: write
+concurrency:
+  group: import-sereno
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: opositor-pro-sereno
+      - name: Download exact verified artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh run download 47951482637 --repo dcanostudio/madrid-police-academy --name opositor-pro-40-mp3-profesor-sereno --dir "$RUNNER_TEMP/sereno-verified"
+      - name: Independently verify manifest, file hashes and full audio decoding
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
+          python3 - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          p=Path(os.environ['RUNNER_TEMP'])/'sereno-verified'
+          rows=json.loads((p/'index.json').read_text(encoding='utf-8'))
+          expected={f'tema-{i:02}.mp3' for i in range(1,41)}
+          assert [r['topic'] for r in rows]==list(range(1,41))
+          assert {r['file'] for r in rows}==expected
+          assert {f.name for f in p.iterdir()}==expected|{'index.json'}
+          for row in rows:
+              f=p/row['file']
+              assert f.is_file() and not f.is_symlink()
+              assert row['profile']=='A-profesor-sereno'
+              assert row['engine']=='Chatterbox'
+              assert f.stat().st_size==row['bytes'] and f.stat().st_size>10000
+              assert hashlib.sha256(f.read_bytes()).hexdigest()==row['sha256']
+              assert 25<row['seconds']<600
+              subprocess.run(['ffmpeg','-v','error','-xerror','-i',str(f),'-f','null','-'],check=True)
+              seconds=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=nw=1:nk=1',str(f)],text=True))
+              assert abs(seconds-row['seconds'])<0.1
+          print('Verified',len(rows),'MP3 files;',sum(r['seconds'] for r in rows),'seconds.')
+          PY
+      - name: Stage new audio under a separate versioned path
+        run: |
+          set -euo pipefail
+          mkdir -p audio/sereno-v1
+          cp "$RUNNER_TEMP/sereno-verified/"*.mp3 "$RUNNER_TEMP/sereno-verified/index.json" audio/sereno-v1/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- audio/sereno-v1
+          if git diff --cached --quiet; then echo 'Audio already staged'; exit 0; fi
+          git commit -m "Import forty independently verified Professor Sereno audio tracks"
+          git push origin HEAD:refs/heads/opositor-pro-sereno
