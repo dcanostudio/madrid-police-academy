@@ -1,9 +1,10 @@
 {
-  "version": "6.9.2",
-  "build": 113,
+  "version": "6.9.3",
+  "build": 114,
   "changes": [
-    "Nueve casos guiados adicionales: zonas verdes, movilidad sostenible y venta ambulante",
-    "Referencias municipales verificadas; movilidad incluye actualización de 2026 y afectaciones judiciales",
-    "Regresión de casos guiados y comprobación offline ampliadas; banco de 3.000 preguntas e historial intactos"
+    "Actualización coherente: caché completa y validada antes de activar",
+    "Conservación de versión anterior si una actualización falla; verificación de controlador antes de recargar",
+    "Avisos de actualización coherentes ante desconexión, respuesta antigua o comprobaciones simultáneas",
+    "Pruebas de instalación interrumpida y regresión offline; sin cambios en contenidos ni historial"
   ]
 }
