@@ -2,8 +2,8 @@
   "version": "6.3",
   "build": 89,
   "changes": [
-    "24 nuevas preguntas sobre accidentes y señalización; 776 totales",
-    "Nuevas unidades comunes con referencia al Reglamento General de Circulación",
+    "44 nuevas preguntas desde 6.2.1: accidentes, señalización y régimen local; 796 totales",
+    "10 referencias de convocatorias municipales de acceso libre en BOE",
     "Selector municipal y Profesor Sereno conservados",
     "Bancos municipales pendientes; revisión jurídica independiente y QA pendientes"
   ]

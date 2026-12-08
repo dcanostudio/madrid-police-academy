@@ -240,3 +240,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 
 ## 6.3 (desarrollo) — Accidentes y señalización
 - 24 nuevas preguntas de los arts. 129–140 del Reglamento General de Circulación, contrastadas con el corpus AEBOE incorporado; 776 preguntas y 86 unidades. IDs nuevos 752–775; sin renumerar. Se integran antes de construir el índice de ámbito común/municipal. Comprobación estática de enunciados y opciones; QA y revisión jurídica independiente pendientes.
+
+### 6.3 — Segundo incremento: régimen local y documentación de convocatorias
+- 20 preguntas de Ley 7/1985, arts. 15–26, contrastadas con el corpus AEBOE incorporado; 796 en total y 87 unidades. IDs 776–795, sin renumeración. Aserciones de integridad, clasificación común y duplicados exactos añadidas.
+- 10 anuncios de turno libre verificados en BOE (Alcalá, Getafe, Leganés, Móstoles, Alcorcón, Fuenlabrada, Alcobendas, Las Rozas, Pozuelo y Torrejón). Son referencias históricas, no afirmación de últimas convocatorias o plazo abierto. Las bases completas, ordenanzas y preguntas municipales aún pendientes. No se alteran las rutas de actualización ni los audios. Pendiente QA y revisión jurídica independiente.
