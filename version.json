@@ -1,10 +1,11 @@
 {
-  "version": "6.3",
-  "build": 89,
+  "version": "6.4",
+  "build": 90,
   "changes": [
-    "80 nuevas preguntas desde 6.2.1: accidentes, señalización, régimen local y procedimiento administrativo; 832 totales",
-    "10 referencias de convocatorias municipales de acceso libre en BOE y 7 enlaces a normativa/documentación de Alcalá, Getafe y Leganés",
-    "Selector municipal y Profesor Sereno conservados",
-    "Bancos municipales pendientes; revisión jurídica independiente y QA pendientes"
+    "Barra inferior y Spotify sin cambios. Inicio compacto y recomendación diaria visible",
+    "Estudio con acceso directo a los 40 temas; biblioteca y fichas secundarias agrupadas",
+    "Test con sesiones de 20 preguntas; Perfil con progreso, municipios y actualizaciones visibles",
+    "832 preguntas conservadas; normativa municipal y Profesor Sereno conservados",
+    "Auditoría jurídica y validación de la interfaz pendientes"
   ]
 }

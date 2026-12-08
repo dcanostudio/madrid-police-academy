@@ -299,4 +299,23 @@ body[data-page="Estudio"] .reading-paper button{font-size:16px;min-height:44px}
 @media(max-width:350px){.achievement-card{padding:10px 7px}.achievement-card h3{font-size:14px}}
 
 #academy-player .academy-player-actions #academy-play{min-width:122px;width:auto;min-height:44px;background:#f0cc85;color:#14243a;font-weight:700}#academy-player .academy-player-actions button:disabled{background:#263e55;color:#d4deeb;opacity:1;cursor:default}#academy-player [hidden]{display:none!important}
-</style><header><img class="emblem" src="emblem.svg" alt="Emblema de Policía Municipal de Madrid, referencia de estudio"><small>DCANOSTUDIO · CAMPUS</small><h1>Opositor Pro</h1><span class="brand-subtitle">Policía Local · Comunidad de Madrid</span><small>Academia independiente · Edición 6.3 · No oficial</small></header><main id="m"></main><nav id="nav" aria-label="Navegación principal"></nav><script src="app.js?v=89"></script></html>
+
+/* Compact campus menus — fixed navigation intentionally unchanged. */
+.campus-fold{box-sizing:border-box;min-width:0;width:100%;margin:12px 0;border:1px solid #58728b;border-radius:14px;padding:0 14px;background:#142e49;color:#e7edf4}
+.campus-fold>summary{min-height:44px;padding:13px 0;color:#e7edf4;font-weight:650;font-size:15px;line-height:1.35;overflow-wrap:anywhere}
+.campus-fold-content{padding:0 0 10px;min-width:0}
+.campus-fold-content article{margin:8px 0;max-width:100%}
+.campus-fold-content button{max-width:100%}
+.campus-quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.campus-quick button{margin:0;min-height:48px;text-align:center;padding:10px;font-size:14px}
+.campus-hero-compact{min-height:0!important;padding:14px!important}
+.campus-hero-compact .hero-photo{display:none!important}
+.campus-hero-compact .hero-copy{position:relative!important;min-height:0!important;padding:0!important}
+.campus-hero-compact .hero-copy h3{font-size:clamp(20px,5vw,25px)!important;line-height:1.25}
+.campus-hero-compact .hero-copy small:last-child{display:none}
+body[data-page="Estudio"] main>.campus-fold{grid-column:1/-1}
+body[data-page="Estudio"] .campus-study-entry>.campus-fold{width:100%;margin:12px 0 0}
+body[data-page="Estudio"] #campus-study-fiches .campus-fold-content{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:8px}
+body[data-page="Estudio"] .campus-study-entry button{margin:5px 0;font-size:15px;min-height:44px}
+.campus-fold summary:focus-visible{outline:2px solid #f0cc85;outline-offset:3px}
+</style><header><img class="emblem" src="emblem.svg" alt="Emblema de Policía Municipal de Madrid, referencia de estudio"><small>DCANOSTUDIO · CAMPUS</small><h1>Opositor Pro</h1><span class="brand-subtitle">Policía Local · Comunidad de Madrid</span><small>Academia independiente · Edición 6.4 · No oficial</small></header><main id="m"></main><nav id="nav" aria-label="Navegación principal"></nav><script src="app.js?v=90"></script></html>

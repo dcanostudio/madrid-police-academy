@@ -248,3 +248,8 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ### 6.3 — Tercer incremento: procedimiento administrativo y fuentes locales
 - 36 preguntas originales de Ley 39/2015, arts. 4–95, contrastadas con el corpus AEBOE incorporado; 832 preguntas en total, 88 unidades. IDs 796–831, sin renumerar. Se añaden pruebas de clasificación común, integridad y duplicados exactos.
 - 7 enlaces de fuentes municipales para Alcalá (normativa, medio ambiente y empleo público), Getafe (sede y transparencia) y Leganés (reglamentos y ordenanzas referenciados por su ayuntamiento). El anuncio BOE-A-2026-14459 remite al BOCM 150 de 26/06/2026; no se ha incorporado ni cotejado el anexo íntegro. No se declaran completos los bancos municipales. Pendientes QA y revisión jurídica independiente.
+
+## 6.4 — Menús simplificados (desarrollo)
+- Se mantiene el código de la barra inferior de seis accesos y sus estilos. Inicio prioriza lección recomendada, repaso, práctica por tema, simulacro y audio; galería, tarjetas redundantes y recursos secundarios quedan plegados.
+- Estudio incorpora acceso directo al manual; fuentes, unidades y fichas quedan agrupadas. Test muestra las prácticas y simulacros, con sesiones generales de 20 preguntas y herramientas históricas plegadas. Perfil prioriza estadísticas, municipios y Buscar actualizaciones; planificación, trámites, logros, copias y registros anteriores se agrupan. Las funciones existentes, datos históricos y audios se conservan; no se amplía el entrenador físico.
+- QA anterior de 832 preguntas superada. Nuevas comprobaciones de accesibilidad y regresión pendientes. No se modifica la numeración ni el banco de preguntas en este incremento.
