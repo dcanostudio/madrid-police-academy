@@ -40,3 +40,8 @@ Si aparece una incidencia crítica, registrar síntoma, versión, impacto y dato
 - Responsable legal, soporte, privacidad y piloto aceptados.
 - Registrar versión, SHA, evidencias CI y resultado del despliegue.
 La distribución actual no requiere firma APK/AAB. Las tiendas nativas no forman parte de esta publicación y requieren preparación adicional.
+
+## Regresión de actualización entre versiones
+El flujo Browser and accessibility QA carga la 6.9.4 y la versión de la rama en el mismo origen de prueba. Interrumpe la descarga de un activo, comprueba que sigue disponible la versión anterior y vuelve a intentar la actualización. Verifica la conservación de notas, playlists y el simulacro guardado, incluida la recarga sin conexión.
+
+Para reproducir la prueba en local, apunta `PREVIOUS_RELEASE` a un checkout de `6d68536f110fc2334bf411fbbf5b246267b2811b` y ejecuta `node tests/browser-upgrade.cjs` desde el checkout actual con Playwright disponible. La prueba deja pendientes las comprobaciones P04 y P05 en dispositivos físicos.
