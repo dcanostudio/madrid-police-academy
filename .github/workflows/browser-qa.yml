@@ -2,7 +2,7 @@ name: Browser and accessibility QA
 on:
   workflow_dispatch:
   push:
-    branches: [main, opositor-pro-v6-english-only]
+    branches: [main, opositor-pro-v6-english-only, opositor-pro-sereno]
     paths:
       - app.js
       - index.html
