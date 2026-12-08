@@ -1,9 +1,9 @@
 {
-  "version": "6.8.3",
-  "build": 110,
+  "version": "6.9.0",
+  "build": 111,
   "changes": [
-    "Nueve casos guiados adicionales en los temas 13, 15 y 17 de Madrid capital, con solución razonada y fuente oficial",
-    "Se conservan 3000 preguntas teóricas, 196 unidades, diseño, datos y simulacros",
-    "Los casos son material didáctico complementario, no preguntas de examen ni auditoría jurídica completa"
+    "Simulacros psicotécnicos con 85 ejercicios sin repeticiones idénticas: 16 ordinarios y una reserva por cada una de las cinco aptitudes",
+    "Selección equilibrada de las 40 modalidades, con deducciones lógicas variables y generación acotada; los borradores anteriores siguen siendo compatibles",
+    "Conserva 3000 preguntas teóricas, 196 unidades, diseño e historial; simulacros originales no homologados"
   ]
 }
