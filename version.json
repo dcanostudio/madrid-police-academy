@@ -1,11 +1,11 @@
 {
-  "version": "6.4.1",
-  "build": 91,
+  "version": "6.4.2",
+  "build": 92,
   "changes": [
-    "Restaurada la fotografía de portada en formato compacto",
-    "Accesos Test por tema y Simulacro ilustrados con fotografías originales de la academia",
-    "La galería completa sigue accesible en Más recursos y vida policial",
-    "Barra inferior, Spotify, progreso, audios y 886 preguntas sin cambios",
+    "Nuevo Inicio: portada integrada, tarjetas de Test por tema y Simulacro, progreso real de los 40 temas y siguiente paso",
+    "Barra inferior original de seis accesos y Spotify conservados",
+    "886 preguntas y datos del alumno sin cambios",
+    "Fotografías originales del repositorio como respaldo; archivos aprobados pendientes de incorporación y derechos de publicación por comprobar",
     "Auditoría jurídica integral y bancos municipales pendientes"
   ]
 }

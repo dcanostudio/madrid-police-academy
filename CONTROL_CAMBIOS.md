@@ -260,3 +260,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## 6.4.1 — Recuperación visual selectiva
 - Recupera la imagen de portada policial y añade fotos de estudio y examen a los dos accesos rápidos existentes. Reutiliza los archivos WebP y sus créditos originales; no se añaden nuevas pantallas ni descargas de imágenes.
 - Mantiene la galería completa plegada, la barra inferior de seis accesos, los menús simplificados, 886 preguntas, IDs históricos, progreso y audios. Pruebas añadidas para visibilidad de las tres imágenes, dimensiones 320/390/768 px, ausencia de desbordamiento, navegación y acceso al test temático.
+
+## 6.4.2 — Inicio según composición aprobada
+- Portada integrada con marca Opositor Pro, tarjetas ilustradas, progreso calculado a partir de didacticRead (40 temas), siguiente paso y audio. Sin valores de demostración ni nuevos botones en la barra inferior.
+- Se conservan fotografías originales como respaldo. Las tres fotografías seleccionadas por el usuario requieren incorporación de archivos y confirmación de sus derechos de publicación; no se atribuyen licencias no verificadas. No se altera el banco teórico de 886 preguntas. QA pendiente.
