@@ -64,5 +64,6 @@ const url = process.env.TEST_URL || 'http://127.0.0.1:8765/';
     assert.equal(report.literalAnswers.reduce((a,b)=>a+b,0),759);
     assert.equal(Object.values(report.scopes).reduce((a,b)=>a+b,0),report.total);
     assert.ok(report.byTopic.every(x=>x.count>0),'Empty topic');
+    assert.deepEqual(report.notMappedToTopic,Array.from({length:17},(_,i)=>49+i),'Only recruitment-format IDs are intentionally not mapped');
   } finally {await browser.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});
