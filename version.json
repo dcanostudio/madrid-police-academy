@@ -1,7 +1,7 @@
 {
-  "version": "6.9.7",
-  "build": 118,
+  "version": "6.9.8",
+  "build": 119,
   "changes": [
-    "Información sobre privacidad y control del progreso en Perfil"
+    "Referencia y explicación del aforo máximo de los locales en Madrid"
   ]
 }
