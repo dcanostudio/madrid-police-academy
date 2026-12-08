@@ -269,3 +269,6 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 
 ## 6.5 — Coordinación de policías locales
 - 70 preguntas razonadas sobre Ley 1/2018 (arts. 3–55), contrastadas con el texto AEBOE incorporado fechado 07/12/2026. 956 preguntas totales, 94 módulos. Nuevos IDs 886–955. Se conserva clasificación común, historial y apariencia. Se comprueba ausencia de duplicados exactos y opciones únicas; QA y revisión jurídica independiente pendientes.
+
+### 6.5 — Segundo incremento: régimen disciplinario
+- 50 preguntas razonadas de LO 4/2010 arts. 3–16 y 50 contrastadas con el texto AEBOE incorporado. 1006 preguntas totales, 95 unidades, IDs 956–1005. La unidad explica el alcance de la remisión de Ley 1/2018 arts. 53–55, sin atribuir a los municipios las competencias estatales de la LO 4/2010. Comprobados enunciados exactos y opciones únicas. QA y revisión jurídica independiente pendientes. Sin cambios en interfaz.
