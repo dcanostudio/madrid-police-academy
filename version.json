@@ -1,8 +1,8 @@
 {
-  "version": "6.6.5",
-  "build": 100,
+  "version": "6.6.6",
+  "build": 101,
   "changes": [
-    "2153 preguntas y 148 unidades; 20 nuevas sobre registros, archivos y documentación (Ley 39/2015, arts. 16–20 y 27–28)",
+    "2173 preguntas y 149 unidades; 20 nuevas sobre instrucción, prueba, informes y participación (Ley 39/2015, arts. 75–83)",
     "Mantiene el diseño, Spotify y todos los identificadores previos",
     "Auditoría jurídica independiente y bancos municipales pendientes"
   ]
