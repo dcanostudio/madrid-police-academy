@@ -1,10 +1,10 @@
 {
-  "version": "6.5",
-  "build": 93,
+  "version": "6.6",
+  "build": 94,
   "changes": [
-    "287 nuevas preguntas desde 6.4.2; 1173 totales y 99 unidades",
-    "Ley 1/2018, LO 4/2010, Estatuto, LO 2/1986, Ley 31/1995 y LO 3/2007",
-    "Inicio visual de la 6.4.2 y datos conservados",
-    "Bancos municipales y auditoría jurídica independiente pendientes"
+    "80 nuevas preguntas razonadas sobre tráfico desde 6.5; 1253 totales y 103 unidades",
+    "Denuncias, maniobras, adelantamientos, estacionamiento, velocidad y separación",
+    "Interfaz, barra inferior, Spotify, audios y datos conservados",
+    "Auditoría jurídica independiente y bancos municipales pendientes"
   ]
 }
