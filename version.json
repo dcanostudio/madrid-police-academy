@@ -1,10 +1,10 @@
 {
-  "version": "6.2",
-  "build": 87,
+  "version": "6.2.1",
+  "build": 88,
   "changes": [
-    "36 nuevas preguntas originales de legislación común: extranjería, violencia de género y derechos LGTBI",
-    "752 preguntas en total; referencias y explicaciones por pregunta",
-    "Aviso explícito de que los 40 temas actuales son el programa de referencia de Madrid capital; preparación multimunicipal pendiente",
-    "Identificadores y progreso anterior conservados; revisión jurídica independiente y pruebas físicas pendientes"
+    "Selección de 11 municipios y opción Otros municipios; configuración local y en copia de seguridad",
+    "Separación provisional de preguntas comunes, Madrid capital y referencia pendiente; prácticas y nuevos simulacros generales con preguntas comunes",
+    "752 preguntas conservadas; 36 nuevas desde 6.1",
+    "Bancos locales de otros municipios pendientes, sin afirmar cobertura completa"
   ]
 }
