@@ -22,7 +22,7 @@ const reports = [];
         const result = await page.evaluate(async () => window.axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}}));
         reports.push({browser:name,view,violations:result.violations.map(v=>({id:v.id,impact:v.impact,description:v.description,nodes:v.nodes.map(n=>n.target)}))});
       };
-      for(const i of [12,14,16]){
+      for(const i of [12,13,14,15,16,17]){
         await page.evaluate(i=>didacticLesson(i),i);
         const block=page.getByRole('region',{name:'Casos guiados adicionales'});
         assert.equal(await block.locator('details').count(),3);
@@ -38,7 +38,7 @@ const reports = [];
       await page.getByText('Tu jornada de estudio',{exact:true}).waitFor();
       assert.equal(await page.locator('.premium-hero').count(),1);
       assert.equal(await page.locator('.campus-dashboard-hero').count(),1);
-      assert.equal(await page.locator('link[href="media/campus-approved.css?v=112"]').count(),1);
+      assert.equal(await page.locator('link[href="media/campus-approved.css?v=113"]').count(),1);
       assert.equal(await page.locator('.campus-progress-card progress').getAttribute('max'),'40');
       assert.equal(await page.locator('.campus-progress-card progress').getAttribute('value'),'0');
       assert.ok(await page.evaluate(()=>{let a=document.querySelector('.campus-quick'),b=document.querySelector('.campus-progress-card'),c=document.querySelector('.campus-next-step');return !!(a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(b.compareDocumentPosition(c)&Node.DOCUMENT_POSITION_FOLLOWING)}));
@@ -409,7 +409,8 @@ const reports = [];
       await page.getByRole('button',{name:'← Volver a la búsqueda',exact:true}).click();
       await sq.fill('movilidad sostenible');
       await page.getByRole('button',{name:/Tema 16 · Movilidad sostenible/}).click();
-      assert.equal(await page.locator('main .didactic-concept').count(),3);
+      assert.equal(await page.locator('main .didactic-concept').count(),6);
+      assert.equal(await page.getByRole('region',{name:'Casos guiados adicionales'}).locator('.didactic-concept').count(),3);
       await page.getByRole('button',{name:'← Volver a la búsqueda',exact:true}).click();
       await sq.fill('zzzzxyznoresult');
       await page.getByText('No se encontraron coincidencias.',{exact:false}).waitFor();
@@ -491,7 +492,8 @@ const reports = [];
       await page.getByRole('button',{name:'Volver al manual',exact:true}).click();
       for(const i of [0,7,15,19,31,39]){
         await page.locator('main button.option').nth(i).click();
-        assert.equal(await page.locator('main .didactic-concept').count(),3);
+        assert.equal(await page.locator('main .didactic-concept').count(),i===15?6:3);
+        assert.equal(await page.getByRole('region',{name:'Casos guiados adicionales'}).locator('.didactic-concept').count(),i===15?3:0);
         assert.equal(await page.locator('main .didactic-card').count(),4);
         assert.equal(await page.locator('main .recall-mic').count(),5);
         const typed=page.locator('main .recall-card textarea').first();
@@ -683,6 +685,15 @@ const reports = [];
         await context.setOffline(true);
         await page.reload();
         await page.getByText('Tu jornada de estudio',{exact:true}).waitFor();
+        for(const i of [13,15,17]){
+          await page.evaluate(i=>didacticLesson(i),i);
+          const cases=page.getByRole('region',{name:'Casos guiados adicionales'});
+          assert.equal(await cases.locator('details').count(),3);
+          await cases.getByText('Ver solución guiada 1',{exact:true}).click();
+          assert.ok((await cases.locator('details[open] p').first().innerText()).length>40);
+          assert.equal(await cases.locator('details[open] a').count(),1);
+          await audit('Caso municipal offline '+(i+1));
+        }
         const offline=await page.evaluate(async()=>await(await fetch('./constitution.json')).json());
         assert.equal(Object.keys(offline.articles).length,169);
         await page.evaluate(()=>{go('Test');const id=questions.findIndex(a=>a[3]==='CP art. 12.');focusRun={ids:[id],at:0,correct:0,locked:false};focusShow();focusAnswer(questions[id][2])});
