@@ -1,10 +1,10 @@
 {
-  "version": "6.1",
-  "build": 86,
+  "version": "6.2",
+  "build": 87,
   "changes": [
-    "Profesor Sereno: 40 nuevas narraciones de síntesis en español de España",
-    "75 minutos de audio; MP3 verificados mediante SHA-256 y decodificación completa",
-    "Nueva ruta de audio y caché independiente: vuelve a descargar los temas que quieras escuchar sin conexión",
-    "Se conserva el progreso de estudio y los contenidos de la versión 6.0; auditoría jurídica exhaustiva y prueba en iPhone físico pendientes"
+    "36 nuevas preguntas originales de legislación común: extranjería, violencia de género y derechos LGTBI",
+    "752 preguntas en total; referencias y explicaciones por pregunta",
+    "Aviso explícito de que los 40 temas actuales son el programa de referencia de Madrid capital; preparación multimunicipal pendiente",
+    "Identificadores y progreso anterior conservados; revisión jurídica independiente y pruebas físicas pendientes"
   ]
 }
