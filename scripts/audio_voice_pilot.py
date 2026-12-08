@@ -1,5 +1,6 @@
 """Experimental ES-ES narration comparison. Does not touch production audio."""
 import hashlib
+import inspect
 import json
 import os
 from pathlib import Path
@@ -18,6 +19,8 @@ OUT.mkdir(parents=True, exist_ok=True)
 SPACE = Path(os.environ["CHATTERBOX_SOURCE"]).resolve()
 sys.path.insert(0, str(SPACE / "chatterbox" / "src"))
 from chatterbox.tts import ChatterboxTTS
+from huggingface_hub import HfApi, snapshot_download
+MODEL_ID = 'ResembleAI/Chatterbox-Multilingual-es-es'
 
 TEXT = (
     "Hoy vamos a estudiar una idea esencial de la Constitución Española. "
@@ -43,7 +46,12 @@ def encode(wav, target):
 def main():
     device = "cuda" if torch.cuda.is_available() else "cpu"
     torch.set_num_threads(min(4, os.cpu_count() or 1))
-    model = ChatterboxTTS.from_pretrained(device)
+    revision = HfApi().model_info(MODEL_ID).sha
+    if not revision: raise RuntimeError('Model revision unavailable')
+    weights = snapshot_download(repo_id=MODEL_ID, revision=revision)
+    model = ChatterboxTTS.from_local(weights, device)
+    signature = inspect.signature(model.generate)
+    print('ES-ES model revision:', revision, 'generate signature:', signature, flush=True)
     rows = []
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -60,8 +68,9 @@ def main():
         ]:
             random.seed(417); np.random.seed(417); torch.manual_seed(417)
             if device == "cuda": torch.cuda.manual_seed_all(417)
-            kwargs = dict(language_id="es", exaggeration=expressiveness,
+            kwargs = dict(exaggeration=expressiveness,
                           cfg_weight=guidance, temperature=0.65)
+            if "language_id" in signature.parameters: kwargs["language_id"] = "es"
             if reference is not None: kwargs["audio_prompt_path"] = str(reference)
             with torch.inference_mode():
                 wav = model.generate(TEXT, **kwargs)
@@ -77,7 +86,7 @@ def main():
                         "--sentence-silence", "0.35"], input=TEXT, text=True, check=True)
         rows.append(dict(**encode(baseline, OUT / "C-piper-actual.mp3"), profile="Piper actual"))
     (OUT / "index.json").write_text(json.dumps(dict(
-        text=TEXT, model="ResembleAI/Chatterbox-Multilingual-es-es",
+        text=TEXT, model=MODEL_ID, model_revision=revision,
         source_revision="f7991c03de6130583b1f103477d139de96329994",
         conditioning="synthetic Piper reference" if reference else "bundled model voice",
         device=device, files=rows, approval="pending listening review"),
