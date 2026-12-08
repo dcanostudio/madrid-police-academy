@@ -365,7 +365,7 @@ const reports = [];
       }
       await audit('Psicotécnico visual');
       const backupChecks=await page.evaluate(()=>{
-        let valid=true;for(let mode=0;mode<25;mode++){for(let j=0;j<20;j++){const x=psychExtended(mode);if(x.display&&safePsychMarkup(x.display)===null)valid=false;if(x.visualChoices?.some(v=>safePsychMarkup(v)===null))valid=false;}}
+        let valid=psychModes.length===40&&new Set(psychDimensions.flatMap(d=>d.ids)).size===40&&psychDimensions.flatMap(d=>d.ids).length===40;for(let mode=0;mode<40;mode++){for(let j=0;j<30;j++){const x=psychExtended(mode);if(x.type!==mode||x.choices.length!==4||new Set(x.choices).size!==4||!x.choices.includes(x.sol)||!x.why)valid=false;if(x.display&&safePsychMarkup(x.display)===null)valid=false;if(x.visualChoices?.some(v=>safePsychMarkup(v)===null))valid=false;}}
         const malformed=JSON.parse(JSON.stringify(s));malformed.questionHistory={bad:{attempts:1,correct:2}};
         let prototypeRejected=false;try{safeStateParse('{"__proto__":{"bad":1}}')}catch{prototypeRejected=true}
         return {valid,backup:validateBackup(JSON.parse(JSON.stringify(s))),bad:!validateBackup(malformed),prototypeRejected,script:safePsychMarkup('<svg><script>alert(1)</script></svg>')===null,event:safePsychMarkup('<svg onload="alert(1)"></svg>')===null,foreign:safePsychMarkup('<svg><foreignObject><div>test</div></foreignObject></svg>')===null};
