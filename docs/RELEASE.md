@@ -45,3 +45,10 @@ La distribución actual no requiere firma APK/AAB. Las tiendas nativas no forman
 El flujo Browser and accessibility QA carga la 6.9.4 y la versión de la rama en el mismo origen de prueba. Interrumpe la descarga de un activo, comprueba que sigue disponible la versión anterior y vuelve a intentar la actualización. Verifica la conservación de notas, playlists y el simulacro guardado, incluida la recarga sin conexión.
 
 Para reproducir la prueba en local, apunta `PREVIOUS_RELEASE` a un checkout de `6d68536f110fc2334bf411fbbf5b246267b2811b` y ejecuta `node tests/browser-upgrade.cjs` desde el checkout actual con Playwright disponible. La prueba deja pendientes las comprobaciones P04 y P05 en dispositivos físicos.
+
+## Evidencia de cierre del piloto 6.9.7
+
+- Validación móvil confirmada por el titular. Los resultados detallados por modelo y escenario no se proporcionaron. [Registro del piloto](QA-PILOTO.md)
+- Banco de 3.000 preguntas con auditoría estructural. Se comprobó que las 169 preguntas de localización constitucional señalan el artículo correcto dentro del corpus incorporado y que sus tres opciones remiten a artículos existentes. El cotejo de las reformas incluyó los arts. 13.2, 49, 69.3 y 135. La nota del art. 69 distingue la entrada en vigor de la reforma y la eficacia electoral diferida. [Constitución consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) · [Reforma del art. 69.3](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881)
+- También consta el cotejo documental de las 17 preguntas sobre formato de acceso. La aceptación jurídica y docente individual del banco completo sigue abierta. [Registro del cotejo](REVISION-FORMATO-2025.md)
+- Perfil contiene el aviso técnico y el contacto confirmado. La política ampliada está preparada para validar los datos operativos del responsable antes de publicarla como definitiva. [Borrador de política](PRIVACIDAD-BORRADOR.md)
