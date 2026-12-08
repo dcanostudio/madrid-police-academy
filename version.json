@@ -1,11 +1,10 @@
 {
-  "version": "6.4.2",
-  "build": 92,
+  "version": "6.5",
+  "build": 93,
   "changes": [
-    "Nuevo Inicio: portada integrada, tarjetas de Test por tema y Simulacro, progreso real de los 40 temas y siguiente paso",
-    "Barra inferior original de seis accesos y Spotify conservados",
-    "886 preguntas y datos del alumno sin cambios",
-    "Fotografías originales del repositorio como respaldo; archivos aprobados pendientes de incorporación y derechos de publicación por comprobar",
-    "Auditoría jurídica integral y bancos municipales pendientes"
+    "287 nuevas preguntas desde 6.4.2; 1173 totales y 99 unidades",
+    "Ley 1/2018, LO 4/2010, Estatuto, LO 2/1986, Ley 31/1995 y LO 3/2007",
+    "Inicio visual de la 6.4.2 y datos conservados",
+    "Bancos municipales y auditoría jurídica independiente pendientes"
   ]
 }

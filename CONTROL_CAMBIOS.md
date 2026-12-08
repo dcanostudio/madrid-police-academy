@@ -266,3 +266,17 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 - Se conservan fotografías originales como respaldo. Las tres fotografías seleccionadas por el usuario requieren incorporación de archivos y confirmación de sus derechos de publicación; no se atribuyen licencias no verificadas. No se altera el banco teórico de 886 preguntas. QA pendiente.
 
 - Se añade media/campus-approved.css como punto de extensión local, cacheado para uso sin conexión. El archivo actual no contiene las imágenes externas seleccionadas; se mantienen las fotografías previamente acreditadas. La portada conserva el encabezado semántico para lectores de pantalla.
+
+## 6.5 — Coordinación de policías locales
+- 70 preguntas razonadas sobre Ley 1/2018 (arts. 3–55), contrastadas con el texto AEBOE incorporado fechado 07/12/2026. 956 preguntas totales, 94 módulos. Nuevos IDs 886–955. Se conserva clasificación común, historial y apariencia. Se comprueba ausencia de duplicados exactos y opciones únicas; QA y revisión jurídica independiente pendientes.
+
+### 6.5 — Segundo incremento: régimen disciplinario
+- 50 preguntas razonadas de LO 4/2010 arts. 3–16 y 50 contrastadas con el texto AEBOE incorporado. 1006 preguntas totales, 95 unidades, IDs 956–1005. La unidad explica el alcance de la remisión de Ley 1/2018 arts. 53–55, sin atribuir a los municipios las competencias estatales de la LO 4/2010. Comprobados enunciados exactos y opciones únicas. QA y revisión jurídica independiente pendientes. Sin cambios en interfaz.
+
+### 6.5 — Tercer incremento: instituciones y fuerzas de seguridad
+- 92 preguntas (46 + 46) sobre Estatuto de Autonomía de Madrid y LO 2/1986, contrastadas con el texto AEBOE incorporado de 07/12/2026. 1098 preguntas y 97 unidades; nuevos IDs 1006–1097. Se excluyen preceptos derogados y el párrafo anulado del art. 8 LO 2/1986. Se diferencian cuerpos autonómicos y policía local. Comprobados enunciados exactos y opciones únicas, pendiente QA y revisión jurídica independiente. Sin cambios de interfaz.
+
+### 6.5 — Cuarto incremento: prevención e igualdad
+- 75 preguntas (41 + 34) sobre Ley 31/1995 y LO 3/2007, contrastadas con el texto AEBOE incorporado de 07/12/2026. 1173 preguntas y 99 unidades; IDs 1098–1172. Distinción entre régimen general y especialidades policiales, obligaciones de la AGE, empresas y administraciones locales. Comprobados enunciados exactos y opciones únicas, pendiente QA y revisión jurídica independiente. Sin cambios de interfaz.
+
+- QA del incremento anterior detectó dos preguntas del Estatuto clasificadas como material local por el texto de distractores que nombraban Madrid capital. Se marca explícitamente como común la unidad del Estatuto (fuente autonómica BOE), manteniendo el veto prioritario de fuentes municipales y el filtro conservador en las unidades no clasificadas explícitamente. Se conservan las comprobaciones de ámbito de todas las preguntas; pendiente nueva QA.
