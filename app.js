@@ -108,13 +108,14 @@ async function validatedAcademyBlob(response){
  return new Blob([blob],{type:'audio/mpeg'});
 }
 async function academyFetch(i){
- const path=academyAudioPath(i);
- let failure;
+ const path=academyAudioPath(i),failures=[];
  for(const url of [path,'https://raw.githubusercontent.com/dcanostudio/madrid-police-academy/main/'+path.slice(2)]){
-  try{return await validatedAcademyBlob(await fetch(url,{cache:'no-store'}))}
-  catch(e){failure=e}
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),10000);
+  try{return await validatedAcademyBlob(await fetch(url,{cache:'no-store',signal:controller.signal}))}
+  catch(e){failures.push(e)}
+  finally{clearTimeout(timer)}
  }
- throw failure||Error('network');
+ throw failures.find(e=>/http-404|invalid-audio/.test(String(e)))||failures.at(-1)||Error('network');
 }
 async function selectAcademyAudio(i){
  if(!Number.isInteger(i)||i<0||i>=40)return;
@@ -141,7 +142,7 @@ async function selectAcademyAudio(i){
  }catch(e){
   if(token!==academyAudioToken)return;
   academyLoading=false;academyControls();document.getElementById('academy-retry').hidden=false;
-  academyStatus(!navigator.onLine?'Sin conexión y sin copia descargada de este tema.':/http-404|invalid-audio/.test(String(e))?'La nueva narración todavía no está publicada o no es un MP3 válido. Pulsa Reintentar cuando esté disponible.':'No se pudo cargar el audio. Comprueba la conexión y pulsa Reintentar.');
+  academyStatus(!navigator.onLine?'Sin conexión y sin copia descargada de este tema.':/http-404|invalid-audio/.test(String(e))?'La nueva narración todavía no está publicada en esta ruta o no es un MP3 válido. No se pudo recuperar una copia alternativa. Pulsa Reintentar.':'No se pudo cargar el audio. Comprueba la conexión y pulsa Reintentar.');
  }
 }
 async function downloadAcademyAudio(){
