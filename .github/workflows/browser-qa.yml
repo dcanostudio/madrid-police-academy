@@ -2,7 +2,7 @@ name: Browser and accessibility QA
 on:
   workflow_dispatch:
   push:
-    branches: [main, opositor-pro-v6-english-only, opositor-pro-sereno, opositor-pro-v62-municipal-theory, opositor-pro-v63-theory, opositor-pro-v64-simple, opositor-pro-v641-visual, opositor-pro-v65-theory, opositor-pro-v66-theory, opositor-pro-v661-theory, opositor-pro-v662-theory, opositor-pro-v6621-spotify]
+    branches: [main, opositor-pro-v6-english-only, opositor-pro-sereno, opositor-pro-v62-municipal-theory, opositor-pro-v63-theory, opositor-pro-v64-simple, opositor-pro-v641-visual, opositor-pro-v65-theory, opositor-pro-v66-theory, opositor-pro-v661-theory, opositor-pro-v662-theory, opositor-pro-v6621-spotify, opositor-pro-v663-theory]
     paths:
       - app.js
       - theory-v661.js
