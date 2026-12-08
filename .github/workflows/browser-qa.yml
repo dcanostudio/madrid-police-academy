@@ -2,7 +2,7 @@ name: Browser and accessibility QA
 on:
   workflow_dispatch:
   push:
-    branches: [main, opositor-pro-v6-english-only, opositor-pro-sereno, opositor-pro-v62-municipal-theory, opositor-pro-v63-theory, opositor-pro-v64-simple, opositor-pro-v641-visual, opositor-pro-v65-theory, opositor-pro-v66-theory, opositor-pro-v661-theory, opositor-pro-v662-theory, opositor-pro-v6621-spotify, opositor-pro-v663-theory, opositor-pro-v664-theory, opositor-pro-v665-theory, opositor-pro-v666-theory, opositor-pro-v667-theory, opositor-pro-v668-theory, opositor-pro-v669-theory]
+    branches: [main, opositor-pro-v6-english-only, opositor-pro-sereno, opositor-pro-v62-municipal-theory, opositor-pro-v63-theory, opositor-pro-v64-simple, opositor-pro-v641-visual, opositor-pro-v65-theory, opositor-pro-v66-theory, opositor-pro-v661-theory, opositor-pro-v662-theory, opositor-pro-v6621-spotify, opositor-pro-v663-theory, opositor-pro-v664-theory, opositor-pro-v665-theory, opositor-pro-v666-theory, opositor-pro-v667-theory, opositor-pro-v668-theory, opositor-pro-v669-theory, opositor-pro-v670-theory]
     paths:
       - app.js
       - theory-v661.js
@@ -26,6 +26,7 @@ jobs:
       - name: Check script and start local server
         run: |
           node --check theory-v661.js
+          node tests/theory-3000.cjs
           node --check app.js
           node --check sw.js
           python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/opositor-qa.log 2>&1 &

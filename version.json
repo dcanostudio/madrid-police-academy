@@ -1,9 +1,9 @@
 {
-  "version": "6.6.9",
-  "build": 104,
+  "version": "6.7.0",
+  "build": 105,
   "changes": [
-    "2241 preguntas y 154 unidades; 24 nuevas sobre ejecución y revisión de oficio (Ley 39/2015, arts. 97–110)",
-    "Mantiene el diseño, Spotify y todos los identificadores previos",
-    "Auditoría jurídica independiente y bancos municipales pendientes"
+    "3000 preguntas y 196 unidades; 759 ejercicios adicionales de precisión normativa literal sobre ocho leyes",
+    "Se conservan las 2241 preguntas previas y sus identificadores; no se modifican interfaz, audio o Spotify",
+    "Ejercicios literales generados a partir de corpus BOE de 07/12/2026; pendientes revisión jurídica y pedagógica independientes, cobertura municipal y pruebas físicas"
   ]
 }

@@ -286,3 +286,9 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 
 ## 6.6.1 — Hito de 2.000 preguntas (build 95)
 - 760 preguntas añadidas desde 6.6 (IDs 1253–2012) y 38 unidades comunes nuevas; total 2013 preguntas y 141 unidades. Se mantiene orden e identificadores anteriores. Banco adicional theory-v661.js cargado antes de app.js e incluido en caché sin conexión. QA de contenido del SHA 4b94faf0f27d28fcf044cde9611e840b7c489d36 superada (run 48036110389); QA del candidato de publicación pendiente. Revisión jurídica independiente y bancos municipales pendientes.
+
+
+## 6.7.0 — Hito cuantitativo de 3.000 preguntas (candidato build 105)
+- 759 ejercicios nuevos de precisión normativa literal, en 42 unidades adicionales, generados a partir del corpus AEBOE incorporado fechado 07/12/2026. Total esperado: 3000 preguntas y 196 unidades. IDs nuevos 2241–2999, sin renumerar. Los ejercicios son complementarios a los supuestos prácticos y preguntas razonadas existentes; no equivalen a revisión jurídica individual ni a cobertura íntegra de los temarios.
+- Distribución: Código Penal: 250; Procedimiento administrativo: 100; Régimen local: 100; Seguridad ciudadana: 75; Fuerzas y Cuerpos de Seguridad: 75; Coordinación de Policías Locales: 65; Prevención de riesgos laborales: 50; Régimen disciplinario: 44.
+- Una pregunta por fragmento distinto; tres opciones únicas; reconstrucción exacta del texto con la opción correcta, comprobación contra el artículo, detección de duplicados y clasificación en banco común. Sin cambios de interfaz ni audio. Pendientes QA del candidato, publicación efectiva y auditoría jurídica/pedagógica independiente.
