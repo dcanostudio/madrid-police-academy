@@ -1,10 +1,9 @@
 {
-  "version": "6.9.4",
-  "build": 115,
+  "version": "6.9.5",
+  "build": 116,
   "changes": [
-    "Protección frente a datos locales corruptos y conflictos entre pestañas",
-    "Aviso persistente si no se puede guardar; exportación de sesión y copia almacenada",
-    "Actualización bloqueada si hay cambios sin guardar; recuperación explícita",
-    "Pruebas de almacenamiento, conflicto y recuperación sin cambiar el banco de preguntas"
+    "Iconos PNG 192 y 512, icono maskable e icono Apple 180, manteniendo el concepto OP y libro",
+    "Recursos de instalación disponibles en la caché y pruebas de integridad",
+    "Referencia de Ley 1/2018 comprobada directamente en el BOE; no se modifica el banco"
   ]
 }
