@@ -1,10 +1,10 @@
 {
-  "version": "6.1",
-  "build": 86,
+  "version": "6.2.1",
+  "build": 88,
   "changes": [
-    "Profesor Sereno: 40 nuevas narraciones de síntesis en español de España",
-    "75 minutos de audio; MP3 verificados mediante SHA-256 y decodificación completa",
-    "Nueva ruta de audio y caché independiente: vuelve a descargar los temas que quieras escuchar sin conexión",
-    "Se conserva el progreso de estudio y los contenidos de la versión 6.0; auditoría jurídica exhaustiva y prueba en iPhone físico pendientes"
+    "Selección de 11 municipios y opción Otros municipios; configuración local y en copia de seguridad",
+    "Separación provisional de preguntas comunes, Madrid capital y referencia pendiente; prácticas y nuevos simulacros generales con preguntas comunes",
+    "752 preguntas conservadas; 36 nuevas desde 6.1",
+    "Bancos locales de otros municipios pendientes, sin afirmar cobertura completa"
   ]
 }
