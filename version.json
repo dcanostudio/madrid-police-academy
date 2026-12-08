@@ -2,8 +2,8 @@
   "version": "6.3",
   "build": 89,
   "changes": [
-    "44 nuevas preguntas desde 6.2.1: accidentes, señalización y régimen local; 796 totales",
-    "10 referencias de convocatorias municipales de acceso libre en BOE",
+    "80 nuevas preguntas desde 6.2.1: accidentes, señalización, régimen local y procedimiento administrativo; 832 totales",
+    "10 referencias de convocatorias municipales de acceso libre en BOE y 7 enlaces a normativa/documentación de Alcalá, Getafe y Leganés",
     "Selector municipal y Profesor Sereno conservados",
     "Bancos municipales pendientes; revisión jurídica independiente y QA pendientes"
   ]

@@ -244,3 +244,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ### 6.3 — Segundo incremento: régimen local y documentación de convocatorias
 - 20 preguntas de Ley 7/1985, arts. 15–26, contrastadas con el corpus AEBOE incorporado; 796 en total y 87 unidades. IDs 776–795, sin renumeración. Aserciones de integridad, clasificación común y duplicados exactos añadidas.
 - 10 anuncios de turno libre verificados en BOE (Alcalá, Getafe, Leganés, Móstoles, Alcorcón, Fuenlabrada, Alcobendas, Las Rozas, Pozuelo y Torrejón). Son referencias históricas, no afirmación de últimas convocatorias o plazo abierto. Las bases completas, ordenanzas y preguntas municipales aún pendientes. No se alteran las rutas de actualización ni los audios. Pendiente QA y revisión jurídica independiente.
+
+### 6.3 — Tercer incremento: procedimiento administrativo y fuentes locales
+- 36 preguntas originales de Ley 39/2015, arts. 4–95, contrastadas con el corpus AEBOE incorporado; 832 preguntas en total, 88 unidades. IDs 796–831, sin renumerar. Se añaden pruebas de clasificación común, integridad y duplicados exactos.
+- 7 enlaces de fuentes municipales para Alcalá (normativa, medio ambiente y empleo público), Getafe (sede y transparencia) y Leganés (reglamentos y ordenanzas referenciados por su ayuntamiento). El anuncio BOE-A-2026-14459 remite al BOCM 150 de 26/06/2026; no se ha incorporado ni cotejado el anexo íntegro. No se declaran completos los bancos municipales. Pendientes QA y revisión jurídica independiente.
