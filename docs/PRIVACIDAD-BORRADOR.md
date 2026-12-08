@@ -1,7 +1,7 @@
 # Borrador de información de privacidad — no publicar como política definitiva
 Pendiente: identidad legal y datos de contacto del responsable, identificación de proveedores, bases jurídicas y condiciones aplicables, revisión jurídica y fecha de entrada en vigor. No inventar esos datos.
 
-Contacto de soporte confirmado: dcanostudio@gmail.com.
+Denominación facilitada para el responsable: DCanoStudio. Contacto confirmado: dcanostudio@gmail.com. Si DCanoStudio es una marca comercial, falta confirmar el nombre legal de su titular.
 
 ## Alcance técnico conocido
 La academia es una PWA independiente, sin cuenta ni anuncios integrados. Guarda respuestas, estadísticas, planificación, notas, preferencias y listas de música en el navegador (localStorage). Los audios descargados usan Cache Storage. El código de la academia no envía deliberadamente ese progreso a un servidor propio. Exportar una copia genera un archivo local; el usuario debe protegerlo.
