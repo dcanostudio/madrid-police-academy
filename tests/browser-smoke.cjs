@@ -24,7 +24,7 @@ const reports = [];
       };
       assert.equal(await page.locator('.premium-hero').count(),1);
       assert.equal(await page.locator('.campus-dashboard-hero').count(),1);
-      assert.equal(await page.locator('link[href="media/campus-approved.css?v=93"]').count(),1);
+      assert.equal(await page.locator('link[href="media/campus-approved.css?v=94"]').count(),1);
       assert.equal(await page.locator('.campus-progress-card progress').getAttribute('max'),'40');
       assert.equal(await page.locator('.campus-progress-card progress').getAttribute('value'),'0');
       assert.ok(await page.evaluate(()=>{let a=document.querySelector('.campus-quick'),b=document.querySelector('.campus-progress-card'),c=document.querySelector('.campus-next-step');return !!(a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(b.compareDocumentPosition(c)&Node.DOCUMENT_POSITION_FOLLOWING)}));
