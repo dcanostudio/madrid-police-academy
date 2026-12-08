@@ -1,0 +1,83 @@
+name: Audio Academia - Profesor Sereno
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/build_audio_sereno.py'
+      - '.github/workflows/audio-sereno.yml'
+permissions:
+  contents: read
+concurrency:
+  group: audio-sereno
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch the approved pilot inference implementation
+        run: |
+          git clone https://huggingface.co/spaces/ResembleAI/Chatterbox-Multilingual-TTS-es-es "$RUNNER_TEMP/chatterbox-es-es"
+          git -C "$RUNNER_TEMP/chatterbox-es-es" checkout --detach f7991c03de6130583b1f103477d139de96329994
+      - name: Install same inference environment as pilot
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libsndfile1
+          python -m venv "$RUNNER_TEMP/cb-env"
+          "$RUNNER_TEMP/cb-env/bin/pip" install torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          grep -vE '^(--extra-index-url|torch==|torchaudio==|gradio$)' "$RUNNER_TEMP/chatterbox-es-es/requirements.txt" > "$RUNNER_TEMP/cb-requirements.txt"
+          "$RUNNER_TEMP/cb-env/bin/pip" install -r "$RUNNER_TEMP/cb-requirements.txt"
+      - name: Render and decode-check five lessons
+        env:
+          AUDIO_SHARD: ${{ matrix.shard }}
+        run: |
+          export CHATTERBOX_SOURCE="$RUNNER_TEMP/chatterbox-es-es"
+          "$RUNNER_TEMP/cb-env/bin/python" scripts/build_audio_sereno.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: sereno-batch-${{ matrix.shard }}
+          path: audio-sereno-output/
+          if-no-files-found: error
+          retention-days: 30
+  verify:
+    needs: render
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: sereno-batch-*
+          path: verified-sereno
+          merge-multiple: true
+      - name: Verify all 40 files and merge manifest
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json,hashlib
+          p=Path('verified-sereno')
+          rows=sorted([row for f in p.glob('manifest-*.json') for row in json.loads(f.read_text())],key=lambda x:x['topic'])
+          assert [r['topic'] for r in rows]==list(range(1,41))
+          assert len(list(p.glob('*.mp3')))==40
+          for r in rows:
+              f=p/r['file']
+              assert r['profile']=='A-profesor-sereno' and f.stat().st_size==r['bytes']
+              assert hashlib.sha256(f.read_bytes()).hexdigest()==r['sha256']
+          (p/'index.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
+          for f in p.glob('manifest-*.json'): f.unlink()
+          print('Verified:',len(rows),'MP3;',sum(r['seconds'] for r in rows),'seconds')
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: opositor-pro-40-mp3-profesor-sereno
+          path: verified-sereno/
+          if-no-files-found: error
+          retention-days: 30
