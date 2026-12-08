@@ -1,9 +1,9 @@
 {
-  "version": "6.9.1",
-  "build": 112,
+  "version": "6.9.2",
+  "build": 113,
   "changes": [
-    "150 ejercicios de inglés B1 (+30), con explicaciones en todo el banco",
-    "Práctica focalizada de gramática, vocabulario y comunicación, comprensión lectora; sesión mixta y simulacros previos conservados",
-    "Hoja de ruta aprobada de la familia Opositor Pro, sin cambiar nombre ni identidad visual de la aplicación actual"
+    "Nueve casos guiados adicionales: zonas verdes, movilidad sostenible y venta ambulante",
+    "Referencias municipales verificadas; movilidad incluye actualización de 2026 y afectaciones judiciales",
+    "Regresión de casos guiados y comprobación offline ampliadas; banco de 3.000 preguntas e historial intactos"
   ]
 }
