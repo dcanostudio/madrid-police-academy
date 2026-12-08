@@ -1,9 +1,9 @@
 {
-  "version": "6.7.1",
-  "build": 106,
+  "version": "6.8.0",
+  "build": 107,
   "changes": [
-    "3000 preguntas y 196 unidades; sin modificar los enunciados ni sus identificadores",
-    "Práctica focalizada de precisión normativa; los 759 ejercicios literales complementarios quedan fuera de los nuevos simulacros y siguen disponibles en el estudio y repaso",
-    "Pruebas de partición, integridad, simulacros y accesibilidad; auditoría jurídica y pedagógica independiente y cobertura municipal pendientes"
+    "218 preguntas iniciales y constitucionales incorporadas a la práctica por tema; se mantienen 3000 preguntas y 196 unidades",
+    "17 preguntas sobre formato y pruebas de acceso permanecen en el banco sin contarse como temario",
+    "Auditoría integral automatizada; no se modifican respuestas, identificadores ni historial; revisión jurídica individual pendiente"
   ]
 }
