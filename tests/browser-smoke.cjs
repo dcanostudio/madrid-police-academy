@@ -76,6 +76,46 @@ const reports = [];
       assert.match(await page.locator('#phy-total').innerText(),/Completa las cinco marcas válidas/);
       await audit('Entrenador físico');
       await page.locator('nav').getByRole('button',{name:'Perfil',exact:true}).click();
+      // Check the actual manual update control with deterministic current/new/error states.
+      await page.waitForFunction(()=>!releaseChecking);
+      await page.evaluate(()=>{
+        window.__qaReleaseFetch=window.fetch;
+        window.__qaReleaseMode='current';
+        window.fetch=function(resource,init){
+          const u=new URL(typeof resource==='string'?resource:resource.url,location.href);
+          if(u.pathname.endsWith('/version.json')){
+            if(window.__qaReleaseMode==='error')return Promise.reject(Error('QA offline'));
+            const next=window.__qaReleaseMode==='new';
+            return Promise.resolve(new Response(JSON.stringify({version:next?'99.0':APP_VERSION,build:next?999:APP_BUILD}),{status:200,headers:{'Content-Type':'application/json'}}));
+          }
+          return window.__qaReleaseFetch.call(window,resource,init);
+        }
+      });
+      const update=page.getByRole('button',{name:'Buscar actualizaciones',exact:true});
+      await update.click();
+      await page.getByText('Estás utilizando la última versión publicada.',{exact:true}).waitFor();
+      assert.equal(await page.locator('#apply-update').isVisible(),false);
+      await page.evaluate(()=>window.__qaReleaseMode='new');
+      await update.click();
+      await page.locator('#apply-update').waitFor();
+      assert.match(await page.locator('#update-status').innerText(),/99\.0/);
+      await page.locator('nav').getByRole('button',{name:'Inicio',exact:true}).click();
+      await page.locator('nav').getByRole('button',{name:'Perfil',exact:true}).click();
+      assert.ok(await page.locator('#apply-update').isVisible());
+      page.once('dialog',d=>d.dismiss());
+      await page.locator('#apply-update').click();
+      assert.equal(await page.evaluate(()=>releaseApplying),false);
+      await page.evaluate(()=>window.__qaReleaseMode='error');
+      await update.click();
+      await page.getByText('No se pudo verificar la versión. Comprueba tu conexión y vuelve a intentarlo.',{exact:true}).waitFor();
+      assert.ok(await update.isEnabled());
+      assert.equal(await page.locator('#apply-update').isVisible(),false);
+      assert.equal(await page.locator('#release-banner').count(),0);
+      assert.ok(await page.evaluate(()=>s.read.includes(1)&&s.scores.includes('QA anterior')));
+      await page.evaluate(()=>{window.fetch=window.__qaReleaseFetch;delete window.__qaReleaseFetch;delete window.__qaReleaseMode;});
+      await update.click();
+      await page.getByText('Estás utilizando la última versión publicada.',{exact:true}).waitFor();
+      await audit('Actualizaciones');
       assert.equal(await page.locator('#profile-phy-group').inputValue(),'M');
       await page.locator('#profile-phy-group').selectOption('H');
       await page.getByRole('button',{name:'Abrir entrenador físico',exact:true}).click();
@@ -159,11 +199,11 @@ const reports = [];
       assert.ok(await page.evaluate(()=>constitutionalV6Modules.every(x=>x.questions.every(q=>q[1].length===3&&q[2]>=0&&q[2]<3&&q[3].startsWith('CE art')))));
       assert.ok(await page.evaluate(()=>moduleQuestionIds.slice(41,44).flat().every((id,i)=>id===532+i)));
       assert.equal(await page.evaluate(()=>syllabusModules.filter(x=>x.length).length),40);
-      assert.equal(await page.evaluate(()=>languageDrills.length),120);
+      assert.equal(await page.evaluate(()=>languageDrills.length),240);
       assert.equal(await page.evaluate(()=>didacticFlashcards.reduce((sum,cards)=>sum+cards.length,0)),160);
       assert.ok(await page.evaluate(()=>didacticFlashcards.length===40&&didacticFlashcards.every(cards=>cards.length===4)));
       assert.ok(await page.evaluate(()=>languageDrills.every(x=>x[0]==='EN'&&x[2].length===3&&Number.isInteger(x[3])&&x[3]>=0&&x[3]<3)));
-      assert.equal(await page.evaluate(()=>new Set(languageDrills.map(x=>x[1])).size),120);
+      assert.equal(await page.evaluate(()=>new Set(languageDrills.map(x=>x[1])).size),240);
       await page.evaluate(()=>syllabusPracticePage());
       assert.equal(await page.locator('main button.option').count(),40);
       await page.locator('main button.option').nth(3).click();
@@ -510,5 +550,5 @@ const reports = [];
   fs.writeFileSync('accessibility-report.json',JSON.stringify(reports,null,2));
   const count=reports.reduce((n,r)=>n+r.violations.length,0);
   console.log('Accessibility findings (view/rule pairs): '+count);
-  if(count){console.error('Accessibility findings require review.');process.exitCode=1;}
+  if(count){console.error('Accessibility findings require review.');console.error(JSON.stringify(reports.filter(r=>r.violations.length),null,2));process.exitCode=1;}
 })().catch(err=>{console.error(err);fs.writeFileSync('accessibility-report.json',JSON.stringify(reports,null,2));process.exitCode=1;});
