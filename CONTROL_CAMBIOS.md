@@ -283,3 +283,6 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 
 ## 6.6 — Tráfico y seguridad vial (build 94)
 - 80 preguntas añadidas, IDs 1173–1252, cuatro unidades comunes: procedimientos sancionadores, maniobras, adelantamientos y estacionamiento, velocidad y distancias. Total esperado 1253 preguntas y 103 unidades. Se mantiene la interfaz y los identificadores anteriores. Se actualiza la caché y el manifiesto de versión para permitir la actualización manual. QA de contenido previa superada; QA de SHA definitivo y publicación pendientes. Auditoría jurídica independiente y bancos municipales pendientes.
+
+## 6.6.1 — Hito de 2.000 preguntas (build 95)
+- 760 preguntas añadidas desde 6.6 (IDs 1253–2012) y 38 unidades comunes nuevas; total 2013 preguntas y 141 unidades. Se mantiene orden e identificadores anteriores. Banco adicional theory-v661.js cargado antes de app.js e incluido en caché sin conexión. QA de contenido del SHA 4b94faf0f27d28fcf044cde9611e840b7c489d36 superada (run 48036110389); QA del candidato de publicación pendiente. Revisión jurídica independiente y bancos municipales pendientes.
