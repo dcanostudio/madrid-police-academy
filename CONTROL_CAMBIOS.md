@@ -395,3 +395,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 
 ## 6.9.6 — Contacto de soporte (build 117)
 - Perfil incluye el correo de soporte indicado por el titular para incidencias y erratas.
+
+## 6.9.7 — Privacidad en Perfil (build 118)
+- Perfil permite consultar dónde se guarda el progreso, cómo gestionar las copias y qué servicios externos pueden intervenir.
+- Revisión documental de las 17 preguntas sobre el formato de la convocatoria de Madrid capital de referencia. Véase [el registro](docs/REVISION-FORMATO-2025.md).

@@ -25,3 +25,6 @@ Estado inicial: pendiente. No marcar aprobado sin evidencia. Usar datos ficticio
 | P20 | Contacto/privacidad/créditos | Información visible, verificable y actualizada |
 
 No se considera que la prueba de WebKit automatizada sustituya P01, P04 o P08.
+
+## Confirmación del titular
+El titular informó el 9 de diciembre de 2026 que las validaciones en móviles fueron satisfactorias. La confirmación es global y no aporta modelos, versiones del sistema ni resultados individuales por escenario.

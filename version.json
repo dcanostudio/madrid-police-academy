@@ -1,7 +1,7 @@
 {
-  "version": "6.9.6",
-  "build": 117,
+  "version": "6.9.7",
+  "build": 118,
   "changes": [
-    "Correo de soporte visible en Perfil para incidencias y erratas"
+    "Información sobre privacidad y control del progreso en Perfil"
   ]
 }
