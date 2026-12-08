@@ -266,3 +266,6 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 - Se conservan fotografías originales como respaldo. Las tres fotografías seleccionadas por el usuario requieren incorporación de archivos y confirmación de sus derechos de publicación; no se atribuyen licencias no verificadas. No se altera el banco teórico de 886 preguntas. QA pendiente.
 
 - Se añade media/campus-approved.css como punto de extensión local, cacheado para uso sin conexión. El archivo actual no contiene las imágenes externas seleccionadas; se mantienen las fotografías previamente acreditadas. La portada conserva el encabezado semántico para lectores de pantalla.
+
+## 6.5 — Coordinación de policías locales
+- 70 preguntas razonadas sobre Ley 1/2018 (arts. 3–55), contrastadas con el texto AEBOE incorporado fechado 07/12/2026. 956 preguntas totales, 94 módulos. Nuevos IDs 886–955. Se conserva clasificación común, historial y apariencia. Se comprueba ausencia de duplicados exactos y opciones únicas; QA y revisión jurídica independiente pendientes.
