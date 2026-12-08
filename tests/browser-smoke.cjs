@@ -38,7 +38,7 @@ const reports = [];
       await page.getByText('Tu jornada de estudio',{exact:true}).waitFor();
       assert.equal(await page.locator('.premium-hero').count(),1);
       assert.equal(await page.locator('.campus-dashboard-hero').count(),1);
-      assert.equal(await page.locator('link[href="media/campus-approved.css?v=114"]').count(),1);
+      assert.equal(await page.locator('link[href="media/campus-approved.css?v=115"]').count(),1);
       assert.equal(await page.locator('.campus-progress-card progress').getAttribute('max'),'40');
       assert.equal(await page.locator('.campus-progress-card progress').getAttribute('value'),'0');
       assert.ok(await page.evaluate(()=>{let a=document.querySelector('.campus-quick'),b=document.querySelector('.campus-progress-card'),c=document.querySelector('.campus-next-step');return !!(a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(b.compareDocumentPosition(c)&Node.DOCUMENT_POSITION_FOLLOWING)}));
@@ -704,8 +704,8 @@ const reports = [];
         await page.evaluate(async()=>{await Promise.race([navigator.serviceWorker.ready,new Promise((_,reject)=>setTimeout(()=>reject(new Error('Service worker not ready after 15s')),15000))]);});
         await page.reload();
         await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
-        assert.equal(await page.evaluate(()=>workerBuild(navigator.serviceWorker.controller)),114);
-        assert.ok(await page.evaluate(async()=>{const cache=await caches.open('mpa-campus-83');const html=await cache.match('./index.html');return !!html&&(await html.text()).includes('app.js?v=114')}));
+        assert.equal(await page.evaluate(()=>workerBuild(navigator.serviceWorker.controller)),115);
+        assert.ok(await page.evaluate(async()=>{const cache=await caches.open('mpa-campus-84');const html=await cache.match('./index.html');return !!html&&(await html.text()).includes('app.js?v=115')}));
         assert.equal(await page.evaluate(()=>waitForReleaseController(APP_BUILD+1,450)),false);
         await context.setOffline(true);
         await page.reload();
@@ -782,6 +782,40 @@ const reports = [];
         await audit('Extranjería offline');
         await context.setOffline(false);
       }
+      // Separate context: corruption, concurrent writes and quota must never destroy the original record.
+      const storageContext=await browser.newContext();
+      const p1=await storageContext.newPage();
+      await p1.goto(url);await p1.getByText('Tu jornada de estudio',{exact:true}).waitFor();
+      assert.equal(await p1.evaluate(()=>{s.notes='original';return save()}),true);
+      const p2=await storageContext.newPage();
+      await p2.goto(url);await p2.getByText('Tu jornada de estudio',{exact:true}).waitFor();
+      assert.equal(await p2.evaluate(()=>{s.notes='otra pestaña';return save()}),true);
+      await p1.locator('#storage-warning').waitFor();
+      assert.equal(await p1.evaluate(()=>{s.notes='sesión sin guardar';return save()}),false);
+      assert.equal(await p1.evaluate(()=>JSON.parse(localStorage.getItem(STORAGE_KEY)).notes),'otra pestaña');
+      assert.equal(await p1.evaluate(()=>s.notes),'sesión sin guardar');
+      assert.equal(await p1.evaluate(()=>persistMusicPlaylists(musicLinks.map(x=>x.slice()))),false);
+      assert.ok(await p1.getByRole('button',{name:'Exportar sesión actual',exact:true}).isVisible());
+      await p1.reload();await p1.getByText('Tu jornada de estudio',{exact:true}).waitFor();
+      assert.equal(await p1.evaluate(()=>s.notes),'otra pestaña');
+      await p2.close();
+      const quota=await p1.evaluate(()=>{
+        const original=Storage.prototype.setItem;let before=localStorage.getItem(STORAGE_KEY);
+        try{Storage.prototype.setItem=function(){throw new DOMException('Full','QuotaExceededError')};s.notes='sin espacio';return {blocked:!save(),unchanged:localStorage.getItem(STORAGE_KEY)===before,dirty:storageDirty,issue:storageIssue}}
+        finally{Storage.prototype.setItem=original}
+      });
+      assert.deepEqual(quota,{blocked:true,unchanged:true,dirty:true,issue:'unavailable'});
+      assert.equal(await p1.evaluate(()=>save()),true);
+      assert.equal(await p1.locator('#storage-warning').count(),0);
+      await p1.evaluate(()=>localStorage.setItem(STORAGE_KEY,'{"read":null,"notes":"conservar"}'));
+      await p1.reload();await p1.getByText('Tu jornada de estudio',{exact:true}).waitFor();
+      assert.equal(await p1.evaluate(()=>storageIssue),'corrupt');
+      assert.equal(await p1.evaluate(()=>{s.notes='no sobrescribir';return save()}),false);
+      assert.equal(await p1.evaluate(()=>localStorage.getItem(STORAGE_KEY)),'{"read":null,"notes":"conservar"}');
+      assert.ok(await p1.getByRole('button',{name:'Exportar copia guardada',exact:true}).isVisible());
+      assert.equal(await p1.evaluate(()=>writeProgress(emptyProgress(),{restore:true})),true);
+      assert.equal(await p1.evaluate(()=>JSON.parse(localStorage.getItem(STORAGE_KEY)).notes),'');
+      await storageContext.close();
       console.log(name+': functional checks passed');
     } finally {await browser.close();}
   }

@@ -1,10 +1,10 @@
 {
-  "version": "6.9.3",
-  "build": 114,
+  "version": "6.9.4",
+  "build": 115,
   "changes": [
-    "Actualización coherente: caché completa y validada antes de activar",
-    "Conservación de versión anterior si una actualización falla; verificación de controlador antes de recargar",
-    "Avisos de actualización coherentes ante desconexión, respuesta antigua o comprobaciones simultáneas",
-    "Pruebas de instalación interrumpida y regresión offline; sin cambios en contenidos ni historial"
+    "Protección frente a datos locales corruptos y conflictos entre pestañas",
+    "Aviso persistente si no se puede guardar; exportación de sesión y copia almacenada",
+    "Actualización bloqueada si hay cambios sin guardar; recuperación explícita",
+    "Pruebas de almacenamiento, conflicto y recuperación sin cambiar el banco de preguntas"
   ]
 }

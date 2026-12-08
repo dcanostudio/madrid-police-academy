@@ -2,7 +2,7 @@ name: Full theory bank audit
 on:
   workflow_dispatch:
   push:
-    branches: [main, opositor-pro-v68-audit, opositor-pro-v680-topic-audit, opositor-pro-v681-reference-review, opositor-pro-v682-reference-review, opositor-pro-v683-guided-cases, opositor-pro-v690-psych-quality, opositor-pro-v691-english, opositor-pro-v692-municipal, opositor-pro-v693-update-qa]
+    branches: [main, opositor-pro-v68-audit, opositor-pro-v680-topic-audit, opositor-pro-v681-reference-review, opositor-pro-v682-reference-review, opositor-pro-v683-guided-cases, opositor-pro-v690-psych-quality, opositor-pro-v691-english, opositor-pro-v692-municipal, opositor-pro-v693-update-qa, opositor-pro-v694-storage-qa]
     paths:
       - app.js
       - theory-v661.js
