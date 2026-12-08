@@ -1,0 +1,42 @@
+# Procedimiento de publicación y reversión
+Estado: procedimiento propuesto para candidatas; no certificado de producción.
+## Preparación
+1. Crear rama desde main y anotar SHA base, versión y build. Mantener el ID de PWA, alcance, URL y clave de almacenamiento.
+2. Actualizar APP_VERSION/APP_BUILD, index.html, version.json, BUILD y generaciones de caché en sw.js, referencias de activos y pruebas. Los builds deben aumentar incluso al revertir.
+3. Revisar diferencias: no introducir credenciales, datos reales, dependencias sin revisión, cambios de identificadores ni cambios de marca prematuros.
+4. Si se añaden recursos offline, inventariarlos y comprobar su descarga.
+## Validación reproducible
+Con Node.js compatible con las dependencias fijadas y Python 3, desde la raíz:
+```bash
+node --check app.js
+node --check sw.js
+node --check theory-v661.js
+node tests/theory-3000.cjs
+node tests/sw-release.cjs
+npm install --prefix .qa-tools --no-save --ignore-scripts playwright@1.61.1 axe-core@4.12.1
+.qa-tools/node_modules/.bin/playwright install chromium webkit
+```
+En Linux CI se utiliza además --with-deps. No incorporar .qa-tools al repositorio.
+Terminal 1:
+```bash
+python3 -m http.server 8765 --bind 127.0.0.1
+```
+Terminal 2 (bash):
+```bash
+NODE_PATH="$PWD/.qa-tools/node_modules" node tests/browser-smoke.cjs
+NODE_PATH="$PWD/.qa-tools/node_modules" node tests/theory-audit.cjs
+```
+En PowerShell: establecer `$env:NODE_PATH = (Join-Path $PWD '.qa-tools/node_modules')` y ejecutar los dos comandos node. Usar npx o el ejecutable .cmd correspondiente para instalar los navegadores.
+## Integración
+Abrir PR. Comprobar que los flujos Browser and accessibility QA y Full theory bank audit corresponden al SHA exacto de la candidata. Si un flujo no se dispara por filtros de ramas o rutas, ejecutarlo expresamente sobre la referencia y confirmar SHA. No fusionar si falla un control aplicable.
+Conservar el SHA estable previo. Fusionar mediante PR sin eliminar el historial. No confundir merge con publicación: comprobar Pages, Public release verification y regresión de main. Verificar manualmente el version.json público, la versión mostrada, actualización desde una instalación anterior y una instalación limpia.
+## Reversión
+Si aparece una incidencia crítica, registrar síntoma, versión, impacto y datos afectados; no pedir borrar los datos del sitio como primera medida. Conservar/exportar copias si es posible. Crear una rama desde main, restaurar exclusivamente los cambios defectuosos desde el último código validado, revisar compatibilidad de datos, asignar una versión de reparación y build superior al desplegado, actualizar cache y activos y ejecutar los mismos controles. Fusionar y verificar Pages. No hacer force-push ni publicar un build menor: el cliente evita retroceder.
+## Puertas de 7.0
+- Banco y temario: revisión jurídica y docente individual trazable; no solo auditoría estructural.
+- Contenidos, textos, audio y activos con inventario y licencia.
+- Pruebas físicas Android/iPhone, escritorio, actualización real entre versiones, offline, falta de espacio, copia/restauración.
+- Cero defectos críticos o bloqueantes conocidos; riesgos residuales documentados.
+- Responsable legal, soporte, privacidad y piloto aceptados.
+- Registrar versión, SHA, evidencias CI y resultado del despliegue.
+La distribución actual no requiere firma APK/AAB. Las tiendas nativas no forman parte de esta publicación y requieren preparación adicional.
