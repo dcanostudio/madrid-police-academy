@@ -1,10 +1,10 @@
 {
-  "version": "6.2.1",
-  "build": 88,
+  "version": "6.3",
+  "build": 89,
   "changes": [
-    "Selección de 11 municipios y opción Otros municipios; configuración local y en copia de seguridad",
-    "Separación provisional de preguntas comunes, Madrid capital y referencia pendiente; prácticas y nuevos simulacros generales con preguntas comunes",
-    "752 preguntas conservadas; 36 nuevas desde 6.1",
-    "Bancos locales de otros municipios pendientes, sin afirmar cobertura completa"
+    "24 nuevas preguntas sobre accidentes y señalización; 776 totales",
+    "Nuevas unidades comunes con referencia al Reglamento General de Circulación",
+    "Selector municipal y Profesor Sereno conservados",
+    "Bancos municipales pendientes; revisión jurídica independiente y QA pendientes"
   ]
 }
