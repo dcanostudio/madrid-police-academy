@@ -278,3 +278,5 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 
 ### 6.5 — Cuarto incremento: prevención e igualdad
 - 75 preguntas (41 + 34) sobre Ley 31/1995 y LO 3/2007, contrastadas con el texto AEBOE incorporado de 07/12/2026. 1173 preguntas y 99 unidades; IDs 1098–1172. Distinción entre régimen general y especialidades policiales, obligaciones de la AGE, empresas y administraciones locales. Comprobados enunciados exactos y opciones únicas, pendiente QA y revisión jurídica independiente. Sin cambios de interfaz.
+
+- QA del incremento anterior detectó dos preguntas del Estatuto clasificadas como material local por el texto de distractores que nombraban Madrid capital. Se marca explícitamente como común la unidad del Estatuto (fuente autonómica BOE), manteniendo el veto prioritario de fuentes municipales y el filtro conservador en las unidades no clasificadas explícitamente. Se conservan las comprobaciones de ámbito de todas las preguntas; pendiente nueva QA.
