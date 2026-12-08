@@ -1,10 +1,9 @@
 {
-  "version": "6.6.2",
-  "build": 96,
+  "version": "6.6.3",
+  "build": 98,
   "changes": [
-    "2053 preguntas razonadas y 143 unidades; 40 preguntas adicionales desde 6.6.1",
-    "Spotify personalizable: añadir, editar, ordenar, eliminar y restaurar listas; configuración incluida en copias de seguridad",
-    "Conserva interfaz, barra inferior, audios y progreso; banco adicional cacheado",
-    "Auditoría jurídica independiente y bancos municipales pendientes"
+    "2093 preguntas y 145 unidades; 40 preguntas adicionales sobre Ley 40/2015, arts. 8–14 y 23–36",
+    "Mantiene el configurador plegable de Spotify y los identificadores de preguntas existentes",
+    "Pendiente auditoría jurídica independiente y ampliación de bancos municipales"
   ]
 }
