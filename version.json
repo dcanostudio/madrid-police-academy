@@ -1,9 +1,9 @@
 {
-  "version": "6.6.4",
-  "build": 99,
+  "version": "6.6.5",
+  "build": 100,
   "changes": [
-    "2133 preguntas y 147 unidades; 40 nuevas sobre convenios y relaciones interadministrativas (Ley 40/2015, arts. 47–52 y 140–149)",
-    "Sin cambios en la interfaz ni identificadores previos",
+    "2153 preguntas y 148 unidades; 20 nuevas sobre registros, archivos y documentación (Ley 39/2015, arts. 16–20 y 27–28)",
+    "Mantiene el diseño, Spotify y todos los identificadores previos",
     "Auditoría jurídica independiente y bancos municipales pendientes"
   ]
 }
