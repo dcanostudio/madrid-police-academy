@@ -38,7 +38,7 @@ const reports = [];
       await page.getByText('Tu jornada de estudio',{exact:true}).waitFor();
       assert.equal(await page.locator('.premium-hero').count(),1);
       assert.equal(await page.locator('.campus-dashboard-hero').count(),1);
-      assert.equal(await page.locator('link[href="media/campus-approved.css?v=110"]').count(),1);
+      assert.equal(await page.locator('link[href="media/campus-approved.css?v=111"]').count(),1);
       assert.equal(await page.locator('.campus-progress-card progress').getAttribute('max'),'40');
       assert.equal(await page.locator('.campus-progress-card progress').getAttribute('value'),'0');
       assert.ok(await page.evaluate(()=>{let a=document.querySelector('.campus-quick'),b=document.querySelector('.campus-progress-card'),c=document.querySelector('.campus-next-step');return !!(a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(b.compareDocumentPosition(c)&Node.DOCUMENT_POSITION_FOLLOWING)}));
@@ -609,6 +609,24 @@ const reports = [];
         return {valid,backup:validateBackup(JSON.parse(JSON.stringify(s))),bad:!validateBackup(malformed),prototypeRejected,script:safePsychMarkup('<svg><script>alert(1)</script></svg>')===null,event:safePsychMarkup('<svg onload="alert(1)"></svg>')===null,foreign:safePsychMarkup('<svg><foreignObject><div>test</div></foreignObject></svg>')===null};
       });
       assert.ok(Object.values(backupChecks).every(Boolean),JSON.stringify(backupChecks));
+      const psychQuality=await page.evaluate(()=>{
+        const result={generated:0,unique:true,balanced:true,allModes:true,valid:true,scoring:true};
+        for(let n=0;n<20;n++){
+          const items=buildPsychExamItems();
+          if(!items){result.valid=false;continue}
+          result.generated++;
+          result.unique&&=new Set(items.map(psychItemKey)).size===85;
+          result.balanced&&=psychDimensions.every(d=>items.slice(0,80).filter(x=>d.ids.includes(x.type)).length===16&&items.slice(80).filter(x=>d.ids.includes(x.type)).length===1);
+          result.allModes&&=new Set(items.slice(0,80).map(x=>x.type)).size===40;
+          result.valid&&=validPsychDraft({items,at:0,answers:{},end:Date.now()+10000});
+          const answers=Object.fromEntries(items.map((x,i)=>[i,x.choices.indexOf(x.sol)]));
+          const perfect=psychExamResult({items,answers});
+          const onlyReserve=psychExamResult({items,answers:Object.fromEntries(items.slice(80).map((x,i)=>[i+80,x.choices.indexOf(x.sol)]))});
+          result.scoring&&=perfect.good===80&&perfect.points===240&&onlyReserve.blank===80&&onlyReserve.points===0;
+        }
+        return result;
+      });
+      assert.deepEqual(psychQuality,{generated:20,unique:true,balanced:true,allModes:true,valid:true,scoring:true});
       await page.getByRole('button',{name:'Simulacro psicotécnico · 53 minutos',exact:true}).click();
       await page.getByRole('button',{name:'Comenzar 53 minutos',exact:true}).click();
       assert.match(await page.locator('main').innerText(),/Pregunta 1 \/ 85/);
