@@ -1,0 +1,52 @@
+name: Audio Academia - ES-ES voice pilot
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/audio_voice_pilot.py'
+      - '.github/workflows/audio-voice-pilot.yml'
+permissions:
+  contents: read
+concurrency:
+  group: audio-voice-pilot
+  cancel-in-progress: false
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch fixed upstream ES-ES inference implementation
+        run: |
+          git clone https://huggingface.co/spaces/ResembleAI/Chatterbox-Multilingual-TTS-es-es "$RUNNER_TEMP/chatterbox-es-es"
+          git -C "$RUNNER_TEMP/chatterbox-es-es" checkout --detach f7991c03de6130583b1f103477d139de96329994
+      - name: Install CPU inference and original Piper baseline
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libsndfile1
+          python -m venv "$RUNNER_TEMP/cb-env"
+          "$RUNNER_TEMP/cb-env/bin/pip" install torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          grep -vE '^(--extra-index-url|torch==|torchaudio==|gradio$)' "$RUNNER_TEMP/chatterbox-es-es/requirements.txt" > "$RUNNER_TEMP/cb-requirements.txt"
+          "$RUNNER_TEMP/cb-env/bin/pip" install -r "$RUNNER_TEMP/cb-requirements.txt"
+          python -m venv "$RUNNER_TEMP/piper-env"
+          "$RUNNER_TEMP/piper-env/bin/pip" install piper-tts==1.4.2
+          mkdir -p "$RUNNER_TEMP/piper-model"
+          BASE=https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/es/es_ES/davefx/medium
+          curl --fail --location --retry 3 "$BASE/es_ES-davefx-medium.onnx" -o "$RUNNER_TEMP/piper-model/es_ES-davefx-medium.onnx"
+          curl --fail --location --retry 3 "$BASE/es_ES-davefx-medium.onnx.json" -o "$RUNNER_TEMP/piper-model/es_ES-davefx-medium.onnx.json"
+      - name: Render and decode-check three comparable samples
+        run: |
+          export CHATTERBOX_SOURCE="$RUNNER_TEMP/chatterbox-es-es"
+          export PIPER_PYTHON="$RUNNER_TEMP/piper-env/bin/python"
+          export PIPER_MODEL="$RUNNER_TEMP/piper-model/es_ES-davefx-medium.onnx"
+          "$RUNNER_TEMP/cb-env/bin/python" scripts/audio_voice_pilot.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: opositor-pro-voice-comparison
+          path: audio-pilot-output/
+          if-no-files-found: error
+          retention-days: 14
