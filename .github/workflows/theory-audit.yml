@@ -1,0 +1,43 @@
+name: Full theory bank audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, opositor-pro-v68-audit]
+    paths:
+      - app.js
+      - theory-v661.js
+      - index.html
+      - tests/theory-audit.cjs
+      - tests/theory-3000.cjs
+      - 'leyes/**'
+      - 'leyes-ampliadas/**'
+      - constitution.json
+      - .github/workflows/theory-audit.yml
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install pinned browser tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/qa" --no-save --ignore-scripts playwright@1.61.1
+          "$RUNNER_TEMP/qa/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Check literal source and start server
+        run: |
+          node --check tests/theory-audit.cjs
+          node tests/theory-3000.cjs
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/opositor-audit.log 2>&1 &
+      - name: Audit live question bank
+        env:
+          NODE_PATH: ${{ runner.temp }}/qa/node_modules
+        run: node tests/theory-audit.cjs
+      - name: Store audit inventory
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: theory-audit-report
+          path: theory-audit-report.json
+          if-no-files-found: warn
