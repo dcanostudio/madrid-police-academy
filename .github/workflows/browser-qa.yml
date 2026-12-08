@@ -5,6 +5,7 @@ on:
     branches: [main, opositor-pro-v6-english-only, opositor-pro-sereno, opositor-pro-v62-municipal-theory, opositor-pro-v63-theory, opositor-pro-v64-simple, opositor-pro-v641-visual, opositor-pro-v65-theory, opositor-pro-v66-theory, opositor-pro-v661-theory]
     paths:
       - app.js
+      - theory-v661.js
       - index.html
       - sw.js
       - constitution.json
@@ -24,6 +25,7 @@ jobs:
           "$RUNNER_TEMP/qa/node_modules/.bin/playwright" install --with-deps chromium webkit
       - name: Check script and start local server
         run: |
+          node --check theory-v661.js
           node --check app.js
           node --check sw.js
           python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/opositor-qa.log 2>&1 &
