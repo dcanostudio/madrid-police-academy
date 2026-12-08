@@ -272,3 +272,6 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 
 ### 6.5 — Segundo incremento: régimen disciplinario
 - 50 preguntas razonadas de LO 4/2010 arts. 3–16 y 50 contrastadas con el texto AEBOE incorporado. 1006 preguntas totales, 95 unidades, IDs 956–1005. La unidad explica el alcance de la remisión de Ley 1/2018 arts. 53–55, sin atribuir a los municipios las competencias estatales de la LO 4/2010. Comprobados enunciados exactos y opciones únicas. QA y revisión jurídica independiente pendientes. Sin cambios en interfaz.
+
+### 6.5 — Tercer incremento: instituciones y fuerzas de seguridad
+- 92 preguntas (46 + 46) sobre Estatuto de Autonomía de Madrid y LO 2/1986, contrastadas con el texto AEBOE incorporado de 07/12/2026. 1098 preguntas y 97 unidades; nuevos IDs 1006–1097. Se excluyen preceptos derogados y el párrafo anulado del art. 8 LO 2/1986. Se diferencian cuerpos autonómicos y policía local. Comprobados enunciados exactos y opciones únicas, pendiente QA y revisión jurídica independiente. Sin cambios de interfaz.
