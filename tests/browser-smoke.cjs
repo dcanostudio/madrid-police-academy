@@ -222,25 +222,31 @@ const reports = [];
       await page.getByRole('button',{name:'Abrir manual didáctico · 40 temas',exact:true}).click();
       await page.getByRole('button',{name:'🎧 Audio Academia · escuchar temario',exact:true}).click();
       assert.equal(await page.locator('main button.option').count(),40);
-      assert.equal(await page.evaluate(()=>academyAudioPath(39)),'./audio/neural-v1/tema-40.mp3');
-      await page.route('**/audio/neural-v1/tema-01.mp3',async route=>{
-        const response=await route.fetch({url:new URL('audio/tema-01.mp3',url).href});
-        await route.fulfill({response});
-      });
+      assert.equal(await page.evaluate(()=>academyAudioPath(39)),'./audio/sereno-v1/tema-40.mp3');
+      const manifest=await page.evaluate(async()=>{const r=await fetch('./audio/sereno-v1/index.json');if(!r.ok)throw Error('Missing Sereno manifest');return r.json()});
+      assert.equal(manifest.length,40);
+      assert.ok(manifest.every((row,i)=>row.topic===i+1&&row.profile==='A-profesor-sereno'&&/^[a-f0-9]{64}$/.test(row.sha256)));
+      // Load the actual newly imported audio, not the old synthetic fixture.
       await page.locator('main button.option').first().click();
       await page.waitForFunction(()=>!!academyAudioBlob&&!academyLoading);
       assert.ok(await page.getByRole('button',{name:'▶ Reproducir',exact:true}).isEnabled());
+      const actualHash=await page.evaluate(async()=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await academyAudioBlob.arrayBuffer())),b=>b.toString(16).padStart(2,'0')).join(''));
+      assert.equal(actualHash,manifest[0].sha256);
+      await page.waitForFunction(()=>academyAudio.readyState>=1&&Number.isFinite(academyAudio.duration));
+      assert.ok(Math.abs(await page.evaluate(()=>academyAudio.duration)-manifest[0].seconds)<1);
+      await page.getByRole('button',{name:'▶ Reproducir',exact:true}).click();
+      await page.waitForFunction(()=>!academyAudio.paused&&academyAudio.currentTime>0.1);
+      await page.getByRole('button',{name:'⏸ Pausar',exact:true}).click();
       await page.getByRole('button',{name:'Guardar offline',exact:true}).click();
       await page.getByText('Lección guardada y verificada.',{exact:false}).waitFor();
-      assert.ok(await page.evaluate(async()=>!!await (await caches.open('opositor-audio-neural-v1')).match(academyAudioPath(0))));
+      assert.ok(await page.evaluate(async()=>!!await (await caches.open('opositor-audio-sereno-v1')).match(academyAudioPath(0))));
       await page.getByRole('button',{name:'Cerrar reproductor',exact:true}).click();
-      await page.unroute('**/audio/neural-v1/tema-01.mp3');
-      await page.route('**/audio/neural-v1/tema-01.mp3',route=>route.abort());
+      await page.route('**/audio/sereno-v1/tema-01.mp3',route=>route.abort());
       await page.locator('main button.option').first().click();
       await page.waitForFunction(()=>!!academyAudioBlob&&!academyLoading);
       assert.match(await page.locator('#academy-audio-status').innerText(),/Audio guardado/);
       await page.getByRole('button',{name:'Cerrar reproductor',exact:true}).click();
-      await page.unroute('**/audio/neural-v1/tema-01.mp3');
+      await page.unroute('**/audio/sereno-v1/tema-01.mp3');
       // Deterministic failure at the Fetch boundary, not dependent on live GitHub/CDN
       // or browser-specific interception of cross-origin requests. Both routes must fail.
       await page.evaluate(()=>{
@@ -248,7 +254,7 @@ const reports = [];
         window.__qaOriginalFetch=window.fetch;
         window.fetch=function(resource,init){
           const target=new URL(typeof resource==='string'?resource:resource.url,location.href);
-          if(target.pathname.endsWith('/audio/neural-v1/tema-02.mp3')){
+          if(target.pathname.endsWith('/audio/sereno-v1/tema-02.mp3')){
             window.__qaMissingAudioCalls.push(target.origin);
             return Promise.resolve(new Response('not found',{status:404}));
           }
@@ -267,7 +273,7 @@ const reports = [];
       assert.ok(await page.getByRole('button',{name:'Reintentar',exact:true}).isVisible());
       await page.getByRole('button',{name:'Cerrar reproductor',exact:true}).click();
       await page.evaluate(()=>{window.fetch=window.__qaOriginalFetch;delete window.__qaOriginalFetch;delete window.__qaMissingAudioCalls;});
-      await page.evaluate(async()=>{await caches.delete('opositor-audio-neural-v1')});
+      await page.evaluate(async()=>{await caches.delete('opositor-audio-sereno-v1')});
 
       await page.getByRole('button',{name:'Volver al manual',exact:true}).click();
       for(const i of [0,7,15,19,31,39]){

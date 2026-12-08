@@ -1,10 +1,10 @@
 {
-  "version": "6.0-rc1",
-  "build": 85,
+  "version": "6.1",
+  "build": 86,
   "changes": [
-    "Ampliación inicial de los 40 temas del programa",
-    "Mi jornada personalizada y mapa de conocimientos",
-    "120 ejercicios de inglés B1 y familiarización de personalidad con 160 afirmaciones",
-    "Candidata de desarrollo: auditoría jurídica y pruebas de publicación pendientes"
+    "Profesor Sereno: 40 nuevas narraciones de síntesis en español de España",
+    "75 minutos de audio; MP3 verificados mediante SHA-256 y decodificación completa",
+    "Nueva ruta de audio y caché independiente: vuelve a descargar los temas que quieras escuchar sin conexión",
+    "Se conserva el progreso de estudio y los contenidos de la versión 6.0; auditoría jurídica exhaustiva y prueba en iPhone físico pendientes"
   ]
 }
