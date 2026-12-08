@@ -1,8 +1,8 @@
 {
-  "version": "6.6.8",
-  "build": 103,
+  "version": "6.6.9",
+  "build": 104,
   "changes": [
-    "2217 preguntas y 152 unidades; 24 nuevas sobre recursos administrativos (Ley 39/2015, arts. 112–126)",
+    "2241 preguntas y 154 unidades; 24 nuevas sobre ejecución y revisión de oficio (Ley 39/2015, arts. 97–110)",
     "Mantiene el diseño, Spotify y todos los identificadores previos",
     "Auditoría jurídica independiente y bancos municipales pendientes"
   ]
