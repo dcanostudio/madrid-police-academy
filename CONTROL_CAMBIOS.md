@@ -256,3 +256,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 
 ### 6.4 — incremento de teoría
 54 nuevas preguntas razonadas y referenciadas a los textos del corpus AEBOE fechado 07/12/2026: 26 de LO 4/2015 y 28 de Código Penal. Total 886 preguntas y 91 módulos; nuevos IDs 832–885, sin alterar los anteriores. Se comprobaron enunciados exactos y opciones distintas; pruebas automatizadas y auditoría jurídica independiente pendientes.
+
+## 6.4.1 — Recuperación visual selectiva
+- Recupera la imagen de portada policial y añade fotos de estudio y examen a los dos accesos rápidos existentes. Reutiliza los archivos WebP y sus créditos originales; no se añaden nuevas pantallas ni descargas de imágenes.
+- Mantiene la galería completa plegada, la barra inferior de seis accesos, los menús simplificados, 886 preguntas, IDs históricos, progreso y audios. Pruebas añadidas para visibilidad de las tres imágenes, dimensiones 320/390/768 px, ausencia de desbordamiento, navegación y acceso al test temático.
