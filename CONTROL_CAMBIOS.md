@@ -275,3 +275,6 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 
 ### 6.5 — Tercer incremento: instituciones y fuerzas de seguridad
 - 92 preguntas (46 + 46) sobre Estatuto de Autonomía de Madrid y LO 2/1986, contrastadas con el texto AEBOE incorporado de 07/12/2026. 1098 preguntas y 97 unidades; nuevos IDs 1006–1097. Se excluyen preceptos derogados y el párrafo anulado del art. 8 LO 2/1986. Se diferencian cuerpos autonómicos y policía local. Comprobados enunciados exactos y opciones únicas, pendiente QA y revisión jurídica independiente. Sin cambios de interfaz.
+
+### 6.5 — Cuarto incremento: prevención e igualdad
+- 75 preguntas (41 + 34) sobre Ley 31/1995 y LO 3/2007, contrastadas con el texto AEBOE incorporado de 07/12/2026. 1173 preguntas y 99 unidades; IDs 1098–1172. Distinción entre régimen general y especialidades policiales, obligaciones de la AGE, empresas y administraciones locales. Comprobados enunciados exactos y opciones únicas, pendiente QA y revisión jurídica independiente. Sin cambios de interfaz.
