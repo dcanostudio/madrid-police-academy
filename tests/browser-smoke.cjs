@@ -241,14 +241,32 @@ const reports = [];
       assert.match(await page.locator('#academy-audio-status').innerText(),/Audio guardado/);
       await page.getByRole('button',{name:'Cerrar reproductor',exact:true}).click();
       await page.unroute('**/audio/neural-v1/tema-01.mp3');
-      await page.route('**/audio/neural-v1/tema-02.mp3',route=>route.fulfill({status:404,headers:{'Access-Control-Allow-Origin':'*'},body:'not found'}));
+      // Deterministic failure at the Fetch boundary, not dependent on live GitHub/CDN
+      // or browser-specific interception of cross-origin requests. Both routes must fail.
+      await page.evaluate(()=>{
+        window.__qaMissingAudioCalls=[];
+        window.__qaOriginalFetch=window.fetch;
+        window.fetch=function(resource,init){
+          const target=new URL(typeof resource==='string'?resource:resource.url,location.href);
+          if(target.pathname.endsWith('/audio/neural-v1/tema-02.mp3')){
+            window.__qaMissingAudioCalls.push(target.origin);
+            return Promise.resolve(new Response('not found',{status:404}));
+          }
+          return window.__qaOriginalFetch.call(window,resource,init);
+        };
+      });
       await page.locator('main button.option').nth(1).click();
-      await page.getByText('La nueva narración todavía no está publicada',{exact:false}).waitFor();
+      await page.waitForFunction(()=>!academyLoading&&academyAudioTopic===1);
+      const missingAudio=await page.evaluate(()=>({calls:window.__qaMissingAudioCalls,status:document.getElementById('academy-audio-status').textContent,blob:!!academyAudioBlob}));
+      assert.equal(missingAudio.calls.length,2,JSON.stringify(missingAudio));
+      assert.equal(missingAudio.calls[1],'https://raw.githubusercontent.com');
+      assert.equal(missingAudio.blob,false);
+      assert.match(missingAudio.status,/La nueva narración todavía no está publicada/);
       assert.ok(await page.getByRole('button',{name:'▶ Reproducir',exact:true}).isDisabled());
       assert.ok(await page.getByRole('button',{name:'Guardar offline',exact:true}).isDisabled());
       assert.ok(await page.getByRole('button',{name:'Reintentar',exact:true}).isVisible());
       await page.getByRole('button',{name:'Cerrar reproductor',exact:true}).click();
-      await page.unroute('**/audio/neural-v1/tema-02.mp3');
+      await page.evaluate(()=>{window.fetch=window.__qaOriginalFetch;delete window.__qaOriginalFetch;delete window.__qaMissingAudioCalls;});
       await page.evaluate(async()=>{await caches.delete('opositor-audio-neural-v1')});
 
       await page.getByRole('button',{name:'Volver al manual',exact:true}).click();
