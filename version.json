@@ -1,10 +1,10 @@
 {
-  "version": "6.6",
-  "build": 94,
+  "version": "6.6.1",
+  "build": 95,
   "changes": [
-    "80 nuevas preguntas razonadas sobre tráfico desde 6.5; 1253 totales y 103 unidades",
-    "Denuncias, maniobras, adelantamientos, estacionamiento, velocidad y separación",
-    "Interfaz, barra inferior, Spotify, audios y datos conservados",
+    "760 nuevas preguntas razonadas desde 6.6; 2013 preguntas y 141 unidades",
+    "Tráfico, Código Penal, procedimiento administrativo, régimen local, seguridad ciudadana, violencia de género y enjuiciamiento criminal",
+    "Conserva datos, interfaz, audios y Spotify; banco adicional disponible sin conexión",
     "Auditoría jurídica independiente y bancos municipales pendientes"
   ]
 }
