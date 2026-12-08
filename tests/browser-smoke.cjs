@@ -23,6 +23,11 @@ const reports = [];
         reports.push({browser:name,view,violations:result.violations.map(v=>({id:v.id,impact:v.impact,description:v.description,nodes:v.nodes.map(n=>n.target)}))});
       };
       assert.equal(await page.locator('.premium-hero').count(),1);
+      assert.equal(await page.locator('.campus-dashboard-hero').count(),1);
+      assert.equal(await page.locator('link[href="media/campus-approved.css?v=92"]').count(),1);
+      assert.equal(await page.locator('.campus-progress-card progress').getAttribute('max'),'40');
+      assert.equal(await page.locator('.campus-progress-card progress').getAttribute('value'),'0');
+      assert.ok(await page.evaluate(()=>{let a=document.querySelector('.campus-quick'),b=document.querySelector('.campus-progress-card'),c=document.querySelector('.campus-next-step');return !!(a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(b.compareDocumentPosition(c)&Node.DOCUMENT_POSITION_FOLLOWING)}));
       const daily=page.locator('[aria-label="Tu jornada personalizada"]');
       await daily.getByRole('heading',{name:'Tu siguiente paso',exact:true}).waitFor();
       assert.equal(await daily.getByRole('button',{name:/Estudiar tema /}).count(),1);
@@ -43,7 +48,20 @@ const reports = [];
       assert.ok(await page.locator('#campus-home-more').evaluate(el=>!el.open));
       assert.ok(await page.locator('#campus-daily-more').evaluate(el=>!el.open));
       assert.equal(await page.locator('.campus-quick button').count(),2);
-      await audit('Inicio compacto');
+      for(const size of [{width:320,height:568},{width:390,height:844},{width:768,height:1024}]){
+        await page.setViewportSize(size);
+        const visuals=await page.evaluate(()=>{
+          const hero=document.querySelector('.campus-hero-compact .hero-photo');
+          const shortcuts=[...document.querySelectorAll('.campus-quick-photo')];
+          return {hero:hero.getBoundingClientRect().height>0&&getComputedStyle(hero).backgroundImage.includes('police-promotion.webp'),shortcuts:shortcuts.map(x=>({image:getComputedStyle(x,'::before').backgroundImage,height:x.getBoundingClientRect().height})),overflow:document.documentElement.scrollWidth>window.innerWidth+1,nav:document.querySelectorAll('nav button').length};
+        });
+        assert.ok(visuals.hero&&!visuals.overflow&&visuals.nav===6&&visuals.shortcuts.length===2&&visuals.shortcuts[0].image.includes('study.webp')&&visuals.shortcuts[1].image.includes('exam.webp')&&visuals.shortcuts.every(x=>x.height>=44),JSON.stringify(visuals));
+      }
+      await page.setViewportSize({width:390,height:844});
+      await audit('Inicio compacto con fotografías');
+      await page.getByRole('button',{name:'Test por tema',exact:true}).click();
+      await page.getByRole('heading',{name:'Práctica por tema',exact:true}).waitFor();
+      await page.locator('nav').getByRole('button',{name:'Inicio',exact:true}).click();
       await page.locator('#campus-home-more > summary').click();
       assert.equal(await page.locator('.gallery-action').count(),4);
       assert.equal(await page.locator('.gallery-links').count(),4);
