@@ -388,3 +388,7 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 - Se valida la estructura guardada al arrancar (incluidos campos opcionales conocidos); una copia corrupta permanece intacta y exportable, sin borrado automático. Los datos antiguos parciales se combinan con valores iniciales antes de validar.
 - Escritura condicionada a la copia exacta leída o guardada por esta sesión; aviso visible ante cambios externos, errores de cuota o acceso. Se conserva en memoria el progreso no escrito y se ofrece exportación de sesión y copia almacenada. No se realiza fusión automática ni se garantiza atomicidad entre escrituras estrictamente simultáneas; la recomendación es trabajar en una sola pestaña. Restaurar requiere confirmación y no sobrescribe una modificación externa.
 - Se mantiene la clave mpa-campus y el esquema de datos. Se bloquea la actualización manual si hay cambios sin guardar. Las pruebas nuevas de Chromium/WebKit simulan dos páginas, cuota, recuperación y datos inválidos. Pendiente CI, prueba de restauración real y dispositivos físicos.
+
+## 6.9.5 — Reintento de guardado (build 116)
+- Si una escritura falla y la sesión conserva cambios en memoria, el aviso ofrece «Reintentar guardado». El reintento conserva la comprobación de conflictos, de modo que no sobrescribe una copia modificada en otra pestaña.
+- La prueba de cuota verifica que el botón guarda la sesión cuando vuelve a haber espacio.
