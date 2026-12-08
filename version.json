@@ -1,10 +1,10 @@
 {
-  "version": "6.1",
-  "build": 86,
+  "version": "6.2-rc1",
+  "build": 87,
   "changes": [
-    "Profesor Sereno: 40 nuevas narraciones de síntesis en español de España",
-    "75 minutos de audio; MP3 verificados mediante SHA-256 y decodificación completa",
-    "Nueva ruta de audio y caché independiente: vuelve a descargar los temas que quieras escuchar sin conexión",
-    "Se conserva el progreso de estudio y los contenidos de la versión 6.0; auditoría jurídica exhaustiva y prueba en iPhone físico pendientes"
+    "240 ejercicios originales de inglés B1, incluidos 12 textos de comprensión lectora",
+    "Comprobación de actualizaciones con estado persistente al navegar, recuperación de errores y control de versiones obsoletas",
+    "Se mantienen los 40 audios Profesor Sereno, el progreso local y la descarga offline",
+    "Candidata de desarrollo; revisión jurídica exhaustiva pendiente"
   ]
 }
