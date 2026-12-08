@@ -300,8 +300,9 @@ const reports = [];
       assert.match(await page.locator('main').innerText(),/1 \/ 8/);
       await page.locator('nav').getByRole('button',{name:'Entreno',exact:true}).click();
       await page.getByRole('button',{name:'Personalidad · 160 afirmaciones / 35 minutos',exact:true}).click();
-      assert.equal(await page.evaluate(()=>new Set(personalityPrompts).size),160);
+      assert.equal(await page.evaluate(()=>new Set(personalityPrompts).size),320);
       await page.getByRole('button',{name:'Comenzar 35 minutos',exact:true}).click();
+      assert.equal(await page.evaluate(()=>new Set(personalityRun.items).size),160);
       assert.match(await page.locator('main').innerText(),/Pregunta 1 de 160/);
       await page.getByRole('button',{name:'De acuerdo',exact:true}).click();
       assert.match(await page.locator('main').innerText(),/Pregunta 2 de 160/);
@@ -338,8 +339,8 @@ const reports = [];
       await audit('Simulacro cultural resultado');
       await page.locator('nav').getByRole('button',{name:'Entreno',exact:true}).click();
       assert.equal(await page.locator('#psy-mode optgroup').count(),5);
-      assert.equal(await page.locator('#psy-mode option').count(),26);
-      for(const mode of ['15','16','17','18','19','24']){
+      assert.equal(await page.locator('#psy-mode option').count(),41);
+      for(const mode of ['15','16','17','18','19','24','31','32','33','36','39']){
         await page.locator('#psy-mode').selectOption(mode);
         await page.getByRole('button',{name:'Nuevo ejercicio',exact:true}).click();
         assert.equal(await page.locator('#psy .psych-visual-option svg').count(),4);
