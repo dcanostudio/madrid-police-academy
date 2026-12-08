@@ -1,9 +1,9 @@
 {
-  "version": "6.6.3",
-  "build": 98,
+  "version": "6.6.4",
+  "build": 99,
   "changes": [
-    "2093 preguntas y 145 unidades; 40 preguntas adicionales sobre Ley 40/2015, arts. 8–14 y 23–36",
-    "Mantiene el configurador plegable de Spotify y los identificadores de preguntas existentes",
-    "Pendiente auditoría jurídica independiente y ampliación de bancos municipales"
+    "2133 preguntas y 147 unidades; 40 nuevas sobre convenios y relaciones interadministrativas (Ley 40/2015, arts. 47–52 y 140–149)",
+    "Sin cambios en la interfaz ni identificadores previos",
+    "Auditoría jurídica independiente y bancos municipales pendientes"
   ]
 }
