@@ -326,11 +326,11 @@ body[data-page="Estudio"] .campus-study-entry button{margin:5px 0;font-size:15px
 .campus-fold summary:focus-visible{outline:2px solid #f0cc85;outline-offset:3px}
 
 /* Dashboard 6.4.2: approved composition, using repository image files. */
-body[data-page="Inicio"]>header{display:none}
+body[data-page="Inicio"]>header{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;padding:0!important;margin:-1px!important;border:0!important;clip-path:inset(50%);white-space:nowrap}
 body[data-page="Inicio"] main{padding-top:calc(10px + env(safe-area-inset-top));max-width:760px}
 .campus-dashboard-hero{position:relative;display:grid!important;grid-template-columns:1fr!important;isolation:isolate;border-radius:20px;overflow:hidden;min-height:190px!important;background:#0b2138!important;border:1px solid #58728b;margin:0 0 14px}
 .campus-dashboard-hero .hero-photo{position:absolute!important;inset:0;height:100%!important;width:100%;background-image:url('./media/police-promotion.webp');background-size:cover;background-position:75% 42%}
-.campus-dashboard-hero .hero-photo:after{background:linear-gradient(90deg,#081b30 0%,#081b30f0 30%,#081b3099 62%,#081b3033 100%)}
+.campus-dashboard-hero .hero-photo:after{background:linear-gradient(90deg,#081b30 0%,#081b30f7 32%,#081b30d9 62%,#081b3033 100%)}
 .campus-dashboard-hero .hero-copy{z-index:1;align-self:center;max-width:76%;padding:20px 16px!important;background:none}
 .campus-hero-brand{display:flex;flex-direction:column;align-items:flex-start;gap:6px;color:#fff;font-size:clamp(25px,7vw,42px);line-height:1.1;font-weight:850;letter-spacing:-.7px}
 .campus-hero-brand img{width:44px;height:44px;object-fit:contain}
@@ -363,4 +363,4 @@ body[data-page="Inicio"] main>h2{font-size:clamp(22px,6vw,29px);line-height:1.18
 .campus-next-step .primary{min-height:46px}
 @media(min-width:700px){.campus-dashboard-hero{min-height:240px!important}.campus-dashboard-hero .hero-copy{max-width:60%;padding:28px!important}.campus-quick-copy{padding:15px}.campus-quick-arrow{width:25px}}
 @media(prefers-reduced-motion:reduce){.campus-dashboard-hero,.campus-quick{animation:none!important}}
-</style><header><img class="emblem" src="emblem.svg" alt="Emblema de Policía Municipal de Madrid, referencia de estudio"><small>DCANOSTUDIO · CAMPUS</small><h1>Opositor Pro</h1><span class="brand-subtitle">Policía Local · Comunidad de Madrid</span><small>Academia independiente · Edición 6.4.2 · No oficial</small></header><main id="m"></main><nav id="nav" aria-label="Navegación principal"></nav><script src="app.js?v=92"></script></html>
+</style><header><img class="emblem" src="emblem.svg" alt="Emblema de Policía Municipal de Madrid, referencia de estudio"><small>DCANOSTUDIO · CAMPUS</small><h1>Opositor Pro</h1><span class="brand-subtitle">Policía Local · Comunidad de Madrid</span><small>Academia independiente · Edición 6.4.2 · No oficial</small></header><main id="m"></main><nav id="nav" aria-label="Navegación principal"></nav><link rel="stylesheet" href="media/campus-approved.css?v=92"><script src="app.js?v=92"></script></html>

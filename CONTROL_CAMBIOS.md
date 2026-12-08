@@ -264,3 +264,5 @@ Estado: implementado en v5.3 por autorización posterior; validación final pend
 ## 6.4.2 — Inicio según composición aprobada
 - Portada integrada con marca Opositor Pro, tarjetas ilustradas, progreso calculado a partir de didacticRead (40 temas), siguiente paso y audio. Sin valores de demostración ni nuevos botones en la barra inferior.
 - Se conservan fotografías originales como respaldo. Las tres fotografías seleccionadas por el usuario requieren incorporación de archivos y confirmación de sus derechos de publicación; no se atribuyen licencias no verificadas. No se altera el banco teórico de 886 preguntas. QA pendiente.
+
+- Se añade media/campus-approved.css como punto de extensión local, cacheado para uso sin conexión. El archivo actual no contiene las imágenes externas seleccionadas; se mantienen las fotografías previamente acreditadas. La portada conserva el encabezado semántico para lectores de pantalla.

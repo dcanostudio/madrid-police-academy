@@ -951,7 +951,7 @@ function simplifyCampusView(){
      hero.querySelector('.hero-copy button')?.remove();
      const copy=hero.querySelector('.hero-copy');
      if(copy){
-       const brand=document.createElement('div');brand.className='campus-hero-brand';
+       const brand=document.createElement('div');brand.className='campus-hero-brand';brand.setAttribute('aria-hidden','true');
        const emblem=document.createElement('img');emblem.src='emblem.svg';emblem.alt='';brand.append(emblem);
        const title=document.createElement('span');title.append('Opositor ');const pro=document.createElement('b');pro.textContent='Pro';title.append(pro);brand.append(title);copy.prepend(brand);
        const old=copy.querySelector('small:not(:last-child)');if(old)old.textContent='DCANOSTUDIO · ACADEMIA INDEPENDIENTE';
