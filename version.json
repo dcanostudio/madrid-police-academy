@@ -1,9 +1,10 @@
 {
-  "version": "5.28",
-  "build": 84,
+  "version": "6.0-rc1",
+  "build": 85,
   "changes": [
-    "Reproductor con botón Reproducir/Pausar independiente",
-    "Validación del MP3 y verificación de copia local",
-    "Estado de publicación, reintento y acceso alternativo al audio"
+    "Ampliación inicial de los 40 temas del programa",
+    "Mi jornada personalizada y mapa de conocimientos",
+    "120 ejercicios de inglés B1 y familiarización de personalidad con 160 afirmaciones",
+    "Candidata de desarrollo: auditoría jurídica y pruebas de publicación pendientes"
   ]
 }

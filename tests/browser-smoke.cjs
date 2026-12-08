@@ -23,6 +23,13 @@ const reports = [];
         reports.push({browser:name,view,violations:result.violations.map(v=>({id:v.id,impact:v.impact,description:v.description,nodes:v.nodes.map(n=>n.target)}))});
       };
       assert.equal(await page.locator('.premium-hero').count(),1);
+      const daily=page.locator('[aria-label="Tu jornada personalizada"]');
+      await daily.getByRole('heading',{name:'Tu siguiente paso',exact:true}).waitFor();
+      assert.equal(await daily.getByRole('button',{name:/Estudiar tema /}).count(),1);
+      await daily.getByRole('button',{name:/Estudiar tema /}).click();
+      await page.getByText('Conceptos explicados',{exact:true}).waitFor();
+      await page.locator('nav').getByRole('button',{name:'Inicio',exact:true}).click();
+      await daily.getByRole('heading',{name:'Tu siguiente paso',exact:true}).waitFor();
       assert.equal(await page.locator('.tile .tile-image').count(),4);
       assert.equal(await page.locator('.photo-strip img').count(),4);
       const backgrounds=await page.locator('.tile-image').evaluateAll(els=>els.map(el=>getComputedStyle(el).backgroundImage));
@@ -130,10 +137,33 @@ const reports = [];
       await audit('Práctica focalizada');
       const adaptive=await page.evaluate(()=>{let i=0;recordQuestion(i,false);let due=s.questionHistory[i].due;let pending=questionNeedsReview(s.questionHistory[i]);recordQuestion(i,true);recordQuestion(i,true);return {pending,due,cleared:!questionNeedsReview(s.questionHistory[i]),future:s.questionHistory[i].due>Date.now(),daily:s.dailyQuestions[localStudyDate()].attempts,questions:questions.length,modules:legalModules.length};});
       assert.ok(adaptive.pending&&adaptive.cleared&&adaptive.future&&adaptive.daily>=3);
-      assert.equal(adaptive.questions,532);
-      assert.equal(adaptive.modules,41);
+      assert.equal(adaptive.questions,716);
+      assert.equal(adaptive.modules,81);
+      assert.deepEqual(await page.evaluate(()=>remainingV6Modules.map(x=>x.topic+1)),Array.from({length:28},(_,i)=>i+13));
+      assert.equal(await page.evaluate(()=>remainingV6Modules.reduce((sum,x)=>sum+x.questions.length,0)),84);
+      assert.equal(await page.evaluate(()=>remainingV6Modules.reduce((sum,x)=>sum+x.notes.length,0)),84);
+      assert.ok(await page.evaluate(()=>moduleQuestionIds.slice(53).flat().every((id,i)=>id===632+i)));
+      assert.ok(await page.evaluate(()=>syllabusModules.every(ids=>ids.length>0)));
+      assert.ok(await page.evaluate(()=>questions.every(q=>Array.isArray(q[1])&&q[1].length===3&&Number.isInteger(q[2])&&q[2]>=0&&q[2]<3)));
+      assert.deepEqual(await page.evaluate(()=>policeV6Modules.map(x=>x.topic)),[8,9,10,11]);
+      assert.equal(await page.evaluate(()=>policeV6Modules.reduce((sum,x)=>sum+x.questions.length,0)),32);
+      assert.equal(await page.evaluate(()=>policeV6Modules.reduce((sum,x)=>sum+x.notes.length,0)),20);
+      assert.ok(await page.evaluate(()=>moduleQuestionIds.slice(49,53).flat().every((id,i)=>id===600+i)));
+      assert.deepEqual(await page.evaluate(()=>administrativeV6Modules.map(x=>x.topic)),[3,4,5,6,7]);
+      assert.equal(await page.evaluate(()=>administrativeV6Modules.reduce((sum,x)=>sum+x.questions.length,0)),30);
+      assert.equal(await page.evaluate(()=>administrativeV6Modules.reduce((sum,x)=>sum+x.notes.length,0)),25);
+      assert.ok(await page.evaluate(()=>moduleQuestionIds.slice(44,49).flat().every((id,i)=>id===570+i)));
+      assert.deepEqual(await page.evaluate(()=>constitutionalV6Modules.map(x=>x.topic)),[0,1,2]);
+      assert.equal(await page.evaluate(()=>constitutionalV6Modules.reduce((sum,x)=>sum+x.questions.length,0)),38);
+      assert.equal(await page.evaluate(()=>constitutionalV6Modules.reduce((sum,x)=>sum+x.notes.length,0)),18);
+      assert.ok(await page.evaluate(()=>constitutionalV6Modules.every(x=>x.questions.every(q=>q[1].length===3&&q[2]>=0&&q[2]<3&&q[3].startsWith('CE art')))));
+      assert.ok(await page.evaluate(()=>moduleQuestionIds.slice(41,44).flat().every((id,i)=>id===532+i)));
       assert.equal(await page.evaluate(()=>syllabusModules.filter(x=>x.length).length),40);
-      assert.equal(await page.evaluate(()=>languageDrills.length),88);
+      assert.equal(await page.evaluate(()=>languageDrills.length),120);
+      assert.equal(await page.evaluate(()=>didacticFlashcards.reduce((sum,cards)=>sum+cards.length,0)),160);
+      assert.ok(await page.evaluate(()=>didacticFlashcards.length===40&&didacticFlashcards.every(cards=>cards.length===4)));
+      assert.ok(await page.evaluate(()=>languageDrills.every(x=>x[0]==='EN'&&x[2].length===3&&Number.isInteger(x[3])&&x[3]>=0&&x[3]<3)));
+      assert.equal(await page.evaluate(()=>new Set(languageDrills.map(x=>x[1])).size),120);
       await page.evaluate(()=>syllabusPracticePage());
       assert.equal(await page.locator('main button.option').count(),40);
       await page.locator('main button.option').nth(3).click();
@@ -177,6 +207,10 @@ const reports = [];
       assert.ok(await page.getByRole('button',{name:'Guía de cobertura · 40 temas',exact:true}).isVisible());
       await page.getByRole('button',{name:'Guía de cobertura · 40 temas',exact:true}).click();
       assert.equal(await page.locator('main details > summary').count(),40);
+      await page.getByRole('button',{name:'Ver cobertura y conocimientos por tema',exact:true}).click();
+      assert.equal(await page.locator('main section').count(),40);
+      assert.equal(await page.locator('main progress').count(),40);
+      await page.getByRole('button',{name:'Volver al programa',exact:true}).click();
       await page.getByRole('button',{name:'Abrir manual didáctico · 40 temas',exact:true}).click();
       assert.equal(await page.locator('main button.option').count(),40);
       await page.locator('nav').getByRole('button',{name:'Inicio',exact:true}).click();
@@ -207,22 +241,40 @@ const reports = [];
       assert.match(await page.locator('#academy-audio-status').innerText(),/Audio guardado/);
       await page.getByRole('button',{name:'Cerrar reproductor',exact:true}).click();
       await page.unroute('**/audio/neural-v1/tema-01.mp3');
-      await page.route('**/audio/neural-v1/tema-02.mp3',route=>route.fulfill({status:404,headers:{'Access-Control-Allow-Origin':'*'},body:'not found'}));
+      // Deterministic failure at the Fetch boundary, not dependent on live GitHub/CDN
+      // or browser-specific interception of cross-origin requests. Both routes must fail.
+      await page.evaluate(()=>{
+        window.__qaMissingAudioCalls=[];
+        window.__qaOriginalFetch=window.fetch;
+        window.fetch=function(resource,init){
+          const target=new URL(typeof resource==='string'?resource:resource.url,location.href);
+          if(target.pathname.endsWith('/audio/neural-v1/tema-02.mp3')){
+            window.__qaMissingAudioCalls.push(target.origin);
+            return Promise.resolve(new Response('not found',{status:404}));
+          }
+          return window.__qaOriginalFetch.call(window,resource,init);
+        };
+      });
       await page.locator('main button.option').nth(1).click();
-      await page.getByText('La nueva narración todavía no está publicada',{exact:false}).waitFor();
+      await page.waitForFunction(()=>!academyLoading&&academyAudioTopic===1);
+      const missingAudio=await page.evaluate(()=>({calls:window.__qaMissingAudioCalls,status:document.getElementById('academy-audio-status').textContent,blob:!!academyAudioBlob}));
+      assert.equal(missingAudio.calls.length,2,JSON.stringify(missingAudio));
+      assert.equal(missingAudio.calls[1],'https://raw.githubusercontent.com');
+      assert.equal(missingAudio.blob,false);
+      assert.match(missingAudio.status,/La nueva narración todavía no está publicada/);
       assert.ok(await page.getByRole('button',{name:'▶ Reproducir',exact:true}).isDisabled());
       assert.ok(await page.getByRole('button',{name:'Guardar offline',exact:true}).isDisabled());
       assert.ok(await page.getByRole('button',{name:'Reintentar',exact:true}).isVisible());
       await page.getByRole('button',{name:'Cerrar reproductor',exact:true}).click();
-      await page.unroute('**/audio/neural-v1/tema-02.mp3');
+      await page.evaluate(()=>{window.fetch=window.__qaOriginalFetch;delete window.__qaOriginalFetch;delete window.__qaMissingAudioCalls;});
       await page.evaluate(async()=>{await caches.delete('opositor-audio-neural-v1')});
 
       await page.getByRole('button',{name:'Volver al manual',exact:true}).click();
       for(const i of [0,7,15,19,31,39]){
         await page.locator('main button.option').nth(i).click();
         assert.equal(await page.locator('main .didactic-concept').count(),3);
-        assert.equal(await page.locator('main .didactic-card').count(),2);
-        assert.equal(await page.locator('main .recall-mic').count(),3);
+        assert.equal(await page.locator('main .didactic-card').count(),4);
+        assert.equal(await page.locator('main .recall-mic').count(),5);
         const typed=page.locator('main .recall-card textarea').first();
         await typed.fill('Mi respuesta de recuperación activa');
         assert.equal(await typed.inputValue(),'Mi respuesta de recuperación activa');
@@ -265,6 +317,20 @@ const reports = [];
       await page.getByRole('button',{name:'Practicar 8 preguntas',exact:true}).click();
       assert.match(await page.locator('main').innerText(),/1 \/ 8/);
       await page.locator('nav').getByRole('button',{name:'Entreno',exact:true}).click();
+      await page.getByRole('button',{name:'Personalidad · 160 afirmaciones / 35 minutos',exact:true}).click();
+      assert.equal(await page.evaluate(()=>new Set(personalityPrompts).size),320);
+      await page.getByRole('button',{name:'Comenzar 35 minutos',exact:true}).click();
+      assert.equal(await page.evaluate(()=>new Set(personalityRun.items).size),160);
+      assert.match(await page.locator('main').innerText(),/Pregunta 1 de 160/);
+      await page.getByRole('button',{name:'De acuerdo',exact:true}).click();
+      assert.match(await page.locator('main').innerText(),/Pregunta 2 de 160/);
+      await page.getByRole('button',{name:'Anterior',exact:true}).click();
+      assert.equal(await page.getByRole('button',{name:'De acuerdo',exact:true}).getAttribute('aria-pressed'),'true');
+      page.once('dialog',d=>d.accept());
+      await page.getByRole('button',{name:'Finalizar cuestionario',exact:true}).click();
+      assert.match(await page.locator('main').innerText(),/1 de 160 afirmaciones respondidas/);
+      assert.equal(await page.evaluate(()=>personalityRun===null&&!JSON.stringify(s).includes('personalityRun')),true);
+      await page.getByRole('button',{name:'Volver a entrenamiento',exact:true}).click();
       await page.getByRole('button',{name:'Inglés B1',exact:true}).click();
       assert.equal(await page.getByRole('button',{name:/Francés/}).count(),0);
       await page.getByRole('button',{name:/Empezar inglés/}).click();
@@ -291,8 +357,8 @@ const reports = [];
       await audit('Simulacro cultural resultado');
       await page.locator('nav').getByRole('button',{name:'Entreno',exact:true}).click();
       assert.equal(await page.locator('#psy-mode optgroup').count(),5);
-      assert.equal(await page.locator('#psy-mode option').count(),26);
-      for(const mode of ['15','16','17','18','19','24']){
+      assert.equal(await page.locator('#psy-mode option').count(),41);
+      for(const mode of ['15','16','17','18','19','24','31','32','33','36','39']){
         await page.locator('#psy-mode').selectOption(mode);
         await page.getByRole('button',{name:'Nuevo ejercicio',exact:true}).click();
         assert.equal(await page.locator('#psy .psych-visual-option svg').count(),4);
@@ -318,7 +384,7 @@ const reports = [];
       }
       await audit('Psicotécnico visual');
       const backupChecks=await page.evaluate(()=>{
-        let valid=true;for(let mode=0;mode<25;mode++){for(let j=0;j<20;j++){const x=psychExtended(mode);if(x.display&&safePsychMarkup(x.display)===null)valid=false;if(x.visualChoices?.some(v=>safePsychMarkup(v)===null))valid=false;}}
+        let valid=psychModes.length===40&&new Set(psychDimensions.flatMap(d=>d.ids)).size===40&&psychDimensions.flatMap(d=>d.ids).length===40;for(let mode=0;mode<40;mode++){for(let j=0;j<30;j++){const x=psychExtended(mode);if(x.type!==mode||x.choices.length!==4||new Set(x.choices).size!==4||!x.choices.includes(x.sol)||!x.why)valid=false;if(x.display&&safePsychMarkup(x.display)===null)valid=false;if(x.visualChoices?.some(v=>safePsychMarkup(v)===null))valid=false;}}
         const malformed=JSON.parse(JSON.stringify(s));malformed.questionHistory={bad:{attempts:1,correct:2}};
         let prototypeRejected=false;try{safeStateParse('{"__proto__":{"bad":1}}')}catch{prototypeRejected=true}
         return {valid,backup:validateBackup(JSON.parse(JSON.stringify(s))),bad:!validateBackup(malformed),prototypeRejected,script:safePsychMarkup('<svg><script>alert(1)</script></svg>')===null,event:safePsychMarkup('<svg onload="alert(1)"></svg>')===null,foreign:safePsychMarkup('<svg><foreignObject><div>test</div></foreignObject></svg>')===null};
