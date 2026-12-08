@@ -1,9 +1,9 @@
 {
-  "version": "6.8.2",
-  "build": 109,
+  "version": "6.8.3",
+  "build": 110,
   "changes": [
-    "Revisión documental de las 28 referencias restantes señaladas en el primer informe; las referencias de índices y anexos se mantienen como tales",
-    "Se conservan 3000 preguntas, 196 unidades, respuestas, identificadores, diseño e historial",
-    "45 referencias iniciales documentadas; continúa pendiente la auditoría individual jurídica y pedagógica del banco completo"
+    "Nueve casos guiados adicionales en los temas 13, 15 y 17 de Madrid capital, con solución razonada y fuente oficial",
+    "Se conservan 3000 preguntas teóricas, 196 unidades, diseño, datos y simulacros",
+    "Los casos son material didáctico complementario, no preguntas de examen ni auditoría jurídica completa"
   ]
 }
