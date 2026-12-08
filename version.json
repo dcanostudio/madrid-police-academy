@@ -1,9 +1,9 @@
 {
-  "version": "6.9.0",
-  "build": 111,
+  "version": "6.9.1",
+  "build": 112,
   "changes": [
-    "Simulacros psicotécnicos con 85 ejercicios sin repeticiones idénticas: 16 ordinarios y una reserva por cada una de las cinco aptitudes",
-    "Selección equilibrada de las 40 modalidades, con deducciones lógicas variables y generación acotada; los borradores anteriores siguen siendo compatibles",
-    "Conserva 3000 preguntas teóricas, 196 unidades, diseño e historial; simulacros originales no homologados"
+    "150 ejercicios de inglés B1 (+30), con explicaciones en todo el banco",
+    "Práctica focalizada de gramática, vocabulario y comunicación, comprensión lectora; sesión mixta y simulacros previos conservados",
+    "Hoja de ruta aprobada de la familia Opositor Pro, sin cambiar nombre ni identidad visual de la aplicación actual"
   ]
 }
