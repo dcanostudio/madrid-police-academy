@@ -492,7 +492,8 @@ const reports = [];
       await page.getByRole('button',{name:'Volver al manual',exact:true}).click();
       for(const i of [0,7,15,19,31,39]){
         await page.locator('main button.option').nth(i).click();
-        assert.equal(await page.locator('main .didactic-concept').count(),3);
+        assert.equal(await page.locator('main .didactic-concept').count(),i===15?6:3);
+        assert.equal(await page.getByRole('region',{name:'Casos guiados adicionales'}).locator('.didactic-concept').count(),i===15?3:0);
         assert.equal(await page.locator('main .didactic-card').count(),4);
         assert.equal(await page.locator('main .recall-mic').count(),5);
         const typed=page.locator('main .recall-card textarea').first();
