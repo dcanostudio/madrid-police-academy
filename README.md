@@ -68,3 +68,7 @@ La edición 5.11 añade dos unidades (espectáculos públicos y organización ju
 5.27: narración Piper es_ES-davefx-medium (dataset CC0, https://huggingface.co/rhasspy/piper-voices/blob/v1.0.0/es/es_ES/davefx/medium/MODEL_CARD). Nuevo directorio de audio y caché para evitar voz anterior. Generación y escucha real pendientes. 28 insignias de objetivos acumulativos locales, sin penalizar descansos; validación pendiente.
 
 5.28: reproductor con control explícito, validación de firma MP3, descarga local desde el mismo blob y verificación de copia. Si Pages no publica el archivo, se prueba el repositorio público directamente. Sin sustitución por la voz antigua. Pruebas nuevas con fixture MP3 y falta de archivo; generación neuronal pendiente.
+
+## 6.7.0 / candidato 6.7.1 — Banco de 3.000
+- 2.241 preguntas anteriores y 759 ejercicios complementarios de precisión normativa literal generados a partir de ocho corpus BOE de 07/12/2026. 196 unidades. El número no implica cobertura íntegra de 40 temas ni validez jurídica individual de todo el banco.
+- La 6.7.1 separa el entrenamiento literal del muestreo de simulacros nuevos. Acceso por Test > Práctica focalizada > Precisión normativa, y por unidades, temas y repaso adaptativo. Se preservan IDs, progreso y borradores. La aplicación sigue siendo una academia independiente de preparación complementaria.

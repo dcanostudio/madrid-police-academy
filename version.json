@@ -1,9 +1,9 @@
 {
-  "version": "6.7.0",
-  "build": 105,
+  "version": "6.7.1",
+  "build": 106,
   "changes": [
-    "3000 preguntas y 196 unidades; 759 ejercicios adicionales de precisión normativa literal sobre ocho leyes",
-    "Se conservan las 2241 preguntas previas y sus identificadores; no se modifican interfaz, audio o Spotify",
-    "Ejercicios literales generados a partir de corpus BOE de 07/12/2026; pendientes revisión jurídica y pedagógica independientes, cobertura municipal y pruebas físicas"
+    "3000 preguntas y 196 unidades; sin modificar los enunciados ni sus identificadores",
+    "Práctica focalizada de precisión normativa; los 759 ejercicios literales complementarios quedan fuera de los nuevos simulacros y siguen disponibles en el estudio y repaso",
+    "Pruebas de partición, integridad, simulacros y accesibilidad; auditoría jurídica y pedagógica independiente y cobertura municipal pendientes"
   ]
 }
