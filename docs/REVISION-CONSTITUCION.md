@@ -22,4 +22,4 @@ Los pares 32/556, 33/557, 242/564, 243/563 y 244/537 evalúan prácticamente la 
 - [Estatuto Básico del Empleado Público, art. 55](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a55)
 - [Ley de Enjuiciamiento Criminal, art. 757](https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036#a757) y [art. 795](https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036#a795)
 
-La revisión de este lote queda registrada. Las observaciones de redacción y variedad se reservan para la edición del banco.
+La revisión de este lote queda registrada. Se han precisado los enunciados o explicaciones de las preguntas 240, 242, 538, 539, 546, 654 y 655. Se mantienen los identificadores, las opciones, su orden y la clave correcta de las 3.000 preguntas. Los cinco pares de contenido similar quedan identificados para una futura ampliación.
