@@ -1,6 +1,6 @@
 // Each build installs a coherent offline snapshot before it can control pages.
-const BUILD=120,CACHE='mpa-campus-89',PREVIOUS='mpa-campus-88';
-const FILES=['./','./index.html','./theory-v661.js?v=120','./app.js?v=120','./media/campus-approved.css?v=120','./manifest.webmanifest','./icon.svg','./emblem.svg','./notices.json','./constitution.json','./leyes/index.json','./leyes/codigo-penal.json','./leyes/procedimiento.json','./leyes/regimen-local.json','./leyes/seguridad-ciudadana.json','./leyes/fuerzas-seguridad.json','./leyes/riesgos-laborales.json','./leyes/coordinacion-madrid.json','./leyes/disciplina.json','./leyes-ampliadas/index.json','./leyes-ampliadas/estatuto-madrid.json','./leyes-ampliadas/capitalidad.json','./leyes-ampliadas/igualdad.json','./leyes-ampliadas/violencia-genero.json','./leyes-ampliadas/derechos-lgtbi.json','./leyes-ampliadas/trafico.json','./leyes-ampliadas/circulacion.json','./leyes-ampliadas/extranjeria.json','./media/police-promotion.webp','./media/athletics.webp','./media/police-traffic.webp','./media/police-vehicle.webp','./media/police-uniform.webp','./media/exam.webp','./media/logic.webp','./media/study.webp','./media/runner.webp','./media/credits.json'];
+const BUILD=121,CACHE='mpa-campus-90',PREVIOUS='mpa-campus-89';
+const FILES=['./','./index.html','./theory-v661.js?v=121','./app.js?v=121','./media/campus-approved.css?v=121','./manifest.webmanifest','./icon.svg','./emblem.svg','./notices.json','./constitution.json','./leyes/index.json','./leyes/codigo-penal.json','./leyes/procedimiento.json','./leyes/regimen-local.json','./leyes/seguridad-ciudadana.json','./leyes/fuerzas-seguridad.json','./leyes/riesgos-laborales.json','./leyes/coordinacion-madrid.json','./leyes/disciplina.json','./leyes-ampliadas/index.json','./leyes-ampliadas/estatuto-madrid.json','./leyes-ampliadas/capitalidad.json','./leyes-ampliadas/igualdad.json','./leyes-ampliadas/violencia-genero.json','./leyes-ampliadas/derechos-lgtbi.json','./leyes-ampliadas/trafico.json','./leyes-ampliadas/circulacion.json','./leyes-ampliadas/extranjeria.json','./media/police-promotion.webp','./media/athletics.webp','./media/police-traffic.webp','./media/police-vehicle.webp','./media/police-uniform.webp','./media/exam.webp','./media/logic.webp','./media/study.webp','./media/runner.webp','./media/credits.json'];
 const absolute=path=>new URL(path,self.registration.scope).href;
 async function installRelease(){
  try{
@@ -20,6 +20,7 @@ self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise
 self.addEventListener('message',e=>{if(e.data?.type==='OPOSITOR_BUILD'&&e.ports?.[0])e.ports[0].postMessage({build:BUILD})});
 self.addEventListener('fetch',e=>{
  const u=new URL(e.request.url);
+ if(u.href.startsWith(absolute('./policia-nacional/')))return;
  if(e.request.method!=='GET'||u.origin!==location.origin||!u.href.startsWith(self.registration.scope)||u.pathname.endsWith('/version.json')||u.pathname.includes('/audio/'))return;
  e.respondWith((async()=>{
   const cache=await caches.open(CACHE);
