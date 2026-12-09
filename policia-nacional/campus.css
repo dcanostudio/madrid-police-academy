@@ -389,3 +389,6 @@ nav button.active{background:#1758a5!important;color:white!important;border-bott
 .campus-quick-photo::before{background:linear-gradient(115deg,#102c53,#1758a5)!important}
 #quiz label{display:block;padding:.5rem}#quiz input,details input{width:auto}
 #quiz fieldset{margin:.8rem 0;border:1px solid var(--line);border-radius:12px}
+.campus-dashboard-hero{background:linear-gradient(90deg,#081c3cf7 0%,#081c3cdd 40%,#081c3c26 84%),url('./media/patrulla.webp') 65% 58%/cover!important}
+.campus-quick-Estudio::before{background:url('./media/entrada.webp') center 53%/cover!important}
+.campus-quick-Test::before{background:url('./media/academia.webp') center 49%/cover!important}
