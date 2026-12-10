@@ -1,0 +1,23 @@
+name: Edition artifact isolation QA
+on:
+  push:
+    branches: ['core/**', 'ediciones/**']
+    paths:
+      - 'core/**'
+      - scripts/build-edition.cjs
+      - tests/artifact-policy.cjs
+      - .github/workflows/edition-artifact-qa.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  isolated-artifact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Validate isolated distribution and build without deployment
+        run: |
+          node tests/distribution-policy.cjs
+          node tests/edition-core.cjs
+          node tests/artifact-policy.cjs

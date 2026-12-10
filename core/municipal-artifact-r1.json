@@ -1,0 +1,981 @@
+{
+  "edition": "policia-local",
+  "sourceCommit": "5c2e1ae64899f14c4d9bef7793d3a83b2a8cb46a",
+  "build": 121,
+  "version": "6.9.10",
+  "bytes": 102128014,
+  "files": [
+    {
+      "path": "app.js",
+      "sha": "3e06859c31a23541b5f532eb687050a762872583",
+      "size": 903439,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/index.json",
+      "sha": "11e17b023e9a6f85168842d33a341227a198bfc9",
+      "size": 5887,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/index.json",
+      "sha": "591a81f35929d969880b89ea15d13b4b5da2502f",
+      "size": 8229,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-01.mp3",
+      "sha": "151cca220da8ff9d6b4e2047493a6a09d4a4067a",
+      "size": 881900,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-02.mp3",
+      "sha": "935c7c31dff46186f2bfeb31d54a5d2dc6684fd4",
+      "size": 911084,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-03.mp3",
+      "sha": "c11084ac78a17bee00ea1cc7b0d8848e1a5b0b05",
+      "size": 956972,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-04.mp3",
+      "sha": "9e2bf56b93d87e162307df808dd1ee2fae6cb24d",
+      "size": 909932,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-05.mp3",
+      "sha": "c8651e7d8586e3f3f924e7bb1a7be7a95baca290",
+      "size": 717356,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-06.mp3",
+      "sha": "1c26a76644fb73c271f9cab54a172d9c1a95941f",
+      "size": 835244,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-07.mp3",
+      "sha": "404dc89ea1c77cbfbdcffd76a739e1cb8b40a9c8",
+      "size": 852524,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-08.mp3",
+      "sha": "3e9bdb2315e462af0cbb1564d0bb99b80120b1f8",
+      "size": 831596,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-09.mp3",
+      "sha": "f31093497d4250ab4bf2ac7107c83be606c14a4d",
+      "size": 850412,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-10.mp3",
+      "sha": "568195b4e2ef6dfaf9a5aa9e57a548e1ff5ecbf2",
+      "size": 782444,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-11.mp3",
+      "sha": "408b97fb692b0ccfe7aaa8c7e8f90fac1f510aaa",
+      "size": 753260,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-12.mp3",
+      "sha": "ed72a745975219381f175a98695fff30e64a10ff",
+      "size": 820076,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-13.mp3",
+      "sha": "04394fcf0b4d0b1652adb6e1f6be64b39c7bc0cf",
+      "size": 755756,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-14.mp3",
+      "sha": "a6ae1a0f62f0b62f407edf2ac1084a0b1b45f3ff",
+      "size": 742316,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-15.mp3",
+      "sha": "54e286f4189b44d18dfc9a8406c49b94224ddbfe",
+      "size": 743660,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-16.mp3",
+      "sha": "11b65d3a0a99920135d732de9f28accc94a5e1d6",
+      "size": 840428,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-17.mp3",
+      "sha": "8a8325d3685b8178316d1273d380ecbf96402ab8",
+      "size": 705068,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-18.mp3",
+      "sha": "b6e9ac693e074a64eaa01f15bae039d267e7f39a",
+      "size": 733292,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-19.mp3",
+      "sha": "1c9a41f54a79906c27bae5e3aae92ca1fba6965c",
+      "size": 841196,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-20.mp3",
+      "sha": "8e3922c51d662ee5ed872c3ab8c652a912695d71",
+      "size": 836012,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-21.mp3",
+      "sha": "a0dd0dfe07f5fe2de7b56fa5bd1dfe727cb4820d",
+      "size": 724652,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-22.mp3",
+      "sha": "819d2e665c7bd0ce577ec1a22ec439ec95691355",
+      "size": 662444,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-23.mp3",
+      "sha": "ee6afbd7f1c64e3e517c5daf0f25b16fd0a1c056",
+      "size": 800300,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-24.mp3",
+      "sha": "9f8e1f18f1d24e61eefa1c95a26c0b98d2e3868d",
+      "size": 779948,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-25.mp3",
+      "sha": "947c0213a9a786e50386a5d28e29945bd38a1a9b",
+      "size": 809324,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-26.mp3",
+      "sha": "e2e57ddcac9870d110806b8480e425df1c5c3774",
+      "size": 922412,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-27.mp3",
+      "sha": "15a32f1278cb4eb7c4b5be4bed469f27010e84a5",
+      "size": 796268,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-28.mp3",
+      "sha": "bba960a043f6138c397c06da212532736a786507",
+      "size": 812588,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-29.mp3",
+      "sha": "7d64ed4a727f745f464808aa235fa461a64b58bb",
+      "size": 778604,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-30.mp3",
+      "sha": "2ab88329ea09629f9862d9b0e34589dd06d13e88",
+      "size": 771692,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-31.mp3",
+      "sha": "12dcf32d7f6f20fea5d46d61a4761c980408e40f",
+      "size": 798764,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-32.mp3",
+      "sha": "b727c8d77a29dbd366cf89d41be69315634a46ad",
+      "size": 893612,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-33.mp3",
+      "sha": "cacfd30438367a571524f8eaed52a08237056e02",
+      "size": 780524,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-34.mp3",
+      "sha": "683471f4aeeeda193199d9117e0dfe0f6d5d925d",
+      "size": 746924,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-35.mp3",
+      "sha": "d47788cbbbe9d571921b582843e12d2577d2c39c",
+      "size": 846188,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-36.mp3",
+      "sha": "489954badaa01e9eb4adbffe2814cd0908805809",
+      "size": 715436,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-37.mp3",
+      "sha": "7f5acdba2c43da5eb26d1c6588c086f8315fcc04",
+      "size": 810092,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-38.mp3",
+      "sha": "f496e1d838325ca5bb00a5da63196e1242c8e395",
+      "size": 816812,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-39.mp3",
+      "sha": "894231b2f91bac68f26f6ae2df9807592d752a45",
+      "size": 795116,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/neural-v1/tema-40.mp3",
+      "sha": "5a7b6fb8cc69bd20e8d57c7d17c7c98b132ba78c",
+      "size": 838700,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/index.json",
+      "sha": "2b853da5358b6ec319a0b64743a0ad65f797324a",
+      "size": 21725,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-01.mp3",
+      "sha": "013c44f672f762ecca92e99939ef5f2b69fa75c6",
+      "size": 1001325,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-02.mp3",
+      "sha": "508919e56d7bd413c57863696ad09d40529c1aee",
+      "size": 1016877,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-03.mp3",
+      "sha": "60ac844d620f8ee9a49f61760263abbcfa882fc5",
+      "size": 987885,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-04.mp3",
+      "sha": "b4c16d717ce59be11134d8c5f692de7b51dbee8a",
+      "size": 962349,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-05.mp3",
+      "sha": "87f1e666c7ffed1b708530401a915b18ac71b1dd",
+      "size": 806829,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-06.mp3",
+      "sha": "c0fe1e64f9d61044a2d155ad2cdd9a883a3dffb2",
+      "size": 876717,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-07.mp3",
+      "sha": "62b51ce102ae43e6916be030a76c6dfa37c77e04",
+      "size": 941421,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-08.mp3",
+      "sha": "c04d34bc9f27d3b4384b0a48beb143ad268d6e5c",
+      "size": 944301,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-09.mp3",
+      "sha": "9dd5a9094ad48e6cc710fa2f454bf5de0a9463af",
+      "size": 964077,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-10.mp3",
+      "sha": "755c939a909546a578ff356cfa4330868ad5839e",
+      "size": 891309,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-11.mp3",
+      "sha": "cbda1de7f8a1ecd9170d30a71452e2d24cca29e0",
+      "size": 878445,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-12.mp3",
+      "sha": "f59050d536133765ac5e53f21f86452862ad21be",
+      "size": 906477,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-13.mp3",
+      "sha": "3f84ea04b94bf9a7e416ddbe8b82eda5464612a9",
+      "size": 871725,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-14.mp3",
+      "sha": "7222e5d54be461351da9616c1f81f954c253a1aa",
+      "size": 859245,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-15.mp3",
+      "sha": "720ecddb92e34131470cdd7a4b6ef5153756b1a1",
+      "size": 869997,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-16.mp3",
+      "sha": "9c6d2f0845f851ae61b7ad5df3f1cc2e02e79ad4",
+      "size": 938733,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-17.mp3",
+      "sha": "135e45502665a2eaf6d71e1a732158d85ea73acd",
+      "size": 821613,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-18.mp3",
+      "sha": "caeddc99ecd10d796a2e192c8cbed4941775f34d",
+      "size": 825837,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-19.mp3",
+      "sha": "a6df122a7e1212c3b768ed11a431920cccc95e1f",
+      "size": 925677,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-20.mp3",
+      "sha": "eb7459627f5d97d6d143f3b4d54bba5e7459df04",
+      "size": 915309,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-21.mp3",
+      "sha": "c53e3e5a502a57c5e5aed8ac36c32f5705a7fa22",
+      "size": 855597,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-22.mp3",
+      "sha": "642e95ced7f7cd89503fd8eb789d7b91b558a9a0",
+      "size": 762285,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-23.mp3",
+      "sha": "842d8db560f837a5c2d6c1976537732bd8284774",
+      "size": 902253,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-24.mp3",
+      "sha": "10dbe5d08215d1d25032cdfd3ebaaca23b4cd132",
+      "size": 884781,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-25.mp3",
+      "sha": "ad22dc54e580ce9cefb051ab65972e529447ad5f",
+      "size": 943917,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-26.mp3",
+      "sha": "96c4931c4984c1c978c8f4369a0b97390ccd13cf",
+      "size": 986157,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-27.mp3",
+      "sha": "5594354f6811d79ff1eab6cb173c23cf4d054fcb",
+      "size": 899757,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-28.mp3",
+      "sha": "f6e08b10f4ff420438e3f6c25a76927c3171bfdd",
+      "size": 897837,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-29.mp3",
+      "sha": "16a6918168283c05fa7449ee3b655c4084d1c71f",
+      "size": 864621,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-30.mp3",
+      "sha": "c468cc16ae6e4951ab9b5b42a3315b15d25566bb",
+      "size": 889965,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-31.mp3",
+      "sha": "5a1a4bf4075f9e931c5e5787873ac700391d53cc",
+      "size": 891693,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-32.mp3",
+      "sha": "8d43f025b27b1c883bfcfdbe17fb4d5ec5e27a37",
+      "size": 954861,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-33.mp3",
+      "sha": "34b0ac4178fbf9a3d9b309f74006ba6fbbacc030",
+      "size": 882861,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-34.mp3",
+      "sha": "31d03c674fa0103e0a78101c888364102959d26e",
+      "size": 858861,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-35.mp3",
+      "sha": "65bde63a169027f41507b123c0f6c9d4d724acf5",
+      "size": 933741,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-36.mp3",
+      "sha": "4be8b7e8ab395ad1796b3d45298839819dd51218",
+      "size": 825837,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-37.mp3",
+      "sha": "5b05e6a2adde45b47bcce36c3ab8a55c78556aeb",
+      "size": 907245,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-38.mp3",
+      "sha": "ca8d2ff913bbb3ff014b0718bb69eca8314ecbee",
+      "size": 894381,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-39.mp3",
+      "sha": "a87de6898925d0ab691658139b88c03bb114d848",
+      "size": 887277,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/sereno-v1/tema-40.mp3",
+      "sha": "1ebc2116fc3340888746a41488c6907249f2d968",
+      "size": 902061,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-01.mp3",
+      "sha": "d8a8901d3975023364102b613ec4630ebadae1fa",
+      "size": 781868,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-02.mp3",
+      "sha": "ecb784cb1105ba7871b8ce83d96610f02021f804",
+      "size": 808796,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-03.mp3",
+      "sha": "c5e067cb0571a585b1220ddfe245b305369ec252",
+      "size": 818156,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-04.mp3",
+      "sha": "3b348c4ca72a5276de4b0d81d37a3c5670c3a2f4",
+      "size": 781292,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-05.mp3",
+      "sha": "dc115aa1f5e7f6977b5815ad60360246a48e7f2c",
+      "size": 629228,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-06.mp3",
+      "sha": "e96fbf9f69953f4c6f377c879aa439c665e8fbbf",
+      "size": 697916,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-07.mp3",
+      "sha": "8db480d03da3e8ce077810458bda48b5a822ca7b",
+      "size": 761708,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-08.mp3",
+      "sha": "db28d65dc0a317ca14010c5940807dbb5e6e78d8",
+      "size": 738092,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-09.mp3",
+      "sha": "bda80d0bae1d1b226b4cc28b39dcf8405aaa6056",
+      "size": 760556,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-10.mp3",
+      "sha": "f38a2cf2971c857f7c6663a602679e162bb996ce",
+      "size": 706700,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-11.mp3",
+      "sha": "e5ba3d00a58885bebc18564797e00c1bbf48918a",
+      "size": 689420,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-12.mp3",
+      "sha": "1fae756ecb7b880bdae1fd93b9a6d75705a6c7c0",
+      "size": 717644,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-13.mp3",
+      "sha": "b68bda7ee9152771205165b9c7b59b974a90021f",
+      "size": 693884,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-14.mp3",
+      "sha": "fb69358070d5715e19735e0ab3b34df2c544c284",
+      "size": 659036,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-15.mp3",
+      "sha": "5c3ec057157c23fbc5095215bdf15e37a548d56e",
+      "size": 672860,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-16.mp3",
+      "sha": "c198b9a5b0a3dd1d5e6c46535ca2beee3b679227",
+      "size": 737804,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-17.mp3",
+      "sha": "effefe9c7713f7f9bb8a9773e9271bc4762832cf",
+      "size": 631676,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-18.mp3",
+      "sha": "cf2d0a10a449b28a293f0c4e84eee710eeeb64e6",
+      "size": 654716,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-19.mp3",
+      "sha": "3b92d82a0898f9a9f1c075b202d01d1f825cffcc",
+      "size": 743276,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-20.mp3",
+      "sha": "5405e364efb1c5389026ec1b1653c00ba394b8a4",
+      "size": 737372,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-21.mp3",
+      "sha": "395e27d6dc200e82aa169be41279e00bde3eac96",
+      "size": 657740,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-22.mp3",
+      "sha": "16e6280b56be57e575ac75baf273baab75d26b97",
+      "size": 602012,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-23.mp3",
+      "sha": "4e9c1f97ca202f44fe5676ed245fa73055949736",
+      "size": 710012,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-24.mp3",
+      "sha": "0cf3dc636013074cb97b523902b1bd66bc653a3a",
+      "size": 689852,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-25.mp3",
+      "sha": "344f10b44a42d79ce2c484c9f96c4f40f2e45126",
+      "size": 724268,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-26.mp3",
+      "sha": "7c06f0d9a3b8d175c7d31f75e25fda3696895e0d",
+      "size": 796412,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-27.mp3",
+      "sha": "9305633f97ecdb28bd25ed469cb8b7e28b5e84e5",
+      "size": 700940,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-28.mp3",
+      "sha": "6c8d4d72fbe1b73d8a433989b7886d608c1738b0",
+      "size": 709004,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-29.mp3",
+      "sha": "ae02ef40345f339507b24cd7545ea79a4cdcbd85",
+      "size": 672860,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-30.mp3",
+      "sha": "2cd5ce47ed08bcd93eb0830ee5c3f7396457f0b4",
+      "size": 686108,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-31.mp3",
+      "sha": "fce44f77ce89f9279a30c75d231e59b0dcec45fa",
+      "size": 700508,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-32.mp3",
+      "sha": "e2895a3145b02df332d3a6e84ff21e4df5eaa493",
+      "size": 748748,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-33.mp3",
+      "sha": "a18e26f0ec50042784b743a4ac55d828ddd600e2",
+      "size": 712604,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-34.mp3",
+      "sha": "6ddfbad8c52851fe3c078798df83a7f63431d365",
+      "size": 676748,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-35.mp3",
+      "sha": "a8a42840a800de879c0a50477ff6dd600c321c04",
+      "size": 723692,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-36.mp3",
+      "sha": "8bde628734816e6991243f72d100bc22aeba4c71",
+      "size": 637292,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-37.mp3",
+      "sha": "4bc16ba81a4d3994f97fd3af8d140e506ad369d6",
+      "size": 724988,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-38.mp3",
+      "sha": "b5d748e3662666df322c30d173bc61b9ea0dc954",
+      "size": 718220,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-39.mp3",
+      "sha": "a57246f758cf15d2968d9f765fbc6a1470851eaa",
+      "size": 681932,
+      "mode": "100644"
+    },
+    {
+      "path": "audio/tema-40.mp3",
+      "sha": "997357d05aaabeea50c59f28acac44d8c10cd4af",
+      "size": 727724,
+      "mode": "100644"
+    },
+    {
+      "path": "constitution.json",
+      "sha": "f0b425eaf9d338550b387d982e76702706db0f83",
+      "size": 153469,
+      "mode": "100644"
+    },
+    {
+      "path": "emblem.svg",
+      "sha": "a4b2934f2904e18e4b02625df5c909aa59433850",
+      "size": 2059,
+      "mode": "100644"
+    },
+    {
+      "path": "icon.svg",
+      "sha": "b5b62fa2e2f21e732d4b0c6139638af857c4a9c5",
+      "size": 421,
+      "mode": "100644"
+    },
+    {
+      "path": "index.html",
+      "sha": "288f3e0b8718f67419d252deacc24de4279375d6",
+      "size": 51443,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes-ampliadas/capitalidad.json",
+      "sha": "0b657ea76283da03d1a3edb8ba7d1e2c5c5f88c9",
+      "size": 72794,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes-ampliadas/circulacion.json",
+      "sha": "db496160251298e69c7ba0cc749c7b2517af0003",
+      "size": 298734,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes-ampliadas/derechos-lgtbi.json",
+      "sha": "16c7c99d737d3ff4db94082c26ae6d85f92f03c4",
+      "size": 111207,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes-ampliadas/estatuto-madrid.json",
+      "sha": "4da1bf53dfef6f8b1baf23ba6e0a32d003117f1a",
+      "size": 68283,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes-ampliadas/extranjeria.json",
+      "sha": "fdac8e7b216cf2b52f96fc58275a681b41513838",
+      "size": 210779,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes-ampliadas/igualdad.json",
+      "sha": "77116df6a501c41dd729b7bbc58df0c318ef5291",
+      "size": 73266,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes-ampliadas/index.json",
+      "sha": "9d02985a3eae2476d20ad8fc38d180343c8fa240",
+      "size": 2757,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes-ampliadas/trafico.json",
+      "sha": "7c1e5bfdb104e5691c5c1e4491771b9a30b2e37e",
+      "size": 195435,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes-ampliadas/violencia-genero.json",
+      "sha": "1973ef338b2a80a8faee648899312ac1fe43be8f",
+      "size": 102205,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes/codigo-penal.json",
+      "sha": "601c16b4f739e245717f96ff08d6b78428e07248",
+      "size": 861508,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes/coordinacion-madrid.json",
+      "sha": "2ffd4812ee84e23d94fb600c8509c88128cabf02",
+      "size": 88613,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes/disciplina.json",
+      "sha": "d701eee953d974ba18e4a87e06503b4153deeb73",
+      "size": 59838,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes/fuerzas-seguridad.json",
+      "sha": "2a478932b548c82e347119dd85b0c5f9082bc9fc",
+      "size": 55208,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes/index.json",
+      "sha": "280fde818a1a5c63965d39889368773152728afe",
+      "size": 2771,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes/procedimiento.json",
+      "sha": "526d7cb899458f5bfe32f6c3bed8be126c1723d6",
+      "size": 209242,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes/regimen-local.json",
+      "sha": "7cac48f7518107047ba96847cd7e154d536218ef",
+      "size": 282139,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes/riesgos-laborales.json",
+      "sha": "f8da837bc52eaed34b1824cea14db45fc84448d2",
+      "size": 118215,
+      "mode": "100644"
+    },
+    {
+      "path": "leyes/seguridad-ciudadana.json",
+      "sha": "d56b9b1316d07f58df52923510e9c610b637ec94",
+      "size": 82460,
+      "mode": "100644"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha": "6407821e3e3f44eedb06d962476df72fcf66891c",
+      "size": 326,
+      "mode": "100644"
+    },
+    {
+      "path": "media/athletics.webp",
+      "sha": "0739278145779c88bd440f7a2dc7dff2697cb6a9",
+      "size": 90318,
+      "mode": "100644"
+    },
+    {
+      "path": "media/campus-approved.css",
+      "sha": "bda56eeebf5518495af780a9a6798277d20c9d12",
+      "size": 179,
+      "mode": "100644"
+    },
+    {
+      "path": "media/credits.json",
+      "sha": "570cbcd14058fe211d1651c5097a1dd2c12426aa",
+      "size": 4751,
+      "mode": "100644"
+    },
+    {
+      "path": "media/exam.webp",
+      "sha": "509c84a5c4a1331ffca040acf78541500a20cf1e",
+      "size": 27314,
+      "mode": "100644"
+    },
+    {
+      "path": "media/logic.webp",
+      "sha": "d763ded4bda7575fd1fbad48af56660f3a8a93b1",
+      "size": 18244,
+      "mode": "100644"
+    },
+    {
+      "path": "media/police-promotion.webp",
+      "sha": "fe1d924b1ee5fe3a0b0dbcd5e792cea56be4a26b",
+      "size": 83458,
+      "mode": "100644"
+    },
+    {
+      "path": "media/police-traffic.webp",
+      "sha": "e000641b5aec950b6e2a5936df72693d48319da8",
+      "size": 75950,
+      "mode": "100644"
+    },
+    {
+      "path": "media/police-uniform.webp",
+      "sha": "109adc6bcd0886e74b4866dffffc29a3dab5bea3",
+      "size": 50388,
+      "mode": "100644"
+    },
+    {
+      "path": "media/police-vehicle.webp",
+      "sha": "80e23f8c38319f4f9b1b7f49f244046c943be6c6",
+      "size": 127806,
+      "mode": "100644"
+    },
+    {
+      "path": "media/runner.webp",
+      "sha": "3cafc14234f8642ba8234b77c659e1087d45cbbf",
+      "size": 35094,
+      "mode": "100644"
+    },
+    {
+      "path": "media/study.webp",
+      "sha": "36b1736525d50e01ffa592e0f804cdc852d6e012",
+      "size": 58642,
+      "mode": "100644"
+    },
+    {
+      "path": "notices.json",
+      "sha": "f832de6bbccf90ba735a27c0cb6e9c4dfacbfbcd",
+      "size": 450,
+      "mode": "100644"
+    },
+    {
+      "path": "sw.js",
+      "sha": "ff4d4bded76838f1fde04fefd5c62920688cd290",
+      "size": 3426,
+      "mode": "100644"
+    },
+    {
+      "path": "theory-v661.js",
+      "sha": "6d29d4ea47767fe6c5a551dc95d41de1c98984e7",
+      "size": 852668,
+      "mode": "100644"
+    },
+    {
+      "path": "version.json",
+      "sha": "e5fd3c36406067f7c1a411c1282a458fdc3a14d8",
+      "size": 146,
+      "mode": "100644"
+    }
+  ]
+}
