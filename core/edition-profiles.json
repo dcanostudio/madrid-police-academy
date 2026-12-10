@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "coreBaseline": "8f6ab56b5bbd6414671fd6150363fcbbd47beac5",
+  "editions": {
+    "policia-local": {
+      "status": "active-development",
+      "branch": "ediciones/policia-local",
+      "name": "Opositor Pro Policía Municipal",
+      "shortName": "OP Municipal",
+      "theme": {
+        "background": "#0C2347",
+        "accent": "#EAC36D"
+      },
+      "storageKey": "mpa-campus",
+      "cachePrefix": "mpa-campus-",
+      "audioCache": "opositor-audio-sereno-v1",
+      "deploymentPath": "/madrid-police-academy/",
+      "topicCount": 40
+    },
+    "policia-nacional": {
+      "status": "active-development",
+      "branch": "ediciones/policia-nacional",
+      "name": "Opositor Pro Policía Nacional",
+      "shortName": "OP Nacional",
+      "theme": {
+        "background": "#081C3C",
+        "accent": "#1758A5",
+        "detail": "#B82130"
+      },
+      "storageKey": "opositor-pro.policia-nacional.progress.v1",
+      "legacyPrototypeKey": "opositor-pro.policia-nacional.temas.v1",
+      "cachePrefix": "opositor-pro-nacional-",
+      "audioCache": "opositor-pro-nacional-audio-v1",
+      "deploymentPath": "/opositor-pro-policia-nacional/",
+      "topicCount": 45
+    },
+    "bomberos": {
+      "status": "planned",
+      "branch": "ediciones/bomberos",
+      "name": "Opositor Pro Bomberos"
+    },
+    "emt-madrid": {
+      "status": "planned",
+      "branch": "ediciones/emt-madrid",
+      "name": "Opositor Pro EMT Madrid"
+    }
+  }
+}
