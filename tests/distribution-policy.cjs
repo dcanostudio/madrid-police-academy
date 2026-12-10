@@ -1,0 +1,16 @@
+'use strict';
+const assert=require('node:assert/strict');
+const config=require('../core/edition-profiles.json');
+const {checkRelease}=require('../core/distribution-policy.cjs');
+const id='policia-local',e=config.editions[id];
+const meta={edition:id,name:e.name,deploymentPath:e.deploymentPath,storageKey:e.storageKey,cachePrefix:e.cachePrefix,audioCache:e.audioCache,editions:[id],includesMasterBank:false,includesPendingContent:false,includesEditionSelector:false};
+assert.throws(()=>checkRelease(config,id,meta),/Publication disabled/);
+assert.throws(()=>checkRelease(config,'bomberos',meta),/inactive/);
+const enabled=JSON.parse(JSON.stringify(config));enabled.distribution.publicationEnabled=true;enabled.editions[id].releaseAllowed=true;
+assert.equal(checkRelease(enabled,id,meta),true);
+assert.throws(()=>checkRelease(enabled,id,{...meta,editions:[id,'policia-nacional']}),/Mixed/);
+assert.throws(()=>checkRelease(enabled,id,{...meta,includesMasterBank:true}),/Mixed/);
+assert.throws(()=>checkRelease(enabled,id,{...meta,includesPendingContent:true}),/Mixed/);
+assert.throws(()=>checkRelease(enabled,id,{...meta,includesEditionSelector:true}),/Mixed/);
+assert.throws(()=>checkRelease(enabled,id,{...meta,storageKey:config.editions['policia-nacional'].storageKey}),/identity/);
+console.log('Single edition distribution metadata policy OK');

@@ -15,7 +15,12 @@
       "cachePrefix": "mpa-campus-",
       "audioCache": "opositor-audio-sereno-v1",
       "deploymentPath": "/madrid-police-academy/",
-      "topicCount": 40
+      "topicCount": 40,
+      "releaseAllowed": false,
+      "artifactDirectory": "dist/policia-local",
+      "manifestId": "./",
+      "scope": "./",
+      "startUrl": "./"
     },
     "policia-nacional": {
       "status": "active-development",
@@ -32,17 +37,31 @@
       "cachePrefix": "opositor-pro-nacional-",
       "audioCache": "opositor-pro-nacional-audio-v1",
       "deploymentPath": "/opositor-pro-policia-nacional/",
-      "topicCount": 45
+      "topicCount": 45,
+      "releaseAllowed": false,
+      "artifactDirectory": "dist/policia-nacional",
+      "manifestId": "./",
+      "scope": "./",
+      "startUrl": "./"
     },
     "bomberos": {
       "status": "planned",
       "branch": "ediciones/bomberos",
-      "name": "Opositor Pro Bomberos"
+      "name": "Opositor Pro Bomberos",
+      "releaseAllowed": false
     },
     "emt-madrid": {
       "status": "planned",
       "branch": "ediciones/emt-madrid",
-      "name": "Opositor Pro EMT Madrid"
+      "name": "Opositor Pro EMT Madrid",
+      "releaseAllowed": false
     }
+  },
+  "distribution": {
+    "mode": "single-edition-artifact",
+    "corePublic": false,
+    "editionSelector": false,
+    "shipRepository": false,
+    "publicationEnabled": false
   }
 }
