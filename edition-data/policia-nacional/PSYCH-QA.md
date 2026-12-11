@@ -1,0 +1,4 @@
+# Psicotécnicos — QA de reutilización
+La vista interna Nacional añade los 40 generadores originales de Municipal, agrupados en cinco dimensiones. Se extraen del app.js fijado, junto a sus funciones de dibujo SVG, sanitización, presentación y corrección. No se copia el menú de simulacro oficial de Madrid, sus enlaces, ni sus tiempos a Nacional.
+El conjunto mixto de 85 ejercicios y su puntuación original solo se ejercitan como pruebas de regresión del motor, no como formato Nacional. La vista QA permite prácticas genéricas por tipo, con estado temporal. No hay instalación, persistencia, publicación ni certificación psicométrica.
+Las pruebas de navegador comprueban 400 ejercicios por motor, los 40 tipos, renderizado de figuras, respuestas correctas/incorrectas, bloqueo de doble respuesta y un conjunto mixto sin duplicados. 
