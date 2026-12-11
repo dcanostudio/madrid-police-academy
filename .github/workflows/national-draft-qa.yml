@@ -6,6 +6,9 @@ on:
       - 'edition-data/policia-nacional/**'
       - tests/national-draft.cjs
       - tests/national-practice-compat.cjs
+      - scripts/build-national-practice-qa.cjs
+      - tests/national-practice-browser.cjs
+      - index.html
       - app.js
       - theory-v661.js
       - .github/workflows/national-draft-qa.yml
@@ -15,10 +18,18 @@ permissions:
 jobs:
   national-draft:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Verify source parity and practice engine compatibility
         run: |
           node tests/national-draft.cjs
           node tests/national-practice-compat.cjs
+      - name: Install browser QA tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/qa" --no-save --ignore-scripts playwright@1.61.1
+          "$RUNNER_TEMP/qa/node_modules/.bin/playwright" install --with-deps chromium webkit
+      - name: Exercise original practice UI in mobile browser viewports
+        env:
+          NODE_PATH: ${{ runner.temp }}/qa/node_modules
+        run: node tests/national-practice-browser.cjs
