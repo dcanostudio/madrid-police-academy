@@ -1,0 +1,4 @@
+# Banco Nacional — borrador editorial R2
+1389 preguntas originales recuperadas de Municipal, en 13 temas del programa de 45 temas registrado en el campus Nacional. Se conservan enunciados, opciones, respuesta, explicación e identificador de origen. No se incluyen las 982 pendientes de alcance ni las 629 descartadas. Todas las candidatas están pendientes de revisión jurídica, pedagógica y correspondencia individual; no son material aprobado para alumnos.
+Los archivos se mantienen fuera del directorio del campus y de la lista de distribución Municipal. No deben copiarse a ningún despliegue. El índice del programa proviene del prototipo existente, no de una nueva comprobación de la convocatoria.
+La estructura permite generar los datos del motor compartido después de aprobarlos. No modifica la interfaz, el motor, los perfiles ni el prototipo en ejecución.
