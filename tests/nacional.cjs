@@ -12,16 +12,24 @@ const { chromium } = require('playwright');
     await page.goto('http://127.0.0.1:8765/policia-nacional/');
     assert.equal(await page.title(), 'Opositor Pro Policía Nacional');
     assert.equal(await page.locator('details').count(), 45);
+    await page.locator('#nav [data-tab=Estudio]').click();
     await page.locator('summary').first().click();
     await page.locator('details input').first().check();
     await page.reload();
     assert.equal(await page.locator('#cuenta').innerText(), '1 de 45 temas repasados');
+    await page.locator('#nav [data-tab=Test]').click();
     for (const [i, answer] of [1, 0, 2].entries()) {
       await page.locator('input[name=q' + i + '][value="' + answer + '"]').check();
     }
     await page.getByRole('button', { name: 'Corregir práctica' }).click();
     assert.equal(await page.locator('#resultado').innerText(), '3 de 3 aciertos.');
     await page.waitForFunction(() => navigator.serviceWorker.controller?.scriptURL.endsWith('/policia-nacional/sw.js'));
+    await page.locator('#nav [data-tab="Música"]').click();
+    await page.getByRole('button', { name: 'Configurar listas de Spotify' }).click();
+    await page.getByRole('button', { name: 'Cerrar configuración' }).click();
+    await page.locator('#nav [data-tab=Inicio]').click();
+    assert.equal(await page.locator('#home-count').innerText(), '1 de 45 temas');
+    await page.locator('#continue').click();
     await context.setOffline(true);
     await page.reload();
     assert.equal(await page.locator('#cuenta').innerText(), '1 de 45 temas repasados');

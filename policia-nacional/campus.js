@@ -61,3 +61,61 @@ if ('serviceWorker' in navigator) {
     aviso.textContent = 'El modo sin conexión no está disponible en este navegador.';
   });
 }
+
+const m = document.querySelector('#music');
+const musicKey = 'opositor-pro.policia-nacional.musica.v1';
+let s = {};
+try { s.musicPlaylists = JSON.parse(localStorage.getItem(musicKey)); } catch {}
+function writeProgress(next) {
+  localStorage.setItem(musicKey, JSON.stringify(next.musicPlaylists));
+  return true;
+}
+function esc(value) {
+  const node = document.createElement('span');
+  node.textContent = value;
+  return node.innerHTML.replaceAll('"', '&quot;').replaceAll("'", '&#39;');
+}
+function updateDashboard() {
+  const n = boxes.filter(box => box.checked).length;
+  document.querySelector('#home-progress').value = n;
+  document.querySelector('#percent').textContent = Math.round(n * 100 / boxes.length) + '%';
+  document.querySelector('#home-count').textContent = n + ' de ' + boxes.length + ' temas';
+  const next = boxes.find(box => !box.checked) || boxes[0];
+  document.querySelector('#next-topic').textContent = next.closest('details').querySelector('summary').textContent;
+}
+const views = [...document.querySelectorAll('[data-view]')];
+function displayTab(tab) {
+  if (!views.some(view => view.dataset.view === tab)) tab = 'Inicio';
+  document.body.dataset.page = tab;
+  for (const view of views) view.hidden = view.dataset.view !== tab;
+  for (const button of document.querySelectorAll('#nav button')) {
+    button.classList.toggle('active', button.dataset.tab === tab);
+    if (button.dataset.tab === tab) button.setAttribute('aria-current', 'page');
+    else button.removeAttribute('aria-current');
+  }
+  if (tab === 'Inicio') updateDashboard();
+  if (tab === 'Música') musicPage();
+  window.scrollTo(0, 0);
+}
+function go(tab) {
+  const url = new URL(location.href);
+  url.hash = encodeURIComponent(tab);
+  if (url.href !== location.href) history.pushState(null, '', url);
+  displayTab(tab);
+}
+function restoreTab() {
+  const tab = location.hash.slice(1);
+  displayTab(tab === 'temario' ? 'Estudio' : tab === 'practica' ? 'Test' : tab === 'M%C3%BAsica' ? 'Música' : tab);
+}
+document.addEventListener('click', event => {
+  const tab = event.target.closest('[data-tab]');
+  if (tab) go(tab.dataset.tab);
+});
+document.querySelector('#continue').addEventListener('click', () => {
+  go('Estudio');
+  const details = (boxes.find(box => !box.checked) || boxes[0]).closest('details');
+  details.open = true;
+  details.querySelector('summary').focus();
+});
+window.addEventListener('popstate', restoreTab);
+restoreTab();
