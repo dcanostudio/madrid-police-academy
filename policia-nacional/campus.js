@@ -28,16 +28,25 @@ const introQuestions = [
 const form = document.querySelector('#quiz');
 const practiceSelect=document.querySelector('#practice-select');
 let questions=[];
-for(let offset=0;offset<nacionalTopic14.length;offset+=15){
-  const option=document.createElement('option');
-  option.value=String(offset);option.textContent='Tema 14 · Seguridad ciudadana · '+(offset+1)+'–'+Math.min(offset+15,nacionalTopic14.length);
-  practiceSelect.append(option);
+const blockMap=new Map([['intro',{questions:introQuestions,source:'https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1'}]]);
+for(const bank of nacionalBanks){
+  const group=document.createElement('optgroup');group.label='Tema '+bank.topic+' · '+bank.label;
+  for(let offset=0;offset<bank.questions.length;offset+=15){
+    const option=document.createElement('option');
+    option.value=bank.topic+':'+offset;
+    option.textContent='Preguntas '+(offset+1)+'–'+Math.min(offset+15,bank.questions.length);
+    blockMap.set(option.value,{questions:bank.questions.slice(offset,offset+15),source:bank.source});
+    group.append(option);
+  }
+  practiceSelect.append(group);
 }
+document.querySelector('#bank-count').textContent=(introQuestions.length+nacionalBanks.reduce((n,b)=>n+b.questions.length,0))+' preguntas disponibles · contenido en ampliación.';
 function renderPractice(){
-  questions=practiceSelect.value==='intro'?introQuestions:nacionalTopic14.slice(Number(practiceSelect.value),Number(practiceSelect.value)+15);
+  const block=blockMap.get(practiceSelect.value)||blockMap.get('intro');
+  questions=block.questions;
   form.replaceChildren();
   document.querySelector('#resultado').textContent='';
-  document.querySelector('#practice-source').href=practiceSelect.value==='intro'?'https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1':'https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442';
+  document.querySelector('#practice-source').href=block.source;
   questions.forEach(([stem,options],i)=>{
     const field=document.createElement('fieldset'),legend=document.createElement('legend');
     legend.textContent=(i+1)+'. '+stem;field.append(legend);

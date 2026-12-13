@@ -23,11 +23,17 @@ const { chromium } = require('playwright');
     }
     await page.getByRole('button', { name: 'Corregir práctica' }).click();
     assert.equal(await page.locator('#resultado').innerText(), '3 de 3 aciertos.');
-    await page.locator('#practice-select').selectOption('0');
+    await page.locator('#practice-select').selectOption('14:0');
     assert.equal(await page.locator('#quiz fieldset').count(),15);
     assert.match(await page.locator('#practice-source').getAttribute('href'),/BOE-A-2015-3442/);
-    await page.locator('#practice-select').selectOption('60');
+    await page.locator('#practice-select').selectOption('14:60');
     assert.equal(await page.locator('#quiz fieldset').count(),15);
+    for (const [topic,expected,source] of [[8,15,"https://www.boe.es/buscar/act.php?id=BOE-A-2010-8115"],[9,15,"https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859"],[14,15,"https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442"],[16,15,"https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444"],[17,15,"https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444"],[18,11,"https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444"],[25,15,"https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"]]) {
+      await page.locator('#practice-select').selectOption(topic+':0');
+      assert.equal(await page.locator('#quiz fieldset').count(),expected);
+      assert.equal(await page.locator('#practice-source').getAttribute('href'),source);
+    }
+    assert.match(await page.locator('#bank-count').innerText(),/^431 preguntas/);
     await page.locator('#practice-select').selectOption('intro');
     assert.equal(await page.locator('#quiz fieldset').count(),3);
     await page.waitForFunction(() => navigator.serviceWorker.controller?.scriptURL.endsWith('/policia-nacional/sw.js'));
@@ -37,6 +43,13 @@ const { chromium } = require('playwright');
     await page.locator('#nav [data-tab=Inicio]').click();
     assert.equal(await page.locator('#home-count').innerText(), '1 de 45 temas');
     await page.locator('#continue').click();
+    await page.evaluate(()=>localStorage.setItem('opositor-pro.policia-nacional.temas.v1',JSON.stringify(Array.from({length:45},(_,i)=>String(i+1)))));
+    await page.reload();
+    await page.locator('#nav [data-tab=Inicio]').click();
+    assert.match(await page.locator('#next-topic').innerText(),/Has repasado todos/);
+    await page.locator('#continue').click();
+    await page.evaluate(()=>localStorage.setItem('opositor-pro.policia-nacional.temas.v1',JSON.stringify(['1'])));
+    await page.reload();
     await context.setOffline(true);
     await page.reload();
     assert.equal(await page.locator('#cuenta').innerText(), '1 de 45 temas repasados');
