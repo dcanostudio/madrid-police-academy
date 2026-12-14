@@ -1,4 +1,4 @@
-const cacheName = 'opositor-pro-nacional-4';
+const cacheName = 'opositor-pro-nacional-5';
 const page = new URL('./index.html', self.registration.scope).href;
 self.addEventListener('install', event => {
   event.waitUntil((async () => {

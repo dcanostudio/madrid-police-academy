@@ -28,12 +28,12 @@ const { chromium } = require('playwright');
     assert.match(await page.locator('#practice-source').getAttribute('href'),/BOE-A-2015-3442/);
     await page.locator('#practice-select').selectOption('14:60');
     assert.equal(await page.locator('#quiz fieldset').count(),15);
-    for (const [topic,expected,source] of [[8,15,"https://www.boe.es/buscar/act.php?id=BOE-A-2010-8115"],[9,15,"https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859"],[14,15,"https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442"],[16,15,"https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444"],[17,15,"https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444"],[18,11,"https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444"],[25,15,"https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"]]) {
+    for (const [topic,expected,source] of [[2,15,"https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"],[3,15,"https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"],[8,15,"https://www.boe.es/buscar/act.php?id=BOE-A-2010-8115"],[9,15,"https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859"],[14,15,"https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442"],[16,15,"https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444"],[17,15,"https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444"],[18,15,"https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444"],[23,15,"https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760"],[25,15,"https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"]]) {
       await page.locator('#practice-select').selectOption(topic+':0');
       assert.equal(await page.locator('#quiz fieldset').count(),expected);
       assert.equal(await page.locator('#practice-source').getAttribute('href'),source);
     }
-    assert.match(await page.locator('#bank-count').innerText(),/^431 preguntas/);
+    assert.match(await page.locator('#bank-count').innerText(),/^717 preguntas/);
     await page.locator('#practice-select').selectOption('intro');
     assert.equal(await page.locator('#quiz fieldset').count(),3);
     await page.waitForFunction(() => navigator.serviceWorker.controller?.scriptURL.endsWith('/policia-nacional/sw.js'));
