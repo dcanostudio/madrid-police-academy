@@ -6,6 +6,8 @@ on:
     paths:
       - 'policia-nacional/**'
       - tests/nacional.cjs
+      - tests/nacional-core.cjs
+      - scripts/build-nacional-bank.cjs
       - app.js
       - theory-v661.js
       - index.html
@@ -33,6 +35,10 @@ jobs:
         run: |
           node --check theory-v661.js
           node tests/theory-3000.cjs
+          node scripts/build-nacional-bank.cjs --check
+          node tests/nacional-core.cjs
+          node --check policia-nacional/campus.js
+          node --check policia-nacional/sw.js
           node --check app.js
           node --check sw.js
           node tests/sw-release.cjs
