@@ -131,7 +131,7 @@ window.mountApuntes=root=>{
  <input type="file" accept=".opm" style="display:none" aria-label="Elegir copia"><div role="status" data-result></div></details>
  <details><summary>Aula SpartanCops · en línea</summary>
  <div class="opHint">Se abre el aula externa con tu sesión de alumno. Los documentos del campus no se importan automáticamente.</div>
- <div class="opRow"><a target="_blank" rel="noopener noreferrer" href="https://pmm.aulavirtual.spartancops.es/course/section.php?id=101#module-133">Temario PMM ↗</a><a target="_blank" rel="noopener noreferrer" href="https://pmm.aulavirtual.spartancops.es/mod/spartanpdf/view.php?id=2810">Tema 01 ↗</a></div></details>`;
+ <div class="opRow"><a target="_blank" rel="noopener noreferrer" href="https://pmm.aulavirtual.spartancops.es/course/section.php?id=101#module-133">Temario PMM ↗</a></div></details>`;
  const $=q=>root.querySelector(q),list=$('[data-books]'),search=$('[type=search]'),status=$('[role=status]'),fav=$('[data-fav]'),files=$('[multiple]'),pass=$('[type=password]'),backup=$('[accept=".opm"]');
  let books=[],busy=false;
  function draw(){
