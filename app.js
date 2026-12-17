@@ -1163,6 +1163,10 @@ function simplifyCampusView(){
    const find=title=>cards.find(x=>campusSectionTitle(x).startsWith(title));
    const stats=find('Estadísticas y rendimiento'),town=find('Municipios objetivo'),update=find('Actualizaciones');
    if(stats&&town&&update){m.querySelector('h2')?.after(stats,town,update)}
+   const notes=document.createElement('article');
+   notes.textContent='Todavía no hay apuntes disponibles.';
+   m.querySelector('h2').after(notes);
+   campusFold('Apuntes',[notes],'campus-profile-notes');
    campusFold('Mi planificación',[find('Tu plan recomendado'),find('Planificador'),find('Plan diario')],'campus-profile-plan');
    campusFold('Convocatorias, trámites y alertas',[m.querySelector('#admin-center'),m.querySelector('#alerts'),find('Documentación oficial')],'campus-profile-admin');
    campusFold('Logros y otros recursos',[find('Logros e insignias'),find('Mi preparación física'),m.querySelector('.visual-credits')],'campus-profile-extra');
