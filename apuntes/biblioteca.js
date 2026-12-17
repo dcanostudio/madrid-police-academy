@@ -31,6 +31,7 @@ dialog.opReader{background:#eef4f9;border:0;border-radius:15px;width:min(1050px,
 .opReader textarea{min-height:72px;resize:vertical}
 @media(max-width:600px){dialog.opReader{height:100dvh;border-radius:0;padding-top:env(safe-area-inset-top)}.opReader button{padding:8px}.opReader .opRow{gap:5px}}
 `;
+css.textContent+='op-study-notes{display:block;margin:12px 0}op-study-notes details{padding:10px 12px;border:1px solid #829bb1;border-radius:12px}op-study-notes summary{cursor:pointer;font-weight:700}op-study-notes textarea{display:block;box-sizing:border-box;width:100%;margin:8px 0;background:white;color:#113252;border:1px solid #6989a3;border-radius:9px;padding:10px;font:16px/1.5 system-ui}op-study-notes .opHint{font:14px/1.4 system-ui;margin:6px 0}op-study-notes button{background:#084c80;color:white;padding:10px;border-radius:8px}';
 document.head.append(css);
 const el=(tag,label)=>{const x=document.createElement(tag);if(label!=null)x.textContent=label;return x};
 const btn=(label,fn)=>{const x=el('button',label);x.type='button';x.onclick=fn;return x};
@@ -83,63 +84,25 @@ async function inspect(file,id,name){
  const topic=Number(name.match(/(?:tema[ _.-]*|^)(\d{1,3})(?!\d)/i)?.[1])||null;
  return {id,name,topic,pages,page:1,notes:{},marks:{},pins:[],fav:false};
 }
-// One authenticated binary package. No passwords or PDF data in localStorage.
-async function keyFor(pass,salt){
- const key=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass),'PBKDF2',false,['deriveKey']);
- return crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt,iterations:600000},key,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
-}
-async function exportBooks(books,pass){
- const files=[];
- for(const b of books)files.push(await read('pdf',b.id));
- const meta=JSON.stringify(books.map((b,i)=>[b,files[i].size]))+'\n';
- const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
- const data=await crypto.subtle.encrypt({name:'AES-GCM',iv},await keyFor(pass,salt),await new Blob([meta,...files]).arrayBuffer());
- const a=el('a');a.href=URL.createObjectURL(new Blob(['OPM1',salt,iv,data]));a.download='Apuntes-'+new Date().toISOString().slice(0,10)+'.opm';a.click();
- setTimeout(()=>URL.revokeObjectURL(a.href),30000);
-}
-async function restoreBooks(file,pass){
- if(await file.slice(0,4).text()!=='OPM1')throw Error();
- const key=await keyFor(pass,await file.slice(4,20).arrayBuffer());
- const bytes=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:await file.slice(20,32).arrayBuffer()},key,await file.slice(32).arrayBuffer()));
- const end=bytes.indexOf(10);if(end<1)throw Error();
- const list=JSON.parse(new TextDecoder().decode(bytes.subarray(0,end)));
- let pos=end+1;const rows=[];
- for(const [b,size] of list){
-  if(!Number.isSafeInteger(size)||size<=0||pos+size>bytes.length)throw Error();
-  const pdf=new Blob([bytes.subarray(pos,pos+size)],{type:'application/pdf'});pos+=size;
-  if(await identify(pdf)!==b.id||typeof b.name!=='string')throw Error();
-  const checked=await inspect(pdf,b.id,b.name);
-  if(checked.pages!==b.pages||!Number.isInteger(b.page)||b.page<1||b.page>b.pages||!Array.isArray(b.pins)||!b.notes||!b.marks)throw Error();
-  if(!await read('books',b.id))rows.push([b,pdf]);
- }
- if(pos!==bytes.length)throw Error();
- await write(rows);return rows.length;
-}
 window.mountApuntes=root=>{
  root.className='opLib';
  root.innerHTML=`
- <strong>Biblioteca privada</strong>
- <div class="opHint">Los PDF y tus anotaciones se guardan en este navegador. Quien use este perfil podrá verlos. Haz una copia antes de borrar datos o cambiar de dispositivo.</div>
- <div class="opRow"><button class="opMain" type="button" data-import>Importar PDF</button><input type="file" accept=".pdf,application/pdf" multiple style="display:none" aria-label="Elegir PDF"></div>
+ <div class="opRow"><button class="opMain" type="button" data-import>Importar PDF</button><input type="file" accept=".pdf,application/pdf" multiple style="display:none" aria-label="Elegir PDF">
+ <a target="_blank" rel="noopener noreferrer" href="https://pmm.aulavirtual.spartancops.es/course/section.php?id=101#module-133">Acceder al aula virtual ↗</a></div>
+ <div class="opHint">Los PDF y las notas se guardan en este navegador. Si borras sus datos, los perderás.</div>
+ <div data-filters hidden>
  <input type="search" placeholder="Buscar por título, tema o nota" aria-label="Buscar apuntes">
  <div class="opRow"><button type="button" data-fav aria-pressed="false">★ Favoritos</button><span class="opHint" data-count></span></div>
- <div role="status"></div><div data-books></div>
- <details><summary>Copia privada de apuntes</summary>
- <div class="opHint">Incluye PDF, páginas, notas y subrayados. La copia general de Perfil no los incluye. Guarda la contraseña aparte, no se puede recuperar. Al restaurar se conservan los documentos existentes.</div>
- <input type="password" autocomplete="new-password" placeholder="Contraseña de 10 caracteres o más" aria-label="Contraseña de la copia">
- <div class="opRow"><button type="button" data-save>Crear copia cifrada</button><button type="button" data-restore>Restaurar copia</button></div>
- <input type="file" accept=".opm" style="display:none" aria-label="Elegir copia"><div role="status" data-result></div></details>
- <details><summary>Aula SpartanCops · en línea</summary>
- <div class="opHint">Se abre el aula externa con tu sesión de alumno. Los documentos del campus no se importan automáticamente.</div>
- <div class="opRow"><a target="_blank" rel="noopener noreferrer" href="https://pmm.aulavirtual.spartancops.es/course/section.php?id=101#module-133">Temario PMM ↗</a></div></details>`;
- const $=q=>root.querySelector(q),list=$('[data-books]'),search=$('[type=search]'),status=$('[role=status]'),fav=$('[data-fav]'),files=$('[multiple]'),pass=$('[type=password]'),backup=$('[accept=".opm"]');
+ </div><div role="status"></div><div data-books></div>
+`;
+ const $=q=>root.querySelector(q),list=$('[data-books]'),search=$('[type=search]'),status=$('[role=status]'),fav=$('[data-fav]'),files=$('[multiple]');
  let books=[],busy=false;
  function draw(){
   list.replaceChildren();
   const found=books.filter(b=>(fav.ariaPressed!=='true'||b.fav)&&norm([b.name,b.topic?'Tema '+b.topic:'',...Object.values(b.notes)].join(' ')).includes(norm(search.value.trim())));
   $('[data-count]').textContent=found.length+' de '+books.length+' documentos';
-  if(!books.length)list.append(el('div','Elige uno o varios PDF. Usa nombres como «Tema 01.pdf» para ordenarlos por tema.'));
-  else if(!found.length)list.append(el('div','Sin coincidencias. Revisa la búsqueda o el filtro.'));
+  $('[data-filters]').hidden=!books.length;
+  if(books.length&&!found.length)list.append(el('div','Sin coincidencias. Revisa la búsqueda o el filtro.'));
   for(const b of found){
    const item=el('div');item.className='opItem';
    const title=el('strong',b.name),hint=el('div',(b.topic?'Tema '+b.topic+' · ':'')+'Página '+b.page+' de '+b.pages+' · '+Object.keys(b.notes).length+' notas');
@@ -157,10 +120,10 @@ window.mountApuntes=root=>{
  async function refresh(){
   books=(await read('books')).sort((a,b)=>(a.topic??Infinity)-(b.topic??Infinity)||a.name.localeCompare(b.name,'es',{numeric:true}));draw();
  }
- async function run(task,out=status){
-  if(busy)return;busy=true;out.textContent='Procesando…';
-  try{out.textContent=await task();await refresh()}
-  catch(e){out.textContent=e.name==='QuotaExceededError'?'Espacio insuficiente. Libera espacio y vuelve a intentarlo.':out===status?'No se pudo completar la operación. Revisa el almacenamiento y el PDF.':'No se pudo procesar la copia. Comprueba el archivo, la contraseña y el espacio disponible.'}
+ async function run(task){
+  if(busy)return;busy=true;status.textContent='Procesando…';
+  try{status.textContent=await task();await refresh()}
+  catch(e){status.textContent=e.name==='QuotaExceededError'?'Espacio insuficiente. Libera espacio y vuelve a intentarlo.':'No se pudo completar la operación. Revisa el almacenamiento y el PDF.'}
   finally{busy=false}
  }
  search.oninput=draw;fav.onclick=()=>{fav.ariaPressed=String(fav.ariaPressed!=='true');draw()};
@@ -183,20 +146,82 @@ window.mountApuntes=root=>{
    return ok+' importados · '+dup+' duplicados'+(bad.length?' · No se pudieron abrir: '+bad.join(', '):'');
   });
  };
- const result=$('[data-result]');
- $('[data-save]').onclick=()=>{
-  if(!books.length||pass.value.length<10){result.textContent=!books.length?'Primero importa algún PDF.':'Usa al menos 10 caracteres.';return}
-  const key=pass.value;pass.value='';
-  run(async()=>{await exportBooks(books,key);return 'Copia cifrada preparada. Comprueba tus descargas.'},result);
- };
- $('[data-restore]').onclick=()=>{if(!pass.value){result.textContent='Introduce la contraseña de la copia.';return}backup.click()};
- backup.onchange=()=>{
-  const file=backup.files[0];backup.value='';if(!file)return;
-  const key=pass.value;pass.value='';
-  run(async()=>{const n=await restoreBooks(file,key);search.value='';fav.ariaPressed='false';return n+' documentos nuevos restaurados.'},result);
- };
  refresh().catch(()=>status.textContent='Activa el almacenamiento del navegador para usar la biblioteca.');
 };
+let activeDictation=null;
+function attachVoice(area,box){
+ const hint=el('div','El dictado puede usar un servicio externo del navegador. Se guarda el texto en este dispositivo.');
+ hint.className='opHint';
+ const status=el('div');status.setAttribute('role','status');
+ const button=btn('Dictar',()=>{
+  if(activeDictation?.button===button){activeDictation.finish();return}
+  activeDictation?.cancel();
+  const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
+  const fallback='Escribe o usa el micrófono del teclado.';
+  if(!Speech){status.textContent='Dictado web no disponible. '+fallback;area.focus();return}
+  let rec;
+  try{rec=new Speech()}catch{status.textContent=fallback;return}
+  rec.lang='es-ES';rec.interimResults=false;rec.continuous=false;
+  let received=false,error=false;
+  const task={button,finish(){try{rec.stop()}catch{task.cancel()}},cancel(){
+   reset();try{rec.abort()}catch{}
+  }};
+  function reset(){
+   if(activeDictation!==task)return;
+   activeDictation=null;button.textContent='Dictar';button.ariaPressed='false';
+   observer.disconnect();window.removeEventListener('pagehide',task.cancel);
+   box.closest('details')?.removeEventListener('toggle',hide);
+   if(!error)status.textContent=received?'Dictado añadido. Revisa el texto.':'Dictado finalizado sin texto.';
+  }
+  function hide(){if(!box.closest('details')?.open)task.cancel()}
+  const observer=new MutationObserver(()=>{if(!area.isConnected)task.cancel()});
+  observer.observe(document.body,{childList:true,subtree:true});
+  window.addEventListener('pagehide',task.cancel);
+  box.closest('details')?.addEventListener('toggle',hide);
+  activeDictation=task;
+  rec.onresult=e=>{
+   if(activeDictation!==task||!area.isConnected)return;
+   for(let i=e.resultIndex;i<e.results.length;i++){
+    const text=e.results[i][0].transcript.trim();
+    if(e.results[i].isFinal&&text){
+     area.value+=(area.value&&!/\s$/.test(area.value)?' ':'')+text;received=true;
+     area.dispatchEvent(new Event('input',{bubbles:true}));
+    }
+   }
+  };
+  rec.onerror=e=>{
+   if(activeDictation!==task)return;
+   error=true;status.textContent=(e.error==='not-allowed'?'Permiso de micrófono denegado. ':'No se ha podido transcribir. ')+fallback;reset();
+  };
+  rec.onend=reset;
+  button.textContent='Detener dictado';button.ariaPressed='true';status.textContent='Escuchando…';
+  try{rec.start()}catch{error=true;status.textContent=fallback;reset()}
+ });
+ button.ariaPressed='false';box.append(button,hint,status);
+ return ()=>{if(activeDictation?.button===button)activeDictation.cancel()};
+}
+class StudyNotes extends HTMLElement{
+ connectedCallback(){
+  if(this.childElementCount)return;
+  const key='opositor-pmm:nota:'+this.dataset.key;
+  const panel=el('details'),title=el('summary','Mis apuntes'),area=el('textarea'),state=el('div');
+  area.rows=4;area.placeholder='Escribe aquí o pulsa Dictar';area.setAttribute('aria-label','Apuntes de esta lectura');
+  state.setAttribute('role','status');state.className='opHint';
+  const refresh=()=>{title.textContent=area.value.trim()?'Mis apuntes · con nota':'Mis apuntes'};
+  try{area.value=localStorage.getItem(key)||'';refresh()}catch{state.textContent='Almacenamiento no disponible.'}
+  area.oninput=()=>{
+   refresh();
+   try{
+    if(area.value.trim())localStorage.setItem(key,area.value);else localStorage.removeItem(key);
+    state.textContent=area.value.trim()?'Guardado en este navegador.':'Nota borrada.';
+   }catch{state.textContent='No se ha guardado. Copia el texto antes de salir.'}
+  };
+  panel.append(title,area,state);this.append(panel);attachVoice(area,panel);
+ }
+}
+customElements.define('op-study-notes',StudyNotes);
+window.studyNoteSlot=key=>'<op-study-notes data-key="'+encodeURIComponent(key)+'"></op-study-notes>';
+
 async function reader(b){
  const pdf=await load(await read('pdf',b.id));
  const dialog=el('dialog');dialog.className='opReader';dialog.setAttribute('aria-label','Lector de apuntes');
@@ -216,6 +241,7 @@ async function reader(b){
  document.body.append(dialog);dialog.showModal();
  const $=q=>dialog.querySelector(q),paper=$('.opPaper'),canvas=$('canvas'),source=el('canvas'),ctx=canvas.getContext('2d'),page=$('input'),note=$('textarea'),info=$('[role=status]');
  $('strong').textContent=b.name;page.max=b.pages;$('[data-total]').textContent='/ '+b.pages;
+ const stopVoice=attachVoice(note,$('.opBottom details'));
  let zoom=1,active=false,drawing=null,loading=false,failed=false,queue=Promise.resolve(),timer;
  function save(){
   const rec=structuredClone(b);
@@ -243,6 +269,7 @@ async function reader(b){
  }
  async function show(n){
   if(loading||!dialog.open||!Number.isInteger(n)||n<1||n>b.pages){page.value=b.page;return}
+  if(n!==b.page)stopVoice();
   loading=true;drawing=null;info.textContent='Cargando página…';
   try{
    const p=await pdf.getPage(n),base=p.getViewport({scale:1});
@@ -289,7 +316,7 @@ async function reader(b){
  window.addEventListener('resize',resize);
  await new Promise(resolve=>{
   async function close(){
-   await queue;
+   stopVoice();await queue;
    if(failed&&!confirm('Hay cambios sin guardar. ¿Salir igualmente?'))return;
    window.removeEventListener('resize',resize);clearTimeout(timer);dialog.close();dialog.remove();resolve();
   }
