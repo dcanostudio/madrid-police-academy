@@ -1,7 +1,1 @@
-{
-  "version": "6.9.10",
-  "build": 121,
-  "changes": [
-    "Nueva denominación de la edición de Madrid: Opositor Pro Policía Municipal"
-  ]
-}
+{"version":"6.9.11","build":123,"changes":["Biblioteca privada de PDF en Perfil → Apuntes, subrayados, notas y copia cifrada."]}
